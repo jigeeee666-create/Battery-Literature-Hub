@@ -21,19 +21,20 @@ def classify_metadata(
     hint_systems: Iterable[str] = (),
     hint_components: Iterable[str] = (),
 ) -> dict[str, list[str]]:
-    text = f"{title} {abstract}".lower()
+    title_text = re.sub(r"[‐‑‒–—−]", "-", title.lower())
+    text = re.sub(r"[‐‑‒–—−]", "-", f"{title} {abstract}".lower())
     tags = _tags()
     systems, components = tags["systems"], tags["components"]
     objects, strategies = tags["objects"], tags["strategies"]
     performance = tags["performance"]
     components.update(hint_components)
 
-    li_ion = has(text, r"lithium[- ]ion|\bli[- ]ion\b|\blibs?\b")
-    li_metal = has(text, r"lithium[- ]metal|\bli[- ]metal\b|anode[- ]free")
-    na_ion = has(text, r"sodium[- ]ion|\bna[- ]ion\b|\bsibs?\b")
-    na_metal = has(text, r"sodium[- ]metal|\bna[- ]metal\b")
-    generic_li = has(text, r"\blithium\b")
-    generic_na = has(text, r"\bsodium\b")
+    li_ion = has(title_text, r"lithium[- ]ion|\bli[- ]ion\b|\blibs?\b")
+    li_metal = has(title_text, r"lithium[- ]metal|\bli[- ]metal\b|anode[- ]free|lithium[- ]sulfur|lithium[- ]sulphur|\bli[- ]s\b")
+    na_ion = has(title_text, r"sodium[- ]ion|\bna[- ]ion\b|\bsibs?\b")
+    na_metal = has(title_text, r"sodium[- ]metal|\bna[- ]metal\b")
+    generic_li = has(title_text, r"\blithium\b")
+    generic_na = has(title_text, r"\bsodium\b")
     if li_ion or (generic_li and not li_metal):
         systems.add("锂离子电池")
     if li_metal:
@@ -45,17 +46,17 @@ def classify_metadata(
     if not systems:
         systems.update(hint_systems)
 
-    if has(text, r"cathode|positive electrode|正极"):
+    if has(title_text, r"cathode|positive electrode|正极"):
         components.add("正极")
-    if has(text, r"anode|negative electrode|负极|current collector"):
+    if has(title_text, r"anode|negative electrode|负极|current collector"):
         components.add("负极")
-    if has(text, r"electrolyte|solvent|diluent|电解液"):
+    if has(title_text, r"electrolyte|solvent|diluent|电解液"):
         components.add("电解液")
-    if has(text, r"separator|隔膜"):
+    if has(title_text, r"separator|隔膜"):
         components.add("隔膜")
-    if has(text, r"\bsei\b|\bcei\b|interphase|interface|界面"):
+    if has(title_text, r"\bsei\b|\bcei\b|interphase|interface|界面"):
         components.add("界面")
-    if has(text, r"full[- ](?:cell|battery)|pouch cell|全电池"):
+    if has(title_text, r"full[- ](?:cell|battery)|pouch cell|全电池"):
         components.add("全电池")
 
     object_rules = [
@@ -203,6 +204,48 @@ def has_battery_context(title: str, abstract: str = "") -> bool:
         f"{title} {abstract}",
         r"batter|electrode|cathode|anode|electrolyte|separator|interphase|current collector|dendrite|electrochemical|charging",
     )
+
+
+def has_target_scope(title: str) -> bool:
+    """只纳入用户指定的锂／钠体系，并排除题名已明确的其他电池体系。"""
+    text = re.sub(r"[‐‑‒–—−]", "-", title.lower())
+    explicit_target = has(text, r"lithium|sodium|\bli[- ]ion\b|\bna[- ]ion\b")
+    material_target = has(text, r"hard carbon|\bnc[ma]\b|nickel[- ]rich|ni[- ]rich|lifepo4|prussian (?:blue|white)")
+    if not explicit_target and not material_target:
+        return False
+    if has(text, r"zinc|magnesium|calcium|potassium|alumini?um") and not explicit_target:
+        return False
+    if has(text, r"lithium[- ](?:oxygen|air)|\bli[- ]o2\b") and not has(text, r"lithium[- ]ion|lithium[- ]metal|\bli[- ]ion\b"):
+        return False
+    return has(text, r"batter|electrode|cathode|anode|separator|current collector|electrochemical cell")
+
+
+COMPONENT_TITLE_PATTERNS = {
+    "正极": r"cathode|positive electrode",
+    "负极": r"anode|negative electrode|current collector",
+    "电解液": r"electrolyte|solvent|diluent",
+    "隔膜": r"separator|membrane",
+    "界面": r"interface|interphase|\bsei\b|\bcei\b",
+    "全电池": r"full[- ](?:cell|battery)|pouch cell",
+}
+
+
+def topic_title_match(title: str, topic: dict) -> bool:
+    """题名本身必须匹配至少一个检索主题，避免数据库模糊搜索造成误收录。"""
+    text = re.sub(r"[‐‑‒–—−]", "-", title.lower())
+    components = topic.get("components", [])
+    if components and not any(has(text, COMPONENT_TITLE_PATTERNS[item]) for item in components):
+        return False
+    systems = set(topic.get("systems", []))
+    if "锂金属电池" in systems and not has(text, r"lithium[- ]metal|\bli[- ]metal\b|anode[- ]free"):
+        return False
+    if "锂离子电池" in systems and not has(text, r"lithium|\bli[- ]ion\b|\bnc[ma]\b|nickel[- ]rich|ni[- ]rich|lifepo4"):
+        return False
+    if "钠金属电池" in systems and not has(text, r"sodium[- ]metal|\bna[- ]metal\b"):
+        return False
+    if "钠离子电池" in systems and not has(text, r"sodium|\bna[- ]ion\b|hard carbon|prussian (?:blue|white)"):
+        return False
+    return True
 
 
 def relevance_score(tags: dict[str, list[str]]) -> int:

@@ -15,7 +15,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any, Callable
 
-from literature_rules import FACETS, classify_metadata, has_battery_context, relevance_score
+from literature_rules import FACETS, classify_metadata, has_target_scope, relevance_score, topic_title_match
 
 ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = "BATT-Literature-Atlas/1.0 (daily research metadata update)"
@@ -32,6 +32,11 @@ def normalize_doi(value: str = "") -> str:
     doi = re.sub(r"^https?://(?:dx\.)?doi\.org/", "", doi, flags=re.I)
     doi = re.sub(r"^doi:\s*", "", doi, flags=re.I).lower().rstrip(" .;,")
     return doi if re.match(r"^10\.\d{4,9}/\S+$", doi, flags=re.I) else ""
+
+
+def title_key(value: str = "") -> str:
+    normalized = re.sub(r"[‐‑‒–—−]", "-", value.lower())
+    return "".join(character for character in normalized if character.isalnum())
 
 
 def abstract_from_index(index: dict[str, list[int]] | None) -> str:
@@ -361,15 +366,45 @@ def run_update(
     if not any(status["successfulQueries"] for status in source_status.values()):
         raise RuntimeError("所有检索来源均失败；本次未改写网站数据")
 
+    raw_candidate_count = len(candidates)
+    existing_title_keys = {title_key(row.get("title", "")) for row in existing if len(title_key(row.get("title", ""))) >= 30}
+    title_to_doi: dict[str, str] = {}
+    deduplicated: dict[str, dict[str, Any]] = {}
+    duplicate_titles = 0
+    for candidate in candidates.values():
+        key = title_key(candidate["title"])
+        if len(key) < 30:
+            deduplicated[candidate["doi"]] = candidate
+            continue
+        if key in existing_title_keys:
+            duplicate_titles += 1
+            continue
+        if key in title_to_doi:
+            merge_candidate(deduplicated[title_to_doi[key]], candidate)
+            duplicate_titles += 1
+            continue
+        title_to_doi[key] = candidate["doi"]
+        deduplicated[candidate["doi"]] = candidate
+    candidates = deduplicated
+
     prepared: list[tuple[dict[str, Any], int]] = []
     skipped = 0
+    topic_by_id = {topic["id"]: topic for topic in config["topics"]}
     for candidate in candidates.values():
         if candidate["doi"] in existing_by_doi:
             continue
-        if not has_battery_context(candidate["title"], candidate["abstract"]):
+        matched_topics = [
+            topic_by_id[topic_id]
+            for topic_id in candidate.get("topics", []) if topic_id in topic_by_id
+            and topic_title_match(candidate["title"], topic_by_id[topic_id])
+        ]
+        if not has_target_scope(candidate["title"]) or not matched_topics:
             skipped += 1
             continue
-        tags = classify_metadata(candidate["title"], candidate["abstract"], candidate["hintSystems"], candidate["hintComponents"])
+        hint_systems = sorted({value for topic in matched_topics for value in topic.get("systems", [])})
+        hint_components = sorted({value for topic in matched_topics for value in topic.get("components", [])})
+        candidate["topics"] = [topic["id"] for topic in matched_topics]
+        tags = classify_metadata(candidate["title"], candidate["abstract"], hint_systems, hint_components)
         if not tags["systems"] or not tags["components"]:
             skipped += 1
             continue
@@ -419,6 +454,8 @@ def run_update(
         "windowEnd": end,
         "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
         "existing": len(existing),
+        "uniqueDoisBeforeTitleMerge": raw_candidate_count,
+        "duplicateTitles": duplicate_titles,
         "uniqueCandidates": len(candidates),
         "eligibleNew": len(prepared),
         "skippedLowEvidence": skipped,

@@ -13,11 +13,13 @@ sys.path.insert(0, str(SCRIPTS))
 from daily_update import (  # noqa: E402
     base_candidate,
     classify_metadata,
+    has_target_scope,
     normalize_crossref,
     normalize_doi,
     normalize_europepmc,
     normalize_openalex,
     run_update,
+    topic_title_match,
 )
 
 CONFIG = json.loads((SCRIPTS / "topics.json").read_text(encoding="utf-8"))
@@ -93,6 +95,23 @@ class RuleTests(unittest.TestCase):
         self.assertIn("沉积／剥离行为", tags["strategies"])
         self.assertIn("长循环", tags["performance"])
 
+    def test_abstract_does_not_broaden_primary_system_or_components(self):
+        tags = classify_metadata(
+            "Layered oxide cathodes for sodium-ion batteries",
+            "Compared with lithium-ion batteries, this review also mentions anodes, electrolytes, interfaces and full cells.",
+        )
+        self.assertEqual(tags["systems"], ["钠离子电池"])
+        self.assertEqual(tags["components"], ["正极"])
+
+    def test_scope_and_topic_title_filters(self):
+        self.assertFalse(has_target_scope("Taming zinc anode instability via a multifunctional membrane for aqueous Zn-ion batteries"))
+        self.assertFalse(has_target_scope("Solvation structure for high-performance lithium-oxygen batteries"))
+        self.assertFalse(has_target_scope("Bridging electrolyte design principles for lithium-mediated electrochemical ammonia synthesis"))
+        self.assertTrue(has_target_scope("Layered oxide cathodes for sodium-ion batteries"))
+        topic = TEST_CONFIG["topics"][0]
+        self.assertTrue(topic_title_match("Lithiophilic current collector for lithium metal anodes", topic))
+        self.assertFalse(topic_title_match("Thermal conductivity of lithium-ion battery components", topic))
+
 
 class UpdateTests(unittest.TestCase):
     def test_end_to_end_deduplicates_preserves_and_enriches(self):
@@ -148,6 +167,19 @@ class UpdateTests(unittest.TestCase):
             self.assertEqual(new["reviewStatus"], "待审核")
             self.assertEqual(status["ai"]["generated"], 1)
 
+    def test_unmatched_topic_hints_are_not_applied(self):
+        with tempfile.TemporaryDirectory() as directory:
+            data_dir = Path(directory)
+            config = {
+                **TEST_CONFIG,
+                "topics": [next(topic for topic in CONFIG["topics"] if topic["id"] == item) for item in ("li-anode", "li-cathode")],
+            }
+            fetchers = {"OpenAlex": lambda *_: [candidate("10.1000/graphite", "Graphite anodes for lithium-ion batteries", "OpenAlex")]}
+            run_update(data_dir, config, sources=["OpenAlex"], now=NOW, fetchers=fetchers)
+            rows = json.loads((data_dir / "papers.json").read_text(encoding="utf-8"))
+            self.assertEqual(rows[0]["components"], ["负极"])
+            self.assertEqual(rows[0]["topics"], ["li-anode"])
+
     def test_missing_abstact_does_not_call_ai(self):
         with tempfile.TemporaryDirectory() as directory:
             data_dir = Path(directory)
@@ -162,6 +194,20 @@ class UpdateTests(unittest.TestCase):
             self.assertEqual(status["ai"]["generated"], 0)
             self.assertEqual(rows[0]["summaryBasis"], "自动题录初筛 · 缺摘要")
             self.assertEqual(rows[0]["reviewStatus"], "待审核")
+
+    def test_same_title_language_editions_are_merged(self):
+        with tempfile.TemporaryDirectory() as directory:
+            data_dir = Path(directory)
+            title = "Artificial solid electrolyte interphase for stable lithium metal anodes"
+            fetchers = {"OpenAlex": lambda *_: [
+                candidate("10.1000/english", title, "OpenAlex"),
+                candidate("10.1000/german", title + ".", "Europe PMC"),
+            ]}
+            status = run_update(data_dir, TEST_CONFIG, sources=["OpenAlex"], now=NOW, fetchers=fetchers)
+            rows = json.loads((data_dir / "papers.json").read_text(encoding="utf-8"))
+            self.assertEqual(status["added"], 1)
+            self.assertEqual(status["duplicateTitles"], 1)
+            self.assertEqual(len(rows), 1)
 
     def test_low_evidence_candidate_is_not_added(self):
         with tempfile.TemporaryDirectory() as directory:
