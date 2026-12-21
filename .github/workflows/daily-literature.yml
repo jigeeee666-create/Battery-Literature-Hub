@@ -7,6 +7,12 @@ on:
     # 香港时间每天 07:17；GitHub 定时任务可能有几分钟延迟。
     - cron: '17 23 * * *'
   workflow_dispatch:
+    inputs:
+      ai_smoke_test:
+        description: 'Test Kimi Chinese brief generation'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -40,6 +46,15 @@ jobs:
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           CROSSREF_MAILTO: ${{ vars.CROSSREF_MAILTO }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY || secrets.BATTERY_PAPER }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          AI_RESPONSE_JSON: ${{ vars.AI_RESPONSE_JSON }}
+
+      - name: Test Kimi Chinese brief generation
+        if: github.event_name == 'workflow_dispatch' && inputs.ai_smoke_test
+        run: python scripts/ai_smoke_test.py
+        env:
           AI_API_KEY: ${{ secrets.AI_API_KEY || secrets.BATTERY_PAPER }}
           AI_BASE_URL: ${{ vars.AI_BASE_URL }}
           AI_MODEL: ${{ vars.AI_MODEL }}
