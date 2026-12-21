@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-12-21T16:52:05.797957+00:00",
+  "lastRun": "2026-12-21T23:50:14.638862+00:00",
   "windowStart": "2026-12-18",
   "windowEnd": "2026-12-21",
   "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
   "existing": 46,
-  "uniqueDoisBeforeTitleMerge": 152,
+  "uniqueDoisBeforeTitleMerge": 155,
   "duplicateTitles": 23,
-  "uniqueCandidates": 129,
+  "uniqueCandidates": 132,
   "eligibleNew": 0,
-  "skippedLowEvidence": 129,
+  "skippedLowEvidence": 132,
   "added": 0,
   "total": 46,
   "ai": {
