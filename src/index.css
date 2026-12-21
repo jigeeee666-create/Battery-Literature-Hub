@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ink-950: 0.25 0.045 185;
+    --ink-700: 0.43 0.035 185;
+    --ink-500: 0.56 0.025 185;
+    --paper-50: 0.985 0.005 170;
+    --paper-100: 0.965 0.008 170;
+    --teal-700: 0.49 0.085 178;
+    --teal-100: 0.93 0.025 178;
+    --amber-700: 0.52 0.105 70;
+    --amber-100: 0.95 0.03 85;
+
+    --background: var(--paper-50);
+    --foreground: var(--ink-950);
+    --card: 0.995 0.003 170;
+    --card-foreground: var(--ink-950);
+    --popover: 0.995 0.003 170;
+    --popover-foreground: var(--ink-950);
+    --primary: var(--teal-700);
+    --primary-foreground: var(--paper-50);
+    --secondary: var(--paper-100);
+    --secondary-foreground: var(--ink-950);
+    --muted: var(--paper-100);
+    --muted-foreground: var(--ink-500);
+    --accent: var(--teal-100);
+    --accent-foreground: var(--teal-700);
+    --destructive: 0.55 0.19 25;
+    --destructive-foreground: var(--paper-50);
+    --border: 0.89 0.012 175;
+    --input: 0.89 0.012 175;
+    --ring: var(--teal-700);
+    --radius: 0.625rem;
+    --sidebar-background: var(--paper-50);
+    --sidebar-foreground: var(--ink-700);
+    --sidebar-primary: var(--teal-700);
+    --sidebar-primary-foreground: var(--paper-50);
+    --sidebar-accent: var(--teal-100);
+    --sidebar-accent-foreground: var(--teal-700);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--ring);
+  }
+
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-background text-foreground;
+    margin: 0;
+    min-width: 320px;
+    min-height: 100dvh;
+    font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+  button, input, select, textarea { font: inherit; }
+  button, a { -webkit-tap-highlight-color: transparent; }
+  button:not(:disabled), a { cursor: pointer; }
+  button:disabled { cursor: not-allowed; opacity: 0.5; }
+  :focus-visible { outline: 3px solid oklch(0.62 0.11 178 / 0.48); outline-offset: 3px; }
+  ::selection { background: oklch(0.87 0.05 178); color: oklch(var(--ink-950)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

@@ -1,0 +1,138 @@
+{
+  "lookbackDays": 3,
+  "maxPerQuery": 20,
+  "maxNewPerRun": 30,
+  "topics": [
+    {
+      "id": "li-cathode",
+      "label": "锂离子正极",
+      "query": "lithium ion battery cathode",
+      "epmc": "(TITLE_ABS:\"lithium ion\" OR TITLE_ABS:\"lithium-ion\") AND (TITLE_ABS:cathode OR TITLE_ABS:\"positive electrode\")",
+      "systems": ["锂离子电池"],
+      "components": ["正极"]
+    },
+    {
+      "id": "li-anode",
+      "label": "锂离子负极",
+      "query": "lithium ion battery anode graphite silicon",
+      "epmc": "(TITLE_ABS:\"lithium ion\" OR TITLE_ABS:\"lithium-ion\") AND (TITLE_ABS:anode OR TITLE_ABS:\"negative electrode\")",
+      "systems": ["锂离子电池"],
+      "components": ["负极"]
+    },
+    {
+      "id": "li-metal-anode",
+      "label": "锂金属负极",
+      "query": "lithium metal anode interface current collector",
+      "epmc": "TITLE_ABS:\"lithium metal\" AND (TITLE_ABS:anode OR TITLE_ABS:\"negative electrode\")",
+      "systems": ["锂金属电池"],
+      "components": ["负极"]
+    },
+    {
+      "id": "na-cathode",
+      "label": "钠离子正极",
+      "query": "sodium ion battery cathode",
+      "epmc": "(TITLE_ABS:\"sodium ion\" OR TITLE_ABS:\"sodium-ion\") AND (TITLE_ABS:cathode OR TITLE_ABS:\"positive electrode\")",
+      "systems": ["钠离子电池"],
+      "components": ["正极"]
+    },
+    {
+      "id": "na-anode",
+      "label": "钠离子负极",
+      "query": "sodium ion battery anode hard carbon",
+      "epmc": "(TITLE_ABS:\"sodium ion\" OR TITLE_ABS:\"sodium-ion\") AND (TITLE_ABS:anode OR TITLE_ABS:\"negative electrode\")",
+      "systems": ["钠离子电池"],
+      "components": ["负极"]
+    },
+    {
+      "id": "na-metal-anode",
+      "label": "钠金属负极",
+      "query": "sodium metal anode interface dendrite",
+      "epmc": "TITLE_ABS:\"sodium metal\" AND (TITLE_ABS:anode OR TITLE_ABS:\"negative electrode\")",
+      "systems": ["钠金属电池"],
+      "components": ["负极"]
+    },
+    {
+      "id": "li-electrolyte",
+      "label": "锂系电解液",
+      "query": "lithium battery electrolyte solvation additive",
+      "epmc": "(TITLE_ABS:\"lithium ion\" OR TITLE_ABS:\"lithium metal\" OR TITLE_ABS:\"lithium battery\") AND TITLE_ABS:electrolyte",
+      "systems": [],
+      "components": ["电解液"]
+    },
+    {
+      "id": "na-electrolyte",
+      "label": "钠系电解液",
+      "query": "sodium battery electrolyte solvation additive",
+      "epmc": "(TITLE_ABS:\"sodium ion\" OR TITLE_ABS:\"sodium metal\" OR TITLE_ABS:\"sodium battery\") AND TITLE_ABS:electrolyte",
+      "systems": [],
+      "components": ["电解液"]
+    },
+    {
+      "id": "li-separator",
+      "label": "锂系隔膜",
+      "query": "lithium battery separator coating",
+      "epmc": "TITLE_ABS:lithium AND TITLE_ABS:separator AND (TITLE_ABS:battery OR TITLE_ABS:batteries)",
+      "systems": ["锂离子电池"],
+      "components": ["隔膜"]
+    },
+    {
+      "id": "na-separator",
+      "label": "钠系隔膜",
+      "query": "sodium battery separator coating",
+      "epmc": "TITLE_ABS:sodium AND TITLE_ABS:separator AND (TITLE_ABS:battery OR TITLE_ABS:batteries)",
+      "systems": ["钠离子电池"],
+      "components": ["隔膜"]
+    },
+    {
+      "id": "li-interface",
+      "label": "锂系界面",
+      "query": "lithium battery SEI CEI interphase",
+      "epmc": "TITLE_ABS:lithium AND (TITLE_ABS:\"solid electrolyte interphase\" OR TITLE_ABS:\"cathode electrolyte interphase\" OR TITLE_ABS:SEI OR TITLE_ABS:CEI)",
+      "systems": [],
+      "components": ["界面"]
+    },
+    {
+      "id": "na-interface",
+      "label": "钠系界面",
+      "query": "sodium battery SEI CEI interphase",
+      "epmc": "TITLE_ABS:sodium AND (TITLE_ABS:\"solid electrolyte interphase\" OR TITLE_ABS:\"cathode electrolyte interphase\" OR TITLE_ABS:SEI OR TITLE_ABS:CEI)",
+      "systems": [],
+      "components": ["界面"]
+    },
+    {
+      "id": "li-full-cell",
+      "label": "锂系全电池",
+      "query": "lithium battery full cell pouch",
+      "epmc": "TITLE_ABS:lithium AND (TITLE_ABS:\"full cell\" OR TITLE_ABS:\"full battery\" OR TITLE_ABS:\"pouch cell\")",
+      "systems": [],
+      "components": ["全电池"]
+    },
+    {
+      "id": "na-full-cell",
+      "label": "钠系全电池",
+      "query": "sodium battery full cell pouch",
+      "epmc": "TITLE_ABS:sodium AND (TITLE_ABS:\"full cell\" OR TITLE_ABS:\"full battery\" OR TITLE_ABS:\"pouch cell\")",
+      "systems": [],
+      "components": ["全电池"]
+    }
+  ],
+  "taxonomy": {
+    "systems": ["锂离子电池", "锂金属电池", "钠离子电池", "钠金属电池"],
+    "components": ["正极", "负极", "电解液", "隔膜", "界面", "全电池"],
+    "objects": [
+      "富锂锰基层状氧化物", "高镍层状氧化物", "钴酸锂", "其他层状氧化物", "尖晶石氧化物", "磷酸铁锂", "磷酸锰铁锂", "其他聚阴离子正极", "普鲁士蓝／白", "硫正极", "有机正极", "转化型正极",
+      "锂金属", "钠金属", "石墨", "硅基", "硬碳", "软碳", "钛基负极", "合金型负极", "转化型负极", "无负极体系", "集流体",
+      "常规液态电解液", "高浓电解液", "局部高浓电解液", "离子液体", "凝胶聚合物电解质", "固态聚合物电解质", "氧化物固态电解质", "硫化物固态电解质", "卤化物固态电解质", "复合固态电解质",
+      "PE／PP 聚烯烃隔膜", "陶瓷涂覆隔膜", "聚合物涂覆隔膜", "功能复合隔膜", "无纺布隔膜", "玻璃纤维隔膜",
+      "正极－电解液界面", "负极－电解液界面", "锂金属界面", "钠金属界面", "正极－固态电解质界面", "负极－固态电解质界面", "电极－集流体界面", "晶界／颗粒内部界面",
+      "石墨全电池", "硅基全电池", "锂金属全电池", "无负极全电池", "硬碳钠离子全电池", "钠金属全电池", "软包／大尺寸验证"
+    ],
+    "strategies": [
+      "表面包覆", "元素掺杂", "缺陷调控", "晶面调控", "结构稳定性", "正极修饰", "粘结剂设计", "CEI 调控", "单晶化", "浓度梯度设计",
+      "表面改性", "人工 SEI", "亲锂位点", "亲钠位点", "三维骨架", "三维集流体", "合金化调控", "沉积／剥离行为", "枝晶抑制", "预锂化", "预钠化",
+      "溶剂设计", "锂盐设计", "钠盐设计", "添加剂", "局部高浓电解液", "高浓电解液", "稀释剂", "溶剂化结构", "阻燃", "固态界面接触",
+      "陶瓷涂覆", "聚合物涂覆", "表面接枝", "离子选择性", "耐热关闭", "枝晶阻挡"
+    ],
+    "performance": ["高压", "快充", "低温", "高温", "宽温域", "高负载", "贫电解液", "高能量密度", "长循环", "高库仑效率", "安全性", "空气稳定性"]
+  }
+}

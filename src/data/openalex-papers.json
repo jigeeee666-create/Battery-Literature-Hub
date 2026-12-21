@@ -1,0 +1,490 @@
+[
+  {
+    "id": "https://openalex.org/W3044486405",
+    "doi": "10.1016/j.xcrp.2020.100119",
+    "title": "Design Principles of Artificial Solid Electrolyte Interphases for Lithium-Metal Anodes",
+    "date": "2020-07-01",
+    "authors": [
+      "Zhiao Yu",
+      "Yi Cui",
+      "Zhenan Bao"
+    ],
+    "journal": "Cell Reports Physical Science",
+    "url": "https://doi.org/10.1016/j.xcrp.2020.100119",
+    "pdf": "https://www.sciencedirect.com/science/article/pii/S2666386420301181/pdf",
+    "cites": 314,
+    "type": "review",
+    "abstract": "Lithium metal is a promising anode to provide high energy density for next-generation batteries. However, it has not been implemented due to its low cycling efficiency, which results from the formation of an unstable solid electrolyte interphase (SEI). The SEIs formed with traditional liquid electrolytes are heterogeneous and easy to crack during cycling, thus resulting in the formation of dendritic and dead Li, and further devastating the electrode performance. To solve these issues, efforts have been made to replace natural SEIs with artificial SEIs (ASEIs). Here, we discuss critical design principles of ASEIs based on the understanding of SEI failure mechanisms. Three key principles for a successful ASEI are identified: (1) mechanical stability, which can be either high strength or adaptivity, (2) spatially uniform Li+ transport with moderate conductivity and even single-ion conduction, and (3) chemical passivation to mitigate Li-electrolyte parasitic reactions. Selected examples of recently developed ASEIs are categorized and elaborated. Finally, future directions are given for ASEI designs.",
+    "query": "artificial solid electrolyte interphase lithium metal"
+  },
+  {
+    "id": "https://openalex.org/W2727428830",
+    "doi": "10.1021/acs.chemmater.7b01496",
+    "title": "Stabilization of Lithium Metal Anodes by Hybrid Artificial Solid Electrolyte Interphase",
+    "date": "2017-07-26",
+    "authors": [
+      "Alexander C. Kozen",
+      "Chuan‐Fu Lin",
+      "Oliver Zhao",
+      "Sang Bok Lee",
+      "Gary W. Rubloff",
+      "Malachi Noked"
+    ],
+    "journal": "Chemistry of Materials",
+    "url": "https://doi.org/10.1021/acs.chemmater.7b01496",
+    "pdf": "",
+    "cites": 199,
+    "type": "article",
+    "abstract": "Li metal is among the most attractive anode materials for secondary batteries, with a theoretical specific capacity > 3800 mAh g –1 . However, its extremely low electrochemical potential is associated with high chemical reactivity that results in undesirable reduction of electrolyte species on the lithium surface, leading to spontaneous formation of a solid electrolyte interphase (SEI) with uncontrolled composition, morphology, and physicochemical properties. Here, we demonstrate a new approach to stabilize Li metal anodes using a hybrid organic/inorganic artificial solid electrolyte interphase (ASEI) deposited directly on the Li metal surface by self-healing electrochemical polymerization (EP) and atomic layer deposition (ALD). This hybrid protection layer is thin, flexible, ionically conductive, and electrically insulating. We show that Li metal protected by the hybrid protection layer gives rise to very stable cycling performance for over 300 cycles at current density 1 mA/cm 2 and over 110 cycles at current density 2 mA/cm 2, well above the threshold for dendrite growth at unprotected Li. Our strategy for protecting Li metal anodes by hybrid organic/inorganic ASEI represents a new approach to mitigating or eliminating dendrite formation at reactive metal anodes—illustrated here for Li—and may expedite the realization of a “beyond-Li-ion” battery technology employing Li metal anodes (e.g., Li–S).",
+    "query": "artificial solid electrolyte interphase lithium metal"
+  },
+  {
+    "id": "https://openalex.org/W2233059155",
+    "doi": "10.1002/adma.201504526",
+    "title": "An Artificial Solid Electrolyte Interphase Layer for Stable Lithium Metal Anodes",
+    "date": "2015-12-23",
+    "authors": [
+      "Nianwu Li",
+      "Ya‐Xia Yin",
+      "Chunpeng Yang",
+      "Yu‐Guo Guo"
+    ],
+    "journal": "Advanced Materials",
+    "url": "https://doi.org/10.1002/adma.201504526",
+    "pdf": "",
+    "cites": 1643,
+    "type": "article",
+    "abstract": "A Li3PO4 solid electrolyte interphase (SEI) layer is demonstrated to be stable in the organic electrolyte, even during the Li deposition/dissolution process. Thus, the Li-conducting Li3PO4 SEI layer with a high Young's modulus can effectively reduce side reactions between Li metal and the electrolyte and can restrain Li dendrite growth in lithium-metal batteries during cycling.",
+    "query": "artificial solid electrolyte interphase lithium metal"
+  },
+  {
+    "id": "https://openalex.org/W2889711563",
+    "doi": "10.1038/s41560-018-0237-6",
+    "title": "Langmuir–Blodgett artificial solid-electrolyte interphases for practical lithium metal batteries",
+    "date": "2018-09-24",
+    "authors": [
+      "Mun Sek Kim",
+      "Ji-Hyun Ryu",
+      "Deepika",
+      "Young Rok Lim",
+      "In Wook Nah",
+      "Kwang‐Ryeol Lee",
+      "Lynden A. Archer",
+      "Won Il Cho"
+    ],
+    "journal": "Nature Energy",
+    "url": "https://doi.org/10.1038/s41560-018-0237-6",
+    "pdf": "",
+    "cites": 433,
+    "type": "article",
+    "abstract": "",
+    "query": "artificial solid electrolyte interphase lithium metal"
+  },
+  {
+    "id": "https://openalex.org/W4403363776",
+    "doi": "10.1016/j.jpowsour.2024.235599",
+    "title": "Areal capacity balance to maximize the lifetime of layered oxide/hard carbon sodium-ion batteries",
+    "date": "2024-10-13",
+    "authors": [
+      "Tengfei Song",
+      "Yongxiu Chen",
+      "Lin Chen",
+      "Emma Kendrick"
+    ],
+    "journal": "Journal of Power Sources",
+    "url": "https://doi.org/10.1016/j.jpowsour.2024.235599",
+    "pdf": "",
+    "cites": 32,
+    "type": "article",
+    "abstract": "Optimizing the areal capacity balance between the negative and positive electrodes is crucial for enhancing the performance of sodium-ion batteries (SIBs). This study investigates NaNi 1/3 Fe 1/3 Mn 1/3 O₂ || hard carbon full cells with varying N/P ratios, employing three-electrode measurements to evaluate cycling performance and identify failure mechanisms in situ. A novel full cell design principle is proposed to determine the threshold N/P ratio for sodium plating. Electrochemical tests demonstrate that an N/P ratio slightly above the threshold value, particularly around 0.9, provides the best cycling performance within 1.5–4.1 V. The cycling degradation mechanism with different N/P ratios was also elucidated. It is due to either the PE or NE exceeding its critical window, leading to active material loss on the positive side and loss of sodium inventory on the negative side. The research further emphasizes that reasonably adjusting the working voltage window can significantly extend the battery's lifetime by suppressing degradation processes . The optimized cell, with an N/P ratio of 0.9 and operating within a 1.0–4.0 V window, demonstrates an 81 % capacity retention over 500 cycles. These findings provide a practical framework for designing high-performance SIBs that balance energy density and longevity.",
+    "query": "hard carbon sodium ion batteries"
+  },
+  {
+    "id": "https://openalex.org/W4412748670",
+    "doi": "10.1149/1945-7111/adef82",
+    "title": "Electrolyte Degradation Products Found in Transition Metal Oxide/Hard Carbon Sodium-Ion Batteries",
+    "date": "2025-07-01",
+    "authors": [
+      "W. A. P. Black",
+      "Ziwei Ye",
+      "Hussein Hijazi",
+      "Saad M. Azam",
+      "Matthew D. L. Garayt",
+      "Michael Metzger"
+    ],
+    "journal": "Journal of The Electrochemical Society",
+    "url": "https://doi.org/10.1149/1945-7111/adef82",
+    "pdf": "https://iopscience.iop.org/article/10.1149/1945-7111/adef82/pdf",
+    "cites": 6,
+    "type": "article",
+    "abstract": "In many cases capacity loss in transition metal oxide/hard carbon sodium-ion batteries aligns with the degradation of the electrolyte and a continuously reforming solid-electrolyte interphase at the negative electrode. In this work we further adapted electrolyte analysis methodologies to investigate the degradation of the electrolyte within sodium-ion batteries, specifically, the extraction of electrolytes from overfilled pouch cells and its subsequent analysis using a variety of analytical tools. The greatest degradation of the electrolyte occurs when sodium hexafluorophosphate and dimethyl carbonate are used together in a cell packaged with polyethylene terephthalate tape. We demonstrate that this degradation can be mitigated by changing the salt from sodium hexafluorophosphate to sodium bis(fluorosulfonyl)imide. Further, through several pouch bag experiments, where electrolyte is stored without a jellyroll, we demonstrate that the main pathway of electrolyte degradation stems from the formation of sodium alkoxides. Moreover, we show that such reactions proceed more rapidly in a sodium-based electrolyte as opposed to a lithium-based electrolyte. Additionally, the effect of polyethylene terephthalate tape degradation is explored for sodium-ion batteries. Finally, cell lifetimes are systematically rationalized throughout the work by considering the results of the electrolyte analysis after formation and correlations between solvent degradation and cell performance are illustrated.",
+    "query": "hard carbon sodium ion batteries"
+  },
+  {
+    "id": "https://openalex.org/W3042808548",
+    "doi": "10.1088/2516-1083/aba5f5",
+    "title": "Hard carbons for sodium-ion batteries and beyond",
+    "date": "2020-09-18",
+    "authors": [
+      "Fei Xie",
+      "Zhen Xu",
+      "Zhenyu Guo",
+      "Maria‐Magdalena Titirici"
+    ],
+    "journal": "Progress in Energy",
+    "url": "https://doi.org/10.1088/2516-1083/aba5f5",
+    "pdf": "https://iopscience.iop.org/article/10.1088/2516-1083/aba5f5/pdf",
+    "cites": 372,
+    "type": "article",
+    "abstract": "Sodium-ion batteries (SIBs) are one of the most promising alternatives to lithium-ion batteries (LIBs), due to the much more abundant resources of Na compared with Li in the world. Developing SIB technology to satisfy the increased demand for energy storage is therefore a significant task. However, one of the biggest bottlenecks is the design of high-performance and low-cost anode materials, since the graphite anode in commercial LIBs is not suitable for SIBs due to thermal dynamic issues. Hard carbon materials have been regarded as having the greatest potential as anodes in commercial SIBs owing to their excellent cost-effectiveness, but their relatively limited performance compared to the graphite in LIBs as well as the dimness of the sodium storage mechanisms still need further investigation. In this review, we summarize the progress of recent research into hard carbons for SIB applications, including the fundamentals of SIBs, sodium storage mechanisms, structures and the electrochemical performances of different types of hard carbons in SIBs and other types of sodium-based energy storage as well as the main challenges in this field. We aim to provide a general insight into hard carbons and their applications in SIBs, opening up future perspectives and possible research directions.",
+    "query": "hard carbon sodium ion batteries"
+  },
+  {
+    "id": "https://openalex.org/W7119130709",
+    "doi": "10.1016/j.powera.2025.100199",
+    "title": "Excessive sodiation and desodiation of commercial NFM-hard carbon sodium-ion batteries induced by low-rate cycling",
+    "date": "2026-01-01",
+    "authors": [
+      "Tom Rüther",
+      "Andrea Kinberger",
+      "Niklas Feistel",
+      "Matteo Bianchini",
+      "Michael Anton Danzer"
+    ],
+    "journal": "Journal of Power Sources Advances",
+    "url": "https://doi.org/10.1016/j.powera.2025.100199",
+    "pdf": "",
+    "cites": 3,
+    "type": "article",
+    "abstract": "Experiments reveal that the electrodes of a commercial NFM | | hard carbon sodium-ion battery undergo excessive sodiation and desodiation at low charge and discharge rates. These effects are observed during cycling, despite operating strictly within the manufacturer’s recommended voltage limits of 1.5 V to 4.1 V. The resulting increase in charge capacity originates from an additional phase transition in the cathode active material, which manifests itself electrochemically as a voltage plateau that delays reaching the cut-off voltage during charging. The occurrence of the phase transition at high cell voltages is verified by operando X-ray diffraction measurements. During the subsequent discharge, the reverse transition takes place. Unusual deep discharge is enabled by the combination of low overpotentials and the characteristic potential profile of the cell. These phenomena are reproducibly observed across multiple test sequences. To separate the effects of the individual electrodes on this full cell behavior, harvested electrodes from a commercial cell are assembled into an experimental three-electrode setup and analyzed by differential voltage analysis. Since the high-voltage phase transition is reported to involve irreversible processes, adapting characterization and cycling protocols (especially voltage limits) may improve long-term performance and facilitate future analyses.",
+    "query": "hard carbon sodium ion batteries"
+  },
+  {
+    "id": "https://openalex.org/W3117664282",
+    "doi": "10.1149/1945-7111/abd60e",
+    "title": "Review—Localized High-Concentration Electrolytes for Lithium Batteries",
+    "date": "2021-01-01",
+    "authors": [
+      "Xia Cao",
+      "Hao Jia",
+      "Wu Xu",
+      "Ji‐Guang Zhang"
+    ],
+    "journal": "Journal of The Electrochemical Society",
+    "url": "https://doi.org/10.1149/1945-7111/abd60e",
+    "pdf": "https://iopscience.iop.org/article/10.1149/1945-7111/abd60e/pdf",
+    "cites": 675,
+    "type": "article",
+    "abstract": "The conventional LiPF 6 /carbonate-based electrolytes have been widely used in graphite (Gr)-based lithium (Li) ion batteries (LIBs) for more than 30 years because a stable solid electrolyte interphase (SEI) layer forms on the graphite surface and enables its long-term cycling stability. However, few of these electrolytes are stable under the more stringent conditions needed with a Li metal anode (LMA) and other anodes, such as silicon (Si), which exhibit large volume changes during charge/discharge processes. Many different approaches have been developed lately to stabilize Li metal batteries (LMBs) and Si-based LIBs. From this aspect, localized high-concentration electrolytes (LHCEs) have unique advantages: not only are they stable in a wide electrochemical window, they can also form stable SEI layers on LMA and Si anode surfaces to enable their long-term cycling stability. The ultrathin SEI layer formed on a Gr anode can also improve the safety and high-rate operation of conventional LIBs. In this paper, we give a brief summary of our recent work on LHCEs, including their design principle and applications in both LMBs and LIBs. A perspective on the future development of LHCEs is also discussed.",
+    "query": "localized high concentration electrolyte"
+  },
+  {
+    "id": "https://openalex.org/W4323833949",
+    "doi": "10.1021/acsenergylett.3c00004",
+    "title": "Design of Localized High-Concentration Electrolytes via Donor Number",
+    "date": "2023-03-10",
+    "authors": [
+      "Juner Chen",
+      "Han Zhang",
+      "Mingming Fang",
+      "Changming Ke",
+      "Shi Liu",
+      "Jianhui Wang"
+    ],
+    "journal": "ACS Energy Letters",
+    "url": "https://doi.org/10.1021/acsenergylett.3c00004",
+    "pdf": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/62f64561e78f70d22b38d456/original/design-localized-high-concentration-electrolytes-via-donor-number-and-solubility.pdf",
+    "cites": 256,
+    "type": "article",
+    "abstract": "Salt-concentrated electrolytes offer properties beyond conventional dilute electrolytes yet suffer from high cost and viscosity which hinder their practical applications. Introducing a secondary solvent as a diluent could reduce the salt content while maintaining the local solution structure of salt-concentrated electrolytes, giving rise to localized high-concentration electrolytes (LHCEs). Through a comprehensive investigation involving over 500 samples, we find that the dielectric constant of solvent, a widely used parameter for electrolyte design, does not serve as a useful screening criterion for diluents; instead, donor number (DN) is an effective design parameter to achieve LHCE structure─i.e., the primary solvent must have DN > 10 and the diluent must have DN ≤ 10. Based on this simple rule, a new LHCE using low-cost m -fluorotoluene diluent is formulated, enabling high-voltage (>4.6 V) and wide-temperature (−40–100 °C) operation of lithium batteries.",
+    "query": "localized high concentration electrolyte"
+  },
+  {
+    "id": "https://openalex.org/W4411118891",
+    "doi": "10.1016/j.ensm.2025.104378",
+    "title": "Localized high-concentration electrolytes for rechargeable batteries",
+    "date": "2025-06-07",
+    "authors": [
+      "Wanjie Gao",
+      "Yi Peng",
+      "Yinxu Lu",
+      "Xi Liu",
+      "Yubo Xu",
+      "Kexin Yang",
+      "Yuping Wu",
+      "Jiarui He"
+    ],
+    "journal": "Energy storage materials",
+    "url": "https://doi.org/10.1016/j.ensm.2025.104378",
+    "pdf": "",
+    "cites": 95,
+    "type": "review",
+    "abstract": "",
+    "query": "localized high concentration electrolyte"
+  },
+  {
+    "id": "https://openalex.org/W4390606426",
+    "doi": "10.1021/acsenergylett.3c01662",
+    "title": "Ion Transport in (Localized) High Concentration Electrolytes for Li-Based Batteries",
+    "date": "2024-01-05",
+    "authors": [
+      "Helen K. Bergstrom",
+      "Bryan D. McCloskey"
+    ],
+    "journal": "ACS Energy Letters",
+    "url": "https://doi.org/10.1021/acsenergylett.3c01662",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acsenergylett.3c01662",
+    "cites": 248,
+    "type": "article",
+    "abstract": "High concentration electrolytes (HCEs) and localized high concentration electrolytes (LHCEs) have emerged as promising candidates to enable higher energy density Li-ion batteries due to their advantageous interfacial properties that result from their unique solvent structures. Using electrophoretic NMR and electrochemical techniques, we characterize and report full transport properties, including the lithium transference numbers (t+) for electrolytes ranging from the conventional ∼1 M to HCE regimes as well as for LHCE systems. We find that compared to conventional electrolytes, t+ increases for HCEs; however the addition of diluents to LHCEs significantly decreases t+. Viscosity effects alone cannot explain this behavior. Using Onsager transport coefficients calculated from our experiments, we demonstrate that there is more positively correlated cation-cation motion in HCEs as well as fast cation-anion ligand exchange consistent with a concerted ion-hopping mechanism. The addition of diluents to LHCEs results in more anticorrelated motion indicating a disruption of concerted cation-hopping leading to low t+ in LHCEs.",
+    "query": "localized high concentration electrolyte"
+  },
+  {
+    "id": "https://openalex.org/W2069791678",
+    "doi": "10.1016/j.jpowsour.2012.10.082",
+    "title": "High performance ceramic-coated separators prepared with lithium ion-containing SiO2 particles for lithium-ion batteries",
+    "date": "2012-11-06",
+    "authors": [
+      "Won-Kyung Shin",
+      "Dong‐Won Kim"
+    ],
+    "journal": "Journal of Power Sources",
+    "url": "https://doi.org/10.1016/j.jpowsour.2012.10.082",
+    "pdf": "",
+    "cites": 159,
+    "type": "article",
+    "abstract": "",
+    "query": "ceramic coated separators lithium ion batteries"
+  },
+  {
+    "id": "https://openalex.org/W853195666",
+    "doi": "10.1016/j.jpowsour.2015.06.106",
+    "title": "Synergistic thermal stabilization of ceramic/co-polyimide coated polypropylene separators for lithium-ion batteries",
+    "date": "2015-06-30",
+    "authors": [
+      "Yun‐Ju Lee",
+      "Hoogil Lee",
+      "Taejoo Lee",
+      "Myung‐Hyun Ryou",
+      "Yong Min Lee"
+    ],
+    "journal": "Journal of Power Sources",
+    "url": "https://doi.org/10.1016/j.jpowsour.2015.06.106",
+    "pdf": "",
+    "cites": 137,
+    "type": "article",
+    "abstract": "",
+    "query": "ceramic coated separators lithium ion batteries"
+  },
+  {
+    "id": "https://openalex.org/W3126410742",
+    "doi": "10.1021/acsomega.0c05037",
+    "title": "Binder-Free, Thin-Film Ceramic-Coated Separators for Improved Safety of Lithium-Ion Batteries",
+    "date": "2021-02-03",
+    "authors": [
+      "Ashish Gogia",
+      "Yuxing Wang",
+      "Amarendra K. Rai",
+      "Rabi S. Bhattacharya",
+      "Guru Subramanyam",
+      "Jitendra Kumar"
+    ],
+    "journal": "ACS Omega",
+    "url": "https://doi.org/10.1021/acsomega.0c05037",
+    "pdf": "",
+    "cites": 66,
+    "type": "article",
+    "abstract": "Separators play a crucial role in ensuring the safety of lithium-ion batteries (LIBs). Commercial polyolefin-based separators such as polyethylene (PE) still possess serious safety risks under abuse conditions because of their poor thermal stability. In this work, a novel type of binder-free, thin ceramic-coated separators with superior safety characteristics is demonstrated. A thin layer of alumina (Al2O3) is coated on commercial PE separators using the electron-beam physical vapor deposition (EB-PVD) technique. Scanning electron microscopy (SEM), contact angle, impedance spectroscopy, and adhesion test techniques were employed to evaluate structure-property correlations. When compared to commercial slurry-coated separators, the EB-PVD-coated separators display (i) higher thermal stability, (ii) stronger ceramic-polymer adhesion, and (iii) competitive electrochemical performance of full LIB cells. Thermal stability, in terms of improved shutdown and breakdown characteristics of the separator, was studied using the in situ impedance technique up to 190 °C. In addition, the improved adhesion of the ceramic layer deposited on the PE separator was studied following the tape adhesion strength test. We prove that the thin (binder-free) ceramic layer coated by EB-PVD is far more effective in improving separator safety than those made using the conventional thick slurry coating.",
+    "query": "ceramic coated separators lithium ion batteries"
+  },
+  {
+    "id": "https://openalex.org/W4206990814",
+    "doi": "10.53619/kobs.2021.12.1.2.106",
+    "title": "Physical and electrochemical properties of ceramic-coated separators with different ceramic types for lithium-ion batteries",
+    "date": "2021-12-31",
+    "authors": [
+      "Youngjoon Roh",
+      "Ucheol Kim",
+      "Yong-Min Lee"
+    ],
+    "journal": "Journal of the Korean Battery Society",
+    "url": "https://doi.org/10.53619/kobs.2021.12.1.2.106",
+    "pdf": "",
+    "cites": 1,
+    "type": "article",
+    "abstract": "리튬이온전지 안전성 향상을 위해, 폴리올레핀 분리막 원단에 수 마이크로미터 두께의 세라믹층이 도입된 세라믹 코팅 분리막의 채용이 더욱 늘어나고 있다. 특히, 대표적인 세라믹 소재인 Al₂O₃외에도 다양한 세라믹 물질들이 검토되고 있어, 본 연구에서는 세라믹 종류에 따라 세라믹 코팅 분리막의 물리적 및 전기화학적 성능 변화를 비교하였다. 동일 세라믹/바인더 조성에서 세라믹 종류(Al₂O₃, Mg(OH)₂, AlOOH)에 따른 코팅층 기공도나 통기 특성은 다소 차이가 있었으나, 이온전도특성, 내열특성, 그리고 전기화학특성은 유사한 수준이었다. 다만, 난연성 측면에서는 수산화기를 갖는 Mg(OH)₂와 AlOOH가 Al₂O₃보다 향상된 결과를 보여주었다. #리튬이온전지 #분리막 #세라믹 코팅 분리막 #세라믹 종류 #Alumina #Boehmite #Ceramic-coated separator #Lithium-ion batteries #Magnesium hydroxide",
+    "query": "ceramic coated separators lithium ion batteries"
+  },
+  {
+    "id": "https://openalex.org/W2377046869",
+    "doi": "10.1016/j.jpowsour.2016.04.118",
+    "title": "Surface-modified carbon nanotube coating on high-voltage LiNi0.5Mn1.5O4 cathodes for lithium ion batteries",
+    "date": "2016-05-12",
+    "authors": [
+      "Taejin Hwang",
+      "Joong Kee Lee",
+      "Junyoung Mun",
+      "Wonchang Choi"
+    ],
+    "journal": "Journal of Power Sources",
+    "url": "https://doi.org/10.1016/j.jpowsour.2016.04.118",
+    "pdf": "",
+    "cites": 84,
+    "type": "article",
+    "abstract": "",
+    "query": "high voltage cathode surface coating lithium ion"
+  },
+  {
+    "id": "https://openalex.org/W2275156944",
+    "doi": "10.1016/j.electacta.2016.02.156",
+    "title": "Co-modification of LiNi0.5Co0.2Mn0.3O2 cathode materials with zirconium substitution and surface polypyrrole coating: towards superior high voltage electrochemical performances for lithium ion batteries",
+    "date": "2016-02-27",
+    "authors": [
+      "Ding Wang",
+      "Xinhai Li",
+      "Zhixing Wang",
+      "Huajun Guo",
+      "Yan Xu",
+      "Yulei Fan"
+    ],
+    "journal": "Electrochimica Acta",
+    "url": "https://doi.org/10.1016/j.electacta.2016.02.156",
+    "pdf": "",
+    "cites": 90,
+    "type": "article",
+    "abstract": "",
+    "query": "high voltage cathode surface coating lithium ion"
+  },
+  {
+    "id": "https://openalex.org/W7140551087",
+    "doi": "10.1016/j.est.2026.121805",
+    "title": "Thermal-induced surface coating of carbon conductive layers on Ni-rich cathodes for high-performance lithium-ion batteries at high cut-off voltage",
+    "date": "2026-03-26",
+    "authors": [
+      "Jean Pierre Mwizerwa",
+      "Chenlong Gao",
+      "Muhammad Idrees",
+      "Mingwei Cai",
+      "Wenfei Lu",
+      "Jun Shen"
+    ],
+    "journal": "Journal of Energy Storage",
+    "url": "https://doi.org/10.1016/j.est.2026.121805",
+    "pdf": "",
+    "cites": 2,
+    "type": "article",
+    "abstract": "",
+    "query": "high voltage cathode surface coating lithium ion"
+  },
+  {
+    "id": "https://openalex.org/W2592824236",
+    "doi": "10.1002/adma.201605807",
+    "title": "Feasibility of Cathode Surface Coating Technology for High‐Energy Lithium‐ion and Beyond‐Lithium‐ion Batteries",
+    "date": "2017-03-02",
+    "authors": [
+      "Sujith Kalluri",
+      "Moonsu Yoon",
+      "Minki Jo",
+      "Huan Liu",
+      "Shi Xue Dou",
+      "Jaephil Cho",
+      "Zhanhu Guo"
+    ],
+    "journal": "Advanced Materials",
+    "url": "https://doi.org/10.1002/adma.201605807",
+    "pdf": "",
+    "cites": 247,
+    "type": "review",
+    "abstract": "Cathode material degradation during cycling is one of the key obstacles to upgrading lithium-ion and beyond-lithium-ion batteries for high-energy and varied-temperature applications. Herein, we highlight recent progress in material surface-coating as the foremost solution to resist the surface phase-transitions and cracking in cathode particles in mono-valent (Li, Na, K) and multi-valent (Mg, Ca, Al) ion batteries under high-voltage and varied-temperature conditions. Importantly, we shed light on the future of materials surface-coating technology with possible research directions. In this regard, we provide our viewpoint on a novel hybrid surface-coating strategy, which has been successfully evaluated in LiCoO2 -based-Li-ion cells under adverse conditions with industrial specifications for customer-demanding applications. The proposed coating strategy includes a first surface-coating of the as-prepared cathode powders (by sol-gel) and then an ultra-thin ceramic-oxide coating on their electrodes (by atomic-layer deposition). What makes it appealing for industry applications is that such a coating strategy can effectively maintain the integrity of materials under electro-mechanical stress, at the cathode particle and electrode- levels. Furthermore, it leads to improved energy-density and voltage retention at 4.55 V and 45 °C with highly loaded electrodes (≈24 mg.cm-2 ). Finally, the development of this coating technology for beyond-lithium-ion batteries could be a major research challenge, but one that is viable.",
+    "query": "high voltage cathode surface coating lithium ion"
+  },
+  {
+    "id": "https://openalex.org/W2766451031",
+    "doi": "10.1016/j.ensm.2017.10.012",
+    "title": "Three-dimensional pie-like current collectors for dendrite-free lithium metal anodes",
+    "date": "2017-10-19",
+    "authors": [
+      "Kang Yan",
+      "Bing Sun",
+      "Paul Richard Munroe",
+      "Guoxiu Wang"
+    ],
+    "journal": "Energy storage materials",
+    "url": "https://doi.org/10.1016/j.ensm.2017.10.012",
+    "pdf": "",
+    "cites": 146,
+    "type": "article",
+    "abstract": "",
+    "query": "three dimensional current collector lithium metal"
+  },
+  {
+    "id": "https://openalex.org/W3162811444",
+    "doi": "10.1021/acsami.1c03997",
+    "title": "3D Printed Lithium-Metal Full Batteries Based on a High-Performance Three-Dimensional Anode Current Collector",
+    "date": "2021-05-20",
+    "authors": [
+      "Chenglong Chen",
+      "Shaopeng Li",
+      "Peter H. L. Notten",
+      "Yuehua Zhang",
+      "Qingli Hao",
+      "Xiaogang Zhang",
+      "Lei Wu"
+    ],
+    "journal": "ACS Applied Materials & Interfaces",
+    "url": "https://doi.org/10.1021/acsami.1c03997",
+    "pdf": "",
+    "cites": 86,
+    "type": "article",
+    "abstract": "A three-dimensional (3D) printing method has been developed for preparing a lithium anode base on 3D-structured copper mesh current collectors. Through in situ observations and computer simulations, the deposition behavior and mechanism of lithium ions in the 3D copper mesh current collector are clarified. Benefiting from the characteristics that the large pores can transport electrolyte and provide space for dendrite growth, and the small holes guide the deposition of dendrites, the 3D Cu mesh anode exhibits excellent deposition and stripping capability (50 mAh cm-2), high-rate capability (50 mA cm-2), and a long-term stable cycle (1000 h). A full lithium battery with a LiFePO4 cathode based on this anode exhibits a good cycle life. Moreover, a 3D fully printed lithium-sulfur battery with a 3D printed high-load sulfur cathode can easily charge mobile phones and light up 51 LED indicators, which indicates the great potential for the practicability of lithium-metal batteries with the characteristic of high energy densities. Most importantly, this unique and simple strategy is also able to solve the dendrite problem of other secondary metal batteries. Furthermore, this method has great potential in the continuous mass production of electrodes.",
+    "query": "three dimensional current collector lithium metal"
+  },
+  {
+    "id": "https://openalex.org/W4406275540",
+    "doi": "10.1016/j.jpowsour.2025.236200",
+    "title": "Designing and constructing stable lithium metal anode by three-dimensional current collector modification with ultralow platinum",
+    "date": "2025-01-11",
+    "authors": [
+      "Xin Zhang",
+      "Sheng Huang",
+      "Min Xiao",
+      "Shuanjin Wang",
+      "Yuezhong Meng",
+      "Dongmei Han"
+    ],
+    "journal": "Journal of Power Sources",
+    "url": "https://doi.org/10.1016/j.jpowsour.2025.236200",
+    "pdf": "",
+    "cites": 24,
+    "type": "article",
+    "abstract": "",
+    "query": "three dimensional current collector lithium metal"
+  },
+  {
+    "id": "https://openalex.org/W4378979232",
+    "doi": "10.1016/j.mtener.2023.101341",
+    "title": "Super-three-dimensional lithiophilic Cu-based current collector for anode-free lithium metal battery",
+    "date": "2023-06-01",
+    "authors": [
+      "Nanrui Li",
+      "Tianqi Jia",
+      "Yanru Liu",
+      "Yunfei Ouyang",
+      "Yao Lv",
+      "Geng Zhong",
+      "Yufeng Wang",
+      "Bo Sun",
+      "Sirong Lu",
+      "Shifei Huang",
+      "Feiyu Kang",
+      "Yidan Cao"
+    ],
+    "journal": "Materials Today Energy",
+    "url": "https://doi.org/10.1016/j.mtener.2023.101341",
+    "pdf": "",
+    "cites": 53,
+    "type": "article",
+    "abstract": "",
+    "query": "three dimensional current collector lithium metal"
+  }
+]
