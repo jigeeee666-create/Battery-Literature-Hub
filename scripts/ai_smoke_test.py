@@ -3,7 +3,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from daily_update import base_candidate, enrich_with_ai
+from daily_update import base_candidate, classify_metadata, enrich_with_ai
 
 
 def main() -> None:
@@ -19,6 +19,7 @@ def main() -> None:
         "interfacial stability in lithium metal batteries. The study evaluates plating "
         "and stripping behavior and reports improved cycling stability under the tested conditions."
     )
+    paper.update(classify_metadata(paper["title"], abstract))
     result = enrich_with_ai(paper, abstract, config["taxonomy"])
     print(json.dumps({
         "ok": True,
