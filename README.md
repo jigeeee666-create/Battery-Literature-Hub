@@ -68,18 +68,18 @@ Secrets：
 | 名称 | 必需性 | 用途 |
 | --- | --- | --- |
 | `OPENALEX_API_KEY` | 可选、建议 | 提高 OpenAlex 独立每日额度；基础检索也支持无 Key |
-| `AI_API_KEY` | 自动生成中文简读时必需 | OpenAI 兼容接口密钥，不应写进代码或仓库 |
+| `AI_API_KEY` | 自动生成中文简读时必需 | Kimi API 密钥，在 Kimi 开放平台创建；不应写进代码或仓库 |
 
-Variables：
+Variables（均有默认值，通常无需配置）：
 
-| 名称 | 必需性 | 示例／说明 |
+| 名称 | 必需性 | 默认值／说明 |
 | --- | --- | --- |
-| `AI_BASE_URL` | 使用 AI 时必需 | 服务商的 OpenAI 兼容根地址，例如 `https://provider.example/v1` |
-| `AI_MODEL` | 使用 AI 时必需 | 该服务商支持的模型名 |
+| `AI_BASE_URL` | 可选 | 默认 `https://api.moonshot.cn/v1` |
+| `AI_MODEL` | 可选 | 默认 `kimi-k3.1-pro` |
 | `AI_RESPONSE_JSON` | 可选 | 默认 `1`；接口不支持 JSON mode 时设为 `0` |
 | `CROSSREF_MAILTO` | 可选、建议 | Crossref polite pool 联系邮箱 |
 
-若三个 AI 配置未完整提供，检索与写回仍会运行，但新条目保留“待中文审校”，不会生成虚构中文内容。
+只需配置 `AI_API_KEY` 即可使用 Kimi；`AI_BASE_URL` 和 `AI_MODEL` 可留空。未配置密钥时，检索与写回仍会运行，但新条目保留“待中文审校”，不会生成虚构中文内容。
 
 ### 本地运行更新
 

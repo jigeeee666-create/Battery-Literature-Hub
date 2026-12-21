@@ -263,10 +263,10 @@ def parse_ai_json(content: str) -> dict[str, Any]:
 
 def enrich_with_ai(paper: dict[str, Any], abstract: str, taxonomy: dict[str, list[str]]) -> dict[str, Any]:
     api_key = os.environ.get("AI_API_KEY", "").strip()
-    base_url = os.environ.get("AI_BASE_URL", "").strip()
-    model = os.environ.get("AI_MODEL", "").strip()
-    if not api_key or not base_url or not model:
-        raise RuntimeError("AI_API_KEY、AI_BASE_URL 和 AI_MODEL 未完整配置")
+    base_url = os.environ.get("AI_BASE_URL", "").strip() or "https://api.moonshot.cn/v1"
+    model = os.environ.get("AI_MODEL", "").strip() or "kimi-k3.1-pro"
+    if not api_key:
+        raise RuntimeError("AI_API_KEY 未配置")
     endpoint = base_url.rstrip("/")
     if not endpoint.endswith("/chat/completions"):
         endpoint += "/chat/completions"
@@ -279,12 +279,14 @@ def enrich_with_ai(paper: dict[str, Any], abstract: str, taxonomy: dict[str, lis
     payload: dict[str, Any] = {
         "model": model,
         "temperature": 0.2,
-        "max_tokens": 1600,
+        "max_completion_tokens": 4000,
         "messages": [
             {"role": "system", "content": "你是严谨的电池研究文献编辑。只根据给定题名和摘要工作，不编造信息。"},
             {"role": "user", "content": json.dumps(prompt, ensure_ascii=False)},
         ],
     }
+    if model.startswith("kimi-k3"):
+        payload["reasoning_effort"] = "low"
     if os.environ.get("AI_RESPONSE_JSON", "1") != "0":
         payload["response_format"] = {"type": "json_object"}
     data = request_json(endpoint, headers={"Authorization": f"Bearer {api_key}"}, payload=payload, timeout=100, retries=2)
@@ -413,7 +415,7 @@ def run_update(
     prepared.sort(key=lambda item: (item[0].get("date", ""), item[1], item[0]["title"]), reverse=True)
     selected = [row for row, _ in prepared[:max_new]]
 
-    ai_enabled = ai_enricher is not None or all(os.environ.get(name) for name in ("AI_API_KEY", "AI_BASE_URL", "AI_MODEL"))
+    ai_enabled = ai_enricher is not None or bool(os.environ.get("AI_API_KEY", "").strip())
     ai_status: dict[str, Any] = {"configured": ai_enabled, "generated": 0, "failed": []}
     new_papers = []
     for candidate in selected:
