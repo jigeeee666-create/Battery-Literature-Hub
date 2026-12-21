@@ -130,6 +130,58 @@
     "classic": false
   },
   {
+    "id": "crossref-10.1021/acsenergylett.6c01820",
+    "doi": "10.1021/acsenergylett.6c01820",
+    "title": "Using Lithium–Silver Alloys to Suppress Contact Loss at the Lithium Metal–Solid Electrolyte Interface in Solid State Batteries",
+    "authors": [
+      "Shomaz Ul Haq",
+      "Shawn K. Reeves",
+      "Andrew M. Ullman",
+      "Md Salman Rabbi Limon",
+      "Muhammad Zain Sarwar",
+      "Robert L. Sacci",
+      "Ritu Sahore",
+      "Zeeshan Ahmad",
+      "Michael J. Zachman",
+      "Andrew S. Westover"
+    ],
+    "journal": "ACS Energy Letters",
+    "date": "2026-12-21",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acsenergylett.6c01820",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acsenergylett.6c01820",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1021/acsenergylett.6c01820",
+    "type": "article",
+    "topics": [
+      "li-electrolyte"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "电解液",
+      "界面"
+    ],
+    "objects": [
+      "负极－电解液界面",
+      "锂金属",
+      "锂金属界面"
+    ],
+    "strategies": [
+      "沉积／剥离行为"
+    ],
+    "performance": [
+      "高能量密度"
+    ],
+    "titleZh": "",
+    "summary": "已完成自动规则初筛；配置 AI 接口后可生成中文题名与简读。当前请依据原文补充中文内容并核对标签。",
+    "summaryBasis": "自动规则初筛 · 待中文审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "根据题名、摘要关键词及检索主题初筛，尚未完成全文语义复核。",
+    "classic": false
+  },
+  {
     "id": "crossref-10.1002/adma.76200",
     "doi": "10.1002/adma.76200",
     "title": "Dynamic Bond Chemistry Regulated Self‐Healing Poly(thiourea) Electrolyte for Solid‐State Lithium‐Metal Batteries",
