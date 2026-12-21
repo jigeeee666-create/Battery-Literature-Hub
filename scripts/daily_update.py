@@ -278,7 +278,6 @@ def enrich_with_ai(paper: dict[str, Any], abstract: str, taxonomy: dict[str, lis
     }
     payload: dict[str, Any] = {
         "model": model,
-        "temperature": 0.2,
         "max_completion_tokens": 4000,
         "messages": [
             {"role": "system", "content": "你是严谨的电池研究文献编辑。只根据给定题名和摘要工作，不编造信息。"},
@@ -286,7 +285,10 @@ def enrich_with_ai(paper: dict[str, Any], abstract: str, taxonomy: dict[str, lis
         ],
     }
     if model.startswith("kimi-k3"):
+        payload["temperature"] = 1
         payload["reasoning_effort"] = "low"
+    else:
+        payload["temperature"] = 0.2
     if os.environ.get("AI_RESPONSE_JSON", "1") != "0":
         payload["response_format"] = {"type": "json_object"}
     data = request_json(endpoint, headers={"Authorization": f"Bearer {api_key}"}, payload=payload, timeout=100, retries=2)
