@@ -104,6 +104,51 @@
     "classic": false
   },
   {
+    "id": "crossref-10.20517/energyz.2026.38",
+    "doi": "10.20517/energyz.2026.38",
+    "title": "Electrochemical recycling of spent lithium-ion battery cathodes: from reaction mechanisms to process design",
+    "authors": [
+      "Chenyue Jiang",
+      "Zhanfeng Ma",
+      "Yufei Zhao",
+      "Bing Sun",
+      "Jinqiang Zhang",
+      "Guoxiu Wang",
+      "Hao Liu"
+    ],
+    "journal": "Energy Z",
+    "date": "2026-12-22",
+    "cites": 0,
+    "url": "https://doi.org/10.20517/energyz.2026.38",
+    "pdf": "",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.20517/energyz.2026.38",
+    "type": "article",
+    "topics": [
+      "li-cathode"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "全电池",
+      "正极",
+      "电解液",
+      "隔膜"
+    ],
+    "objects": [
+      "正极－电解液界面"
+    ],
+    "strategies": [],
+    "performance": [],
+    "titleZh": "废旧锂离子电池正极的电化学回收：从反应机理到过程设计",
+    "summary": "本文综述电化学驱动废旧锂离子电池正极选择性回收与再生的进展，按界面直接电子转移、电生酸性浸出剂或活性物种、可溶氧化还原对介导三类机制构建机理与电池层级框架；比较析氢、析氧、污染物转化和小分子氧化等对电极反应对槽压、能耗、产物分布及过程价值的影响，并讨论异质原料、界面稳定、膜与电解液兼容、传质、分离和放大挑战，提出连续运行、严格评价及数据驱动优化方向。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "题名与摘要明确聚焦废旧锂离子电池正极的电化学回收，并讨论电解液、隔膜兼容性及全电池反应构型；摘要涉及电极—固体界面和界面稳定性，故保留正极－电解液界面对象标签。未明确具体正极材料体系，也未涉及标签范围内的改性策略或性能工况。",
+    "classic": false
+  },
+  {
     "id": "crossref-10.3389/fchem.2026.2052227",
     "doi": "10.3389/fchem.2026.2052227",
     "title": "Polymer binders for silicon-based anodes in lithium-ion batteries: interfacial mechanisms, structural design and multifunctional strategies",
@@ -219,18 +264,26 @@
       "锂金属电池"
     ],
     "components": [
-      "正极"
+      "正极",
+      "电解液"
     ],
     "objects": [
-      "锂金属"
+      "卤化物固态电解质",
+      "转化型正极",
+      "锂金属",
+      "锂金属全电池"
     ],
     "strategies": [],
-    "performance": [],
-    "titleZh": "",
-    "summary": "来源仅提供题录，未提供摘要。请阅读原文后补充中文简读，并核对自动标签。",
-    "summaryBasis": "自动题录初筛 · 缺摘要",
+    "performance": [
+      "长循环",
+      "高库仑效率",
+      "高能量密度"
+    ],
+    "titleZh": "石墨正极中的可逆氟化学用于全固态锂金属电池",
+    "summary": "针对Li||CF1.1一次电池因强C–F和Li–F键难以可逆的问题，研究在全固态石墨基电池中采用含溴、碘的卤化物阴极电解质，充电时在石墨内形成IBrF2，介导氟可逆嵌入与脱出。该路径削弱C–F结合并降低LiF氧化难度，提升放电电位和初始库仑效率，使正极获得较高比容量、能量密度及千次循环保持能力，为高能锂电池的可逆氟转化化学提供方案。",
+    "summaryBasis": "Kimi 归纳自题名与出版社页面原摘要 · 非完整译文 · 待人工审校",
     "reviewStatus": "待审核",
-    "classificationReason": "仅根据题名关键词及检索主题初筛，来源未提供摘要。",
+    "classificationReason": "研究面向全固态锂金属电池，以氟化石墨转化型正极和卤化物阴极电解质为核心，利用溴、碘氧化还原介体实现可逆氟化学；摘要报告了高能量密度、长循环和高初始库仑效率。",
     "classic": false
   },
   {
