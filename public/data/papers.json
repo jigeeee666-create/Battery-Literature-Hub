@@ -149,6 +149,64 @@
     "classic": false
   },
   {
+    "id": "crossref-10.1021/acsami.6c21382",
+    "doi": "10.1021/acsami.6c21382",
+    "title": "A Solvation-Regulating Flame-Retardant Electrolyte for Wide-Temperature and Long-Life SPAN-Based Lithium-Sulfur Batteries",
+    "authors": [
+      "Jiajin Li",
+      "Ruoxi Niu",
+      "Haoyu Qi",
+      "Jinze Song",
+      "Yunling Wu",
+      "Lili Liu",
+      "Guoxing Li",
+      "Lijun Fu",
+      "Yuping Wu"
+    ],
+    "journal": "ACS Applied Materials &amp; Interfaces",
+    "date": "2026-12-22",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acsami.6c21382",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c21382",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1021/acsami.6c21382",
+    "type": "article",
+    "topics": [
+      "li-electrolyte",
+      "na-electrolyte"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "电解液",
+      "界面"
+    ],
+    "objects": [
+      "正极－电解液界面",
+      "硫正极",
+      "负极－电解液界面",
+      "锂金属"
+    ],
+    "strategies": [
+      "溶剂化结构",
+      "阻燃"
+    ],
+    "performance": [
+      "安全性",
+      "宽温域",
+      "贫电解液",
+      "长循环",
+      "高负载"
+    ],
+    "titleZh": "面向宽温域长寿命SPAN基锂硫电池的溶剂化调控阻燃电解液",
+    "summary": "针对Li-SPAN电池安全性与宽温循环难题，研究以PC、FEC和TPOS构建阻燃硅氧烷电解液。TPOS兼具共溶剂与阻燃剂作用，通过部分替代PC进入Li+溶剂化鞘，弱化配位并促进界面去溶剂化，同时在锂金属负极和SPAN正极形成有机—无机杂化界面膜。所得电池室温1 C循环400次容量保持率为95%，并可在−20至60 °C运行；高面载和较低电解液用量下，60 °C、0.5 C循环超过100次。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究以TPOS调控Li+溶剂化并赋予电解液阻燃功能，同时稳定SPAN正极和锂金属负极界面；400次循环、−20至60 °C运行及高面载、低电解液用量条件分别支持长循环、宽温域、高负载和贫电解液标签。",
+    "classic": false
+  },
+  {
     "id": "crossref-10.3389/fchem.2026.2052227",
     "doi": "10.3389/fchem.2026.2052227",
     "title": "Polymer binders for silicon-based anodes in lithium-ion batteries: interfacial mechanisms, structural design and multifunctional strategies",
@@ -1308,6 +1366,57 @@
     "summaryBasis": "自动题录初筛 · 缺摘要",
     "reviewStatus": "待审核",
     "classificationReason": "仅根据题名关键词及检索主题初筛，来源未提供摘要。",
+    "classic": false
+  },
+  {
+    "id": "europepmc-MED-43222770",
+    "doi": "10.1016/j.jhazmat.2026.144553",
+    "title": "Redox-phosphate coupling enables integrated recycling of spent LFP and NCM cathodes.",
+    "authors": [
+      "Xiao L",
+      "Han F",
+      "Cao Q",
+      "Wei K",
+      "Li H",
+      "Huang S",
+      "Yan H",
+      "Yang G",
+      "Yi G",
+      "Liu T",
+      "Yang L",
+      "Luo X"
+    ],
+    "journal": "Journal of hazardous materials",
+    "date": "2026-12-18",
+    "cites": 0,
+    "url": "https://doi.org/10.1016/j.jhazmat.2026.144553",
+    "pdf": "",
+    "source": "Europe PMC",
+    "sourceId": "https://europepmc.org/article/MED/43222770",
+    "type": "article",
+    "topics": [
+      "li-cathode"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "正极"
+    ],
+    "objects": [
+      "其他层状氧化物",
+      "磷酸铁锂",
+      "高镍层状氧化物"
+    ],
+    "strategies": [
+      "沉积／剥离行为"
+    ],
+    "performance": [],
+    "titleZh": "氧化还原-磷酸盐耦合实现废旧磷酸铁锂与三元正极的一体化回收",
+    "summary": "该研究以废旧磷酸铁锂正极衍生的酸性富Fe2+浸出液作为预制还原介质，用于废旧NCM正极回收。Fe2+还原高价镍、钴、锰物种，在35 ℃、40 min、40 mL g−1的温和条件下使锂、镍、钴、锰提取率均超过95%。与直接共浸出不同，预制浸出液可使Fe2+供给匹配NCM溶解的还原需求；其中固有磷酸根将生成的Fe3+选择性固定为FePO4，镍钴锰则留存溶液以便下游分离。该策略适用于NCM111、NCM622和NCM811，评估模型中净利润为3.34美元kg−1，较传统NCM湿法冶金高149.2%。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为废旧锂离子电池的NCM与磷酸铁锂正极及其湿法回收，故归入锂离子电池、正极、磷酸铁锂；NCM811对应高镍层状氧化物，NCM111与NCM622并入其他层状氧化物。论文属于资源回收与浸出分离，不涉及电极沉积／剥离行为，且所给策略和性能标签均无确切对应项，故留空。",
     "classic": false
   },
   {

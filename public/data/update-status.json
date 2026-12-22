@@ -1,21 +1,21 @@
 {
-  "lastRun": "2026-12-22T11:10:10.973679+00:00",
+  "lastRun": "2026-12-22T23:51:17.249687+00:00",
   "windowStart": "2026-12-10",
   "windowEnd": "2026-12-22",
   "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
   "earliestDate": "2026-12-10",
   "removedByDateCutoff": 0,
-  "existing": 44,
-  "uniqueDoisBeforeTitleMerge": 311,
-  "duplicateTitles": 43,
-  "uniqueCandidates": 268,
-  "eligibleNew": 55,
-  "skippedLowEvidence": 213,
-  "added": 55,
-  "total": 99,
+  "existing": 99,
+  "uniqueDoisBeforeTitleMerge": 313,
+  "duplicateTitles": 99,
+  "uniqueCandidates": 214,
+  "eligibleNew": 2,
+  "skippedLowEvidence": 212,
+  "added": 2,
+  "total": 101,
   "ai": {
     "configured": true,
-    "generated": 43,
+    "generated": 2,
     "failed": []
   },
   "sources": {
@@ -28,7 +28,7 @@
     "Europe PMC": {
       "queries": 14,
       "successfulQueries": 14,
-      "retrieved": 130,
+      "retrieved": 142,
       "errors": []
     },
     "Crossref": {
