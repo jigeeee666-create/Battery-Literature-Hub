@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { ArrowDownUp, ArrowRight, BookOpenCheck, Bookmark, Check, ChevronDown, Database, Download, Filter, FlaskConical, Layers3, LoaderCircle, Plus, Search, X } from 'lucide-react'
+import { ArrowDownUp, ArrowRight, BookOpenCheck, Bookmark, CalendarDays, Check, ChevronDown, Database, Download, Filter, FlaskConical, Layers3, LoaderCircle, Plus, Search, X } from 'lucide-react'
 import FilterPanel from '../components/FilterPanel'
 import PaperCard from '../components/PaperCard'
 import PaperDialog from '../components/PaperDialog'
@@ -25,6 +25,13 @@ const VIEWS: { id: View; label: string }[] = [
 
 function readFavorites(): string[] {
   try { return JSON.parse(localStorage.getItem('battery-atlas-favorites-v1') || '[]') } catch { return [] }
+}
+
+function formatDateGroup(date: string) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return '日期待补充'
+  const parsed = new Date(`${date}T00:00:00Z`)
+  const weekday = new Intl.DateTimeFormat('zh-CN', { weekday: 'short', timeZone: 'UTC' }).format(parsed)
+  return `${date.slice(0, 4)} 年 ${Number(date.slice(5, 7))} 月 ${Number(date.slice(8, 10))} 日 · ${weekday}`
 }
 
 export default function Home() {
@@ -127,6 +134,17 @@ export default function Home() {
     })
   }, [papers, filters, query, sort, descending, view, favorites])
 
+  const visiblePapers = filtered.slice(0, visibleCount)
+  const dateGroups: { date: string; papers: Paper[] }[] = []
+  if (sort === 'date') {
+    visiblePapers.forEach((paper) => {
+      const date = paper.date || 'unknown'
+      const group = dateGroups.find((item) => item.date === date)
+      if (group) group.papers.push(paper)
+      else dateGroups.push({ date, papers: [paper] })
+    })
+  }
+
   const selectedPaper = papers.find((paper) => paper.doi === selectedDoi) || null
   const activeFilterCount = Object.values(filters).reduce((sum, values) => sum + values.length, 0)
   const pendingCount = papers.filter((paper) => paper.reviewStatus === '待审核').length
@@ -157,6 +175,9 @@ export default function Home() {
     setQuery('')
     setNotice('题录已添加，并完成规则初筛；请继续人工审校')
   }
+  const renderPaper = (paper: Paper) => (
+    <PaperCard key={paper.doi} paper={paper} favorite={favorites.includes(paper.doi)} onFavorite={() => setFavorites((current) => current.includes(paper.doi) ? current.filter((doi) => doi !== paper.doi) : [...current, paper.doi])} onOpen={() => setSelectedDoi(paper.doi)} onTag={toggleFilter} />
+  )
 
   return (
     <div className="app-shell">
@@ -237,9 +258,21 @@ export default function Home() {
 
             {!hydrated ? <div className="loading-state"><LoaderCircle className="animate-spin" size={24} />正在读取文献库…</div> : loadError ? <div className="empty-state"><Database size={30} /><h2>数据暂时无法读取</h2><p>{loadError}</p></div> : (
               <>
-                <div className="paper-list">
-                  {filtered.slice(0, visibleCount).map((paper) => <PaperCard key={paper.doi} paper={paper} favorite={favorites.includes(paper.doi)} onFavorite={() => setFavorites((current) => current.includes(paper.doi) ? current.filter((doi) => doi !== paper.doi) : [...current, paper.doi])} onOpen={() => setSelectedDoi(paper.doi)} onTag={toggleFilter} />)}
-                </div>
+                {sort === 'date' ? (
+                  <div className="date-groups">
+                    {dateGroups.map((group) => (
+                      <section className="date-group" key={group.date} aria-label={`${formatDateGroup(group.date)}发表的文献`}>
+                        <header className="date-group-heading">
+                          <time dateTime={group.date === 'unknown' ? undefined : group.date}><CalendarDays size={16} />{formatDateGroup(group.date)}</time>
+                          <span>{group.papers.length} 篇</span>
+                        </header>
+                        <div className="paper-list">{group.papers.map(renderPaper)}</div>
+                      </section>
+                    ))}
+                  </div>
+                ) : (
+                  <div className="paper-list">{visiblePapers.map(renderPaper)}</div>
+                )}
                 {!filtered.length && <div className="empty-state"><BookOpenCheck size={32} /><h2>{view === 'favorites' ? '还没有收藏文献' : '没有找到匹配文献'}</h2><p>{view === 'favorites' ? '点击文献卡片右上角的书签，即可加入收藏。' : '试试减少筛选条件，或换一个关键词。'}</p><button type="button" className="secondary-button" onClick={resetAll}>查看全部文献<ArrowRight size={14} /></button></div>}
                 {visibleCount < filtered.length && <button type="button" className="load-more" onClick={() => setPagination({ key: listKey, count: visibleCount + 8 })}><Layers3 size={16} />加载更多<span>{Math.min(8, filtered.length - visibleCount)} 篇</span></button>}
               </>

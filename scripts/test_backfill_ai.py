@@ -32,10 +32,37 @@ class BackfillTests(unittest.TestCase):
         self.assertEqual(abstract, "Stable interface")
         self.assertEqual(source, "OpenAlex")
 
+    def test_publisher_metadata_is_used_when_databases_have_no_abstract(self):
+        abstract = (
+            "Li metal batteries require stable interfaces. This public abstract describes "
+            "the materials, experimental methods, electrochemical results and main conclusions "
+            "in enough detail to support a faithful Chinese research summary."
+        )
+        html = f'<html><head><meta name="citation_abstract" content="{abstract}"></head></html>'
+        with patch("backfill_ai.request_json", side_effect=RuntimeError("not found")):
+            with patch("backfill_ai.request_text", return_value=html):
+                found, source = abstract_from_doi("10.1000/publisher")
+        self.assertEqual(found, abstract)
+        self.assertEqual(source, "出版社页面")
+
+    def test_publisher_abstract_section_is_supported(self):
+        abstract = (
+            "A public article abstract with sufficient scientific detail about a sodium "
+            "ion cathode, its structural evolution, cycling stability and reaction mechanism. "
+            "The parser keeps this section while ignoring unrelated page navigation."
+        )
+        html = f'<div id="Abs1-content"><h2>Abstract</h2><p>{abstract}</p></div>'
+        with patch("backfill_ai.request_json", side_effect=RuntimeError("not found")):
+            with patch("backfill_ai.request_text", return_value=html):
+                found, source = abstract_from_doi("10.1000/section")
+        self.assertIn("sodium ion cathode", found)
+        self.assertEqual(source, "出版社页面")
+
     def test_missing_abstract_is_reported_without_ai(self):
         with patch("backfill_ai.request_json", side_effect=RuntimeError("not found")):
-            with self.assertRaisesRegex(ValueError, "not found"):
-                abstract_from_doi("10.1000/missing")
+            with patch("backfill_ai.request_text", side_effect=RuntimeError("not found")):
+                with self.assertRaisesRegex(ValueError, "not found"):
+                    abstract_from_doi("10.1000/missing")
 
 
 if __name__ == "__main__":

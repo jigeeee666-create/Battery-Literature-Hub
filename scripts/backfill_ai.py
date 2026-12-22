@@ -4,15 +4,20 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+from html.parser import HTMLParser
 import json
 import os
 import time
+import urllib.error
 import urllib.parse
+import urllib.request
 from pathlib import Path
 from typing import Any
 
 from daily_update import (
+    USER_AGENT,
     atomic_write_json,
+    clean_markup,
     enrich_with_ai,
     normalize_crossref,
     normalize_doi,
@@ -29,8 +34,81 @@ def needs_backfill(paper: dict[str, Any]) -> bool:
     return not str(paper.get("titleZh", "")).strip() and str(paper.get("summaryBasis", "")).startswith("自动")
 
 
+class AbstractHTMLParser(HTMLParser):
+    """只提取出版社页面公开摘要，不读取正文或付费内容。"""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.metadata: list[str] = []
+        self.sections: list[str] = []
+        self._section_depth = 0
+        self._section_parts: list[str] = []
+        self._section_requires_heading = False
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        attributes = {key.lower(): (value or "") for key, value in attrs}
+        if tag.lower() == "meta":
+            field = (attributes.get("name") or attributes.get("property") or "").lower()
+            if field in {"citation_abstract", "dc.description", "description", "og:description"}:
+                self.metadata.append(attributes.get("content", ""))
+        if self._section_depth:
+            self._section_depth += 1
+            return
+        classes = set(attributes.get("class", "").split())
+        is_abstract = attributes.get("id") == "Abs1-content"
+        is_generic_section = "c-article-section__content" in classes
+        if is_abstract or is_generic_section:
+            self._section_depth = 1
+            self._section_parts = []
+            self._section_requires_heading = is_generic_section and not is_abstract
+
+    def handle_endtag(self, _tag: str) -> None:
+        if not self._section_depth:
+            return
+        self._section_depth -= 1
+        if not self._section_depth:
+            section = " ".join(self._section_parts)
+            if not self._section_requires_heading or clean_markup(section).lower().startswith("abstract"):
+                self.sections.append(section)
+            self._section_parts = []
+
+    def handle_data(self, data: str) -> None:
+        if self._section_depth:
+            self._section_parts.append(data)
+
+
+def request_text(url: str, *, timeout: int = 50, retries: int = 2) -> str:
+    request_headers = {"Accept": "text/html,application/xhtml+xml", "User-Agent": USER_AGENT}
+    for attempt in range(retries):
+        request = urllib.request.Request(url, headers=request_headers)
+        try:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                charset = response.headers.get_content_charset() or "utf-8"
+                return response.read(4_000_000).decode(charset, errors="replace")
+        except urllib.error.HTTPError as exc:
+            retryable = exc.code == 429 or exc.code >= 500
+            if not retryable or attempt == retries - 1:
+                raise RuntimeError(f"出版社页面 HTTP {exc.code}") from exc
+        except (urllib.error.URLError, TimeoutError) as exc:
+            if attempt == retries - 1:
+                raise RuntimeError(str(exc)) from exc
+        time.sleep(2 ** attempt)
+    raise RuntimeError("出版社页面请求失败")
+
+
+def abstract_from_publisher(doi: str) -> str:
+    html = request_text(f"https://doi.org/{urllib.parse.quote(doi, safe='/')}")
+    parser = AbstractHTMLParser()
+    parser.feed(html)
+    candidates = [clean_markup(value) for value in [*parser.metadata, *parser.sections]]
+    candidates = [value for value in candidates if len(value) >= 120]
+    if not candidates:
+        raise ValueError("出版社公开页面未提供摘要")
+    return max(candidates, key=len)
+
+
 def abstract_from_doi(doi: str) -> tuple[str, str]:
-    """按 DOI 依次查询三个来源，返回最长摘要及其来源。"""
+    """按 DOI 查询文献数据库，必要时回退到出版社公开摘要。"""
     normalized = normalize_doi(doi)
     if not normalized:
         raise ValueError("DOI 无效")
@@ -75,9 +153,17 @@ def abstract_from_doi(doi: str) -> tuple[str, str]:
         except Exception as exc:
             errors.append(f"Europe PMC: {str(exc)[:160]}")
 
+    if not rows:
+        try:
+            publisher_abstract = abstract_from_publisher(normalized)
+            if publisher_abstract:
+                rows.append((publisher_abstract, "出版社页面"))
+        except Exception as exc:
+            errors.append(f"出版社页面: {str(exc)[:160]}")
+
     if rows:
         return max(rows, key=lambda item: len(item[0]))
-    raise ValueError("；".join(errors) if errors else "三个来源均未提供摘要")
+    raise ValueError("；".join(errors) if errors else "四个来源均未提供摘要")
 
 
 def main() -> None:

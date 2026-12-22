@@ -114,6 +114,11 @@
 .sort-controls > button { min-height: 36px; padding: 0 10px; display: flex; align-items: center; gap: 5px; border: 1px solid var(--app-line); border-radius: 7px; background: var(--app-surface); color: var(--app-ink-soft); font-size: 12px; }
 
 .paper-list { display: grid; gap: 14px; }
+.date-groups { display: grid; gap: 30px; }
+.date-group-heading { min-height: 38px; margin-bottom: 12px; padding-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--app-line); }
+.date-group-heading time { display: inline-flex; align-items: center; gap: 8px; color: var(--app-ink); font-size: 14px; font-weight: 700; }
+.date-group-heading time svg { color: var(--app-teal); }
+.date-group-heading > span { color: var(--app-muted); font-size: 12px; white-space: nowrap; }
 .paper-card { background: var(--app-surface); border: 1px solid var(--app-line); border-radius: 12px; padding: 22px 24px 0; box-shadow: 0 4px 18px oklch(0.3 0.03 180 / 0.025); transition: border-color 180ms ease-out, box-shadow 180ms ease-out, transform 180ms ease-out; }
 .paper-card:hover { border-color: oklch(0.76 0.035 178); box-shadow: 0 8px 28px oklch(0.3 0.03 180 / 0.055); transform: translateY(-1px); }
 .paper-card-topline { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
