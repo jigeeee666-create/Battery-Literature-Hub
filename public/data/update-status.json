@@ -1,32 +1,32 @@
 {
-  "lastRun": "2026-12-21T23:50:14.638862+00:00",
-  "windowStart": "2026-12-18",
-  "windowEnd": "2026-12-21",
+  "lastRun": "2026-12-22T08:52:10.954464+00:00",
+  "windowStart": "2026-12-19",
+  "windowEnd": "2026-12-22",
   "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
   "existing": 46,
-  "uniqueDoisBeforeTitleMerge": 155,
-  "duplicateTitles": 23,
-  "uniqueCandidates": 132,
-  "eligibleNew": 0,
-  "skippedLowEvidence": 132,
-  "added": 0,
-  "total": 46,
+  "uniqueDoisBeforeTitleMerge": 131,
+  "duplicateTitles": 12,
+  "uniqueCandidates": 119,
+  "eligibleNew": 5,
+  "skippedLowEvidence": 114,
+  "added": 5,
+  "total": 51,
   "ai": {
     "configured": true,
-    "generated": 0,
+    "generated": 4,
     "failed": []
   },
   "sources": {
     "OpenAlex": {
       "queries": 14,
       "successfulQueries": 14,
-      "retrieved": 131,
+      "retrieved": 169,
       "errors": []
     },
     "Europe PMC": {
       "queries": 14,
       "successfulQueries": 14,
-      "retrieved": 8,
+      "retrieved": 3,
       "errors": []
     },
     "Crossref": {
@@ -51,5 +51,37 @@
     "na-interface",
     "li-full-cell",
     "na-full-cell"
-  ]
+  ],
+  "backfill": {
+    "lastRun": "2026-12-22T08:57:09.843541+00:00",
+    "selected": 23,
+    "generated": 17,
+    "missingAbstract": [
+      {
+        "doi": "10.1038/s41563-026-02814-0",
+        "reason": "三个来源均未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.ccr.2026.218927",
+        "reason": "三个来源均未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2026.242313",
+        "reason": "三个来源均未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2026.242298",
+        "reason": "三个来源均未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.matlet.2026.142173",
+        "reason": "三个来源均未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2026.242148",
+        "reason": "三个来源均未提供摘要"
+      }
+    ],
+    "failed": []
+  }
 }
