@@ -2,7 +2,7 @@
   "lookbackDays": 12,
   "earliestDate": "2026-12-10",
   "maxPerQuery": 20,
-  "maxNewPerRun": 100,
+  "maxNewPerRun": 30,
   "topics": [
     {
       "id": "li-cathode",
