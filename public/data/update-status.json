@@ -1,21 +1,21 @@
 {
-  "lastRun": "2026-12-22T10:54:43.204665+00:00",
+  "lastRun": "2026-12-22T11:10:10.973679+00:00",
   "windowStart": "2026-12-10",
   "windowEnd": "2026-12-22",
   "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
   "earliestDate": "2026-12-10",
   "removedByDateCutoff": 0,
-  "existing": 14,
+  "existing": 44,
   "uniqueDoisBeforeTitleMerge": 311,
-  "duplicateTitles": 13,
-  "uniqueCandidates": 298,
-  "eligibleNew": 85,
+  "duplicateTitles": 43,
+  "uniqueCandidates": 268,
+  "eligibleNew": 55,
   "skippedLowEvidence": 213,
-  "added": 30,
-  "total": 44,
+  "added": 55,
+  "total": 99,
   "ai": {
     "configured": true,
-    "generated": 25,
+    "generated": 43,
     "failed": []
   },
   "sources": {
@@ -34,7 +34,7 @@
     "Crossref": {
       "queries": 14,
       "successfulQueries": 14,
-      "retrieved": 280,
+      "retrieved": 278,
       "errors": []
     }
   },
