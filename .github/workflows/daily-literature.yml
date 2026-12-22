@@ -13,6 +13,11 @@ on:
         required: false
         default: false
         type: boolean
+      backfill_ai:
+        description: 'Backfill Chinese titles and briefs for existing pending papers'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -55,6 +60,16 @@ jobs:
         if: github.event_name == 'workflow_dispatch' && inputs.ai_smoke_test
         run: python scripts/ai_smoke_test.py
         env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY || secrets.BATTERY_PAPER }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          AI_RESPONSE_JSON: ${{ vars.AI_RESPONSE_JSON }}
+
+      - name: Backfill existing papers with Kimi
+        if: github.event_name == 'workflow_dispatch' && inputs.backfill_ai
+        run: python scripts/backfill_ai.py
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           AI_API_KEY: ${{ secrets.AI_API_KEY || secrets.BATTERY_PAPER }}
           AI_BASE_URL: ${{ vars.AI_BASE_URL }}
           AI_MODEL: ${{ vars.AI_MODEL }}
