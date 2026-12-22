@@ -1,32 +1,34 @@
 {
-  "lastRun": "2026-12-22T09:28:02.861865+00:00",
-  "windowStart": "2026-12-19",
+  "lastRun": "2026-12-22T10:21:30.076731+00:00",
+  "windowStart": "2026-12-20",
   "windowEnd": "2026-12-22",
   "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
-  "existing": 51,
-  "uniqueDoisBeforeTitleMerge": 131,
-  "duplicateTitles": 17,
-  "uniqueCandidates": 114,
-  "eligibleNew": 1,
-  "skippedLowEvidence": 113,
-  "added": 1,
-  "total": 52,
+  "earliestDate": "2026-12-20",
+  "removedByDateCutoff": 38,
+  "existing": 14,
+  "uniqueDoisBeforeTitleMerge": 118,
+  "duplicateTitles": 14,
+  "uniqueCandidates": 104,
+  "eligibleNew": 0,
+  "skippedLowEvidence": 104,
+  "added": 0,
+  "total": 14,
   "ai": {
     "configured": true,
-    "generated": 1,
+    "generated": 0,
     "failed": []
   },
   "sources": {
     "OpenAlex": {
       "queries": 14,
       "successfulQueries": 14,
-      "retrieved": 169,
+      "retrieved": 127,
       "errors": []
     },
     "Europe PMC": {
       "queries": 14,
       "successfulQueries": 14,
-      "retrieved": 3,
+      "retrieved": 0,
       "errors": []
     },
     "Crossref": {
@@ -51,33 +53,5 @@
     "na-interface",
     "li-full-cell",
     "na-full-cell"
-  ],
-  "backfill": {
-    "lastRun": "2026-12-22T09:30:02.733988+00:00",
-    "selected": 6,
-    "generated": 1,
-    "missingAbstract": [
-      {
-        "doi": "10.1016/j.ccr.2026.218927",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.jpowsour.2026.242313",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.jpowsour.2026.242298",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.matlet.2026.142173",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.jpowsour.2026.242148",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      }
-    ],
-    "failed": []
-  }
+  ]
 }
