@@ -682,5 +682,1512 @@
     "reviewStatus": "待审核",
     "classificationReason": "仅根据题名关键词及检索主题初筛，来源未提供摘要。",
     "classic": false
+  },
+  {
+    "id": "W7252894476",
+    "doi": "10.1038/s41467-026-81238-5",
+    "title": "Synergistic electrolyte–negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure",
+    "authors": [
+      "Chaochao Wei",
+      "Jiayue Peng",
+      "Tianyu Lei",
+      "Bingkun Hu",
+      "Ranhao Wu",
+      "Pengwen Xiong",
+      "Ben Xu",
+      "Ze Chen",
+      "Yuanhang Wang",
+      "Yang Shao",
+      "Linfeng Peng",
+      "Xi Chen",
+      "Jia Xie",
+      "Liangliang Li"
+    ],
+    "journal": "Nature Communications",
+    "date": "2026-12-19",
+    "cites": 0,
+    "url": "https://doi.org/10.1038/s41467-026-81238-5",
+    "pdf": "https://www.nature.com/articles/s41467-026-81238-5_reference.pdf",
+    "source": "OpenAlex + Crossref",
+    "sourceId": "https://doi.org/10.1038/s41467-026-81238-5",
+    "type": "article",
+    "topics": [
+      "li-metal-anode"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "电解液",
+      "界面",
+      "负极"
+    ],
+    "objects": [
+      "晶界／颗粒内部界面",
+      "硫化物固态电解质",
+      "负极－固态电解质界面",
+      "负极－电解液界面",
+      "锂金属"
+    ],
+    "strategies": [
+      "合金化调控",
+      "枝晶抑制",
+      "沉积／剥离行为",
+      "缺陷调控",
+      "表面包覆",
+      "表面改性"
+    ],
+    "performance": [
+      "安全性",
+      "长循环",
+      "高能量密度"
+    ],
+    "titleZh": "面向低堆压无枝晶全固态锂金属电池的电解液–负极协同设计",
+    "summary": "针对硫化物全固态锂金属电池的枝晶问题，研究提出电解液—负极协同设计：以薄碘层包覆Li5.5PS4.5Cl1.5颗粒，利用碘与初生枝晶反应，限制其沿晶界扩展；在锂负极中引入少量碘和铟，改善锂传输与沉积均匀性，并形成富碘化锂SEI稳定界面。电池在2.5 MPa低堆压、2 C下循环2500次，容量保持率为70.1%，表明该策略可同时抑制晶界与负极侧的枝晶生长。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为硫化物全固态锂金属电池，通过电解质颗粒碘包覆、锂负极碘铟改性和富碘化锂SEI，协同调控晶界及负极界面的枝晶生长与沉积行为，并实现低堆压长循环。",
+    "classic": false
+  },
+  {
+    "id": "W7253822494",
+    "doi": "10.3390/batteries12120561",
+    "title": "Stabilizing Trisulfur Radical Anions Using an Electrolyte Design for Lithium–Sulfur Batteries with Fast Kinetics and Robust Interfacial Stability",
+    "authors": [
+      "Zhenqiang Guo",
+      "Yancai Zhang",
+      "Yanping Chen",
+      "Weihua Deng",
+      "RuiFen Zhang",
+      "Zhiyong Lei",
+      "杨武盖"
+    ],
+    "journal": "Batteries",
+    "date": "2026-12-19",
+    "cites": 0,
+    "url": "https://doi.org/10.3390/batteries12120561",
+    "pdf": "https://www.mdpi.com/2313-0105/12/12/561/pdf",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7253822494",
+    "type": "article",
+    "topics": [
+      "li-electrolyte"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "电解液",
+      "界面"
+    ],
+    "objects": [
+      "常规液态电解液",
+      "硫正极",
+      "负极－电解液界面",
+      "锂金属",
+      "锂金属界面"
+    ],
+    "strategies": [
+      "溶剂设计"
+    ],
+    "performance": [
+      "贫电解液",
+      "高温"
+    ],
+    "titleZh": "利用电解液设计稳定三硫自由基阴离子，实现锂硫电池快速动力学与稳健界面稳定性",
+    "summary": "针对贫电解液锂硫电池动力学迟缓与穿梭效应，研究提出含微量水和2-氟吡啶共溶剂的电解液。微量水促进三硫自由基阴离子生成、加速多硫化物转化，并在锂负极诱导生成LiOH；共溶剂可缓冲电极反应强度并分解形成LiF。二者协同构建LiOH/LiF富集SEI，抑制多硫化物对锂负极的腐蚀，改善室温循环性能，并在45℃下获得较高容量保持率。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究面向使用锂金属负极和硫正极的锂硫电池，通过微量水与2-氟吡啶共溶剂设计调控多硫化物转化及负极SEI，属于常规液态电解液与负极界面研究；明确涉及贫电解液条件和45℃高温循环。",
+    "classic": false
+  },
+  {
+    "id": "europepmc-MED-43216101",
+    "doi": "10.1002/smll.77219",
+    "title": "Recent Advances in Layered Oxide Cathodes for Sodium-Ion Batteries: Challenges, Structural Degradation, and Interfacial Engineering.",
+    "authors": [
+      "E S S",
+      "Liu H",
+      "Yan C",
+      "Zhang L",
+      "Neelakandan M",
+      "Lee SJ",
+      "Angaiah S"
+    ],
+    "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+    "date": "2026-12-19",
+    "cites": 0,
+    "url": "https://doi.org/10.1002/smll.77219",
+    "pdf": "",
+    "source": "OpenAlex + Europe PMC",
+    "sourceId": "https://europepmc.org/article/MED/43216101",
+    "type": "review",
+    "topics": [
+      "na-cathode"
+    ],
+    "systems": [
+      "钠离子电池"
+    ],
+    "components": [
+      "正极",
+      "界面"
+    ],
+    "objects": [
+      "其他层状氧化物"
+    ],
+    "strategies": [
+      "元素掺杂",
+      "结构稳定性",
+      "表面改性"
+    ],
+    "performance": [
+      "空气稳定性"
+    ],
+    "titleZh": "钠离子电池层状氧化物正极研究进展：挑战、结构退化与界面工程",
+    "summary": "本文综述钠离子电池层状过渡金属氧化物正极的研究进展，介绍O3、P2、P3和O2型晶体结构、可逆钠离子嵌入／脱出机制及电化学性能。针对结构不稳定、空气与水分敏感及不可逆相变等问题，重点梳理元素掺杂、阳离子有序化、表面处理和异质结构等改性方法，并讨论面向商业应用开发高稳定、高能效层状氧化物正极的潜在路径。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "文献为钠离子电池层状氧化物正极综述，内容涉及结构退化、空气／水分敏感性，以及掺杂、结构稳定和表面与界面改性。",
+    "classic": false
+  },
+  {
+    "id": "europepmc-MED-43210563",
+    "doi": "10.1021/acsnano.6c17665",
+    "title": "Selective Solvation Engineering Enables Stable Lithium Metal Batteries through Modulated Interphase Evolution.",
+    "authors": [
+      "Wu Q",
+      "Leibing C",
+      "Mei Y",
+      "Jonas A",
+      "Beckhoff B",
+      "Xie D",
+      "Cao S",
+      "Kochovski Z",
+      "Schmidt J",
+      "Lu L",
+      "Guo Y",
+      "Yang J",
+      "Lin S",
+      "Balducci A",
+      "Lu Y"
+    ],
+    "journal": "ACS nano",
+    "date": "2026-12-18",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acsnano.6c17665",
+    "pdf": "",
+    "source": "Europe PMC",
+    "sourceId": "https://europepmc.org/article/MED/43210563",
+    "type": "article",
+    "topics": [
+      "li-interface"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "全电池",
+      "电解液",
+      "界面"
+    ],
+    "objects": [
+      "正极－电解液界面",
+      "磷酸铁锂",
+      "负极－电解液界面",
+      "锂金属",
+      "锂金属全电池",
+      "锂金属界面"
+    ],
+    "strategies": [
+      "沉积／剥离行为",
+      "溶剂化结构",
+      "溶剂设计"
+    ],
+    "performance": [
+      "高负载"
+    ],
+    "titleZh": "选择性溶剂化工程通过调控界面演化实现稳定锂金属电池",
+    "summary": "研究以四乙氧基乙二醛与碳酸丙烯酯构建TPE混合电解液，通过多齿醚配位与极性碳酸酯溶剂化协同重组Li+配位环境。该结构降低界面传输与电荷转移阻力，抑制初始沉积副反应，形成薄且富有机物的SEI，并在循环中促进锂均匀沉积和SEI均匀演化。锂对称电池稳定循环，高负载磷酸铁锂全电池保持良好倍率与循环性能。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究通过混合溶剂调控Li+溶剂化结构及锂金属SEI演化，属于电解液与界面设计；采用锂对称电池和磷酸铁锂全电池验证，并涵盖高负载正极。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.1002/adfm.79441",
+    "doi": "10.1002/adfm.79441",
+    "title": "In situ Thermochemical Engineering of a Robust F‐Based Gradient Interphase for Dense Energy and Durable Sodium Metal Batteries",
+    "authors": [
+      "Jianqi Sun",
+      "Su Yan",
+      "Yanzhe Zhang",
+      "Yongli Wang",
+      "Wenwen Sun",
+      "Yang Li",
+      "Yankun Dou",
+      "Lili Qiu",
+      "Xilin Wang",
+      "Haibo Jin",
+      "Yongjie Zhao"
+    ],
+    "journal": "Advanced Functional Materials",
+    "date": "2026-12-18",
+    "cites": 0,
+    "url": "https://doi.org/10.1002/adfm.79441",
+    "pdf": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adfm.79441",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1002/adfm.79441",
+    "type": "article",
+    "topics": [
+      "na-interface"
+    ],
+    "systems": [
+      "钠金属电池"
+    ],
+    "components": [
+      "界面"
+    ],
+    "objects": [
+      "负极－电解液界面",
+      "钠金属",
+      "钠金属全电池",
+      "钠金属界面"
+    ],
+    "strategies": [
+      "枝晶抑制",
+      "沉积／剥离行为",
+      "表面改性"
+    ],
+    "performance": [
+      "低温",
+      "长循环"
+    ],
+    "titleZh": "原位热化学工程构筑稳健氟基梯度界面，实现高能量密度与长寿命钠金属电池",
+    "summary": "针对钠沉积不均、枝晶生长及固体电解质界面脆弱问题，研究提出原位热催化表面改性策略，通过化学势梯度扩散与电解液阴离子分解构筑富氟梯度界面，以均一化钠离子流、抑制枝晶并降低界面电荷转移阻抗。对称电池在0.5 mA cm−2下稳定运行1100 h；Na-KF||Na3V2(PO4)3全电池在3 C循环1800次后容量保持率为83%，且在−20 ℃下仍具长循环能力。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究聚焦钠金属负极－电解液界面及钠金属全电池，通过原位热催化表面改性构筑富氟梯度界面，调控钠沉积／剥离并抑制枝晶；全电池表现出长循环性能，并验证了−20 ℃低温运行能力。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.1002/adfm.80363",
+    "doi": "10.1002/adfm.80363",
+    "title": "Single‐Precursor Iodine‐Triggered Vapor Chemistry Enables a Graded Hybrid Interphase for Stable Lithium Metal Batteries",
+    "authors": [
+      "Dongjiang Chen",
+      "Zijun Wang",
+      "Shuying Wang",
+      "Tao Hou",
+      "Yang Tan",
+      "Chi Zhang",
+      "Zulong Liu",
+      "Tianyu Lei",
+      "Yanjiao Zhou",
+      "Yin Hu"
+    ],
+    "journal": "Advanced Functional Materials",
+    "date": "2026-12-18",
+    "cites": 0,
+    "url": "https://doi.org/10.1002/adfm.80363",
+    "pdf": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adfm.80363",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1002/adfm.80363",
+    "type": "article",
+    "topics": [
+      "li-interface"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "界面"
+    ],
+    "objects": [
+      "负极－电解液界面",
+      "软包／大尺寸验证",
+      "锂金属",
+      "锂金属全电池",
+      "锂金属界面",
+      "高镍层状氧化物"
+    ],
+    "strategies": [
+      "沉积／剥离行为",
+      "溶剂化结构",
+      "表面改性"
+    ],
+    "performance": [
+      "高能量密度"
+    ],
+    "titleZh": "单前驱体碘触发气相化学构建梯度杂化界面实现稳定锂金属电池",
+    "summary": "针对锂金属负极界面退化与非活性锂累积，研究以全氟丁基碘为单一前驱体，经碘触发气相化学构建梯度杂化人工SEI：内层富含LiF/LiI，外层为柔顺氟碳有机相。该结构协同抑制电子泄漏和电解液还原，调节界面溶剂化并缓冲应力，促进去溶剂化、离子迁移与均匀锂沉积。采用商用碳酸酯电解液的NCM811锂金属软包电池循环90次后容量保持76.2%，显示该策略的可扩展潜力。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究通过气相化学在锂金属表面构建梯度杂化人工SEI，涉及界面溶剂化调节和锂沉积行为改善，并以NCM811正极的锂金属软包全电池验证；高能量密度为摘要所述应用背景。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.1002/adfm.80311",
+    "doi": "10.1002/adfm.80311",
+    "title": "Dual‐Piezoelectric Electrolyte With Printing‐Induced Polar Phase for Stable Solid State Sodium Metal Batteries",
+    "authors": [
+      "Weiqi Kuang",
+      "Zhibiao Cui",
+      "Yiyan Cai",
+      "Mengyao Tang",
+      "Zhihao Xu",
+      "Shouyuan Zhong",
+      "Yang Bai",
+      "Ji Zhou",
+      "Ya‐yun Li"
+    ],
+    "journal": "Advanced Functional Materials",
+    "date": "2026-12-18",
+    "cites": 0,
+    "url": "https://doi.org/10.1002/adfm.80311",
+    "pdf": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adfm.80311",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1002/adfm.80311",
+    "type": "article",
+    "topics": [
+      "na-electrolyte"
+    ],
+    "systems": [
+      "钠金属电池"
+    ],
+    "components": [
+      "电解液"
+    ],
+    "objects": [
+      "复合固态电解质",
+      "钠金属",
+      "钠金属全电池"
+    ],
+    "strategies": [
+      "三维骨架",
+      "枝晶抑制",
+      "沉积／剥离行为"
+    ],
+    "performance": [
+      "长循环"
+    ],
+    "titleZh": "具有打印诱导极性相的双压电电解质用于稳定固态钠金属电池",
+    "summary": "该研究构建含羟基NaNbO₃纳米颗粒与PVDF的双压电复合固态电解质，利用颗粒诱导极性β相及协同压电效应抑制钠枝晶，并促进盐解离和Na⁺传输。电解质离子电导率达5.0×10⁻⁴ S cm⁻¹，对称电池稳定运行逾1000 h，全电池500圈后容量保持率90.1%。常温直写3D打印还实现按需成形、器件集成及β相富集，使全电池稳定循环逾1800圈。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为NaNbO₃/PVDF复合固态电解质及其在固态钠金属电池中的应用，重点涉及钠沉积稳定与枝晶抑制，并通过钠对称电池和钠金属全电池验证长循环性能。3D打印用于电解质成形与器件集成，摘要未明确其为三维骨架，故不作该策略标注。",
+    "classic": false
+  },
+  {
+    "id": "W7252847371",
+    "doi": "10.1002/ange-26-23387",
+    "title": "Desodiated Interlayer Configuration Induced by Retained Co-Intercalated Solvent Molecules Boosts Fast Sodium Storage in Hard Carbon Anodes.",
+    "authors": [
+      "Yuteng Gong",
+      "Yu Li",
+      "Xin Ya Feng",
+      "Zhenzhen Fu",
+      "Qiannan Zhou",
+      "Ripeng Zhang",
+      "Huanyu Li",
+      "Chuan Kun Wu",
+      "Ying Bai"
+    ],
+    "journal": "Angewandte Chemie (International ed. in English)",
+    "date": "2026-12-18",
+    "cites": 0,
+    "url": "https://doi.org/10.1002/ange-26-23387",
+    "pdf": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/ange-26-23387",
+    "source": "OpenAlex + Crossref",
+    "sourceId": "https://europepmc.org/article/MED/43210957",
+    "type": "article",
+    "topics": [
+      "na-anode",
+      "na-electrolyte"
+    ],
+    "systems": [
+      "钠离子电池"
+    ],
+    "components": [
+      "电解液",
+      "负极"
+    ],
+    "objects": [
+      "硬碳",
+      "负极－电解液界面"
+    ],
+    "strategies": [],
+    "performance": [
+      "快充"
+    ],
+    "titleZh": "脱钠后共嵌入溶剂分子保留诱导的层间构型促进硬碳负极快速储钠",
+    "summary": "硬碳负极的倍率性能受电解液化学显著影响。研究指出，醚类电解液中，钠化过程发生的Na+–溶剂共嵌入在脱钠时不能完全逆转，部分溶剂因碳与溶剂的强相互作用滞留于碳层间。这些分子通过屏蔽效应减弱层间对Na+的约束，并作为结构支柱拓宽离子扩散通道，从而促进脱钠动力学及Na+再嵌入；酯类电解液中则几乎无此层间变化。该机制为高功率钠离子电池的电解液和碳结构设计提供依据。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为钠离子电池硬碳负极，核心比较醚类与酯类电解液中的共嵌入和脱钠行为，并揭示负极－电解液作用形成的溶剂保留层间构型；研究旨在提升快速储钠与脱钠动力学，因此标注快充。文章以机理揭示为主，未实施明确的材料或电解液设计策略，故策略标签不选。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.1021/acs.iecr.6c05209",
+    "doi": "10.1021/acs.iecr.6c05209",
+    "title": "Wide-Temperature SiOx-Based Lithium Slurry Batteries Enabled by Localized Solvation Modulation and Interphase Engineering",
+    "authors": [
+      "Shanshan Pan",
+      "Zhanzhan Ren",
+      "Xianli Song",
+      "Jiajia Li",
+      "Jie Yan",
+      "Haitao Zhang"
+    ],
+    "journal": "Industrial &amp; Engineering\nChemistry Research",
+    "date": "2026-12-18",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acs.iecr.6c05209",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acs.iecr.6c05209",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1021/acs.iecr.6c05209",
+    "type": "article",
+    "topics": [
+      "li-interface"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "电解液",
+      "界面",
+      "负极"
+    ],
+    "objects": [
+      "硅基",
+      "负极－电解液界面",
+      "软包／大尺寸验证"
+    ],
+    "strategies": [
+      "添加剂",
+      "溶剂化结构"
+    ],
+    "performance": [
+      "宽温域",
+      "高能量密度"
+    ],
+    "titleZh": "局域溶剂化调控与界面工程实现宽温域SiOx基锂浆料电池",
+    "summary": "针对SiOx基锂浆料电池电极－电解液界面不稳定、极端温度下容量快速衰减的问题，研究引入LiDFBOP添加剂：DFBOP−经草酸羰基氧配位部分进入Li+溶剂化鞘，其离子对在SiOx表面富集并优先于碳酸酯溶剂和LiTFSI还原，形成含LiF与LixPOyFz的富无机界面，在适应SiOx体积膨胀的同时维持宽温域内快速Li+传输与界面完整性。优化浆料25℃循环100次容量保持85.6%，并在−10至60℃稳定运行；软包电池与反应器分别稳定运行超50次循环和800小时，展示了实用可行性。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "体系为SiOx负极的锂浆料电池，归锂离子电池；工作以LiDFBOP添加剂调控Li+溶剂化结构并原位构建SiOx负极－电解液界面，故组件选负极、电解液、界面，对象选硅基与负极－电解液界面；摘要明确报道浆料软包电池及反应器验证，选软包／大尺寸验证；性能对应文中明确宣称的宽温域（−10至60℃）与高能量密度定位。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.1142/s1793292027500056",
+    "doi": "10.1142/s1793292027500056",
+    "title": "Sn@PPy Core-Shell Nanostructure as an Anode for Sodium-Ion Batteries via In-Situ Oxidative Polymerization",
+    "authors": [
+      "Guoju Zhang",
+      "Wenqiang Zhao",
+      "Yang-Yi Liu"
+    ],
+    "journal": "Nano",
+    "date": "2026-12-18",
+    "cites": 0,
+    "url": "https://doi.org/10.1142/s1793292027500056",
+    "pdf": "",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1142/s1793292027500056",
+    "type": "article",
+    "topics": [
+      "na-anode"
+    ],
+    "systems": [
+      "钠离子电池"
+    ],
+    "components": [
+      "负极"
+    ],
+    "objects": [
+      "合金型负极"
+    ],
+    "strategies": [
+      "合金化调控",
+      "结构稳定性",
+      "表面包覆"
+    ],
+    "performance": [
+      "长循环"
+    ],
+    "titleZh": "原位氧化聚合构筑Sn@PPy核壳纳米结构用作钠离子电池负极",
+    "summary": "针对锡合金负极的颗粒粉化与界面动力学迟缓问题，研究以一步原位氧化聚合制备Sn@PPy核壳复合负极。柔性聚吡咯壳层连续包覆锡颗粒且不改变其晶体结构，兼具结构缓冲与界面调控作用。该负极循环200次后容量为192.5 mAh g−1，1 C下达206.3 mAh g−1，均优于裸锡；动力学分析与循环后形貌表明，界面电荷转移和钠离子扩散得到改善，粉化受到抑制。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为钠离子电池锡基合金型负极，通过聚吡咯表面包覆提升结构稳定性并改善界面传输动力学，且给出了200次循环后的容量表现。",
+    "classic": false
+  },
+  {
+    "id": "W7166134531",
+    "doi": "10.1021/acs.energyfuels.6c04878",
+    "title": "Enhanced Rate Performance and Structural Stability of NASICON Na3Ti1− x Mo x Mn(PO4)3/C Cathode Materials via Mo Doping and Nitrogen-Doped Carbon Coating for Sodium-Ion Batteries",
+    "authors": [
+      "Yuhong Feng",
+      "Xingyi Feng",
+      "Guanrui Li",
+      "W Z Yang",
+      "Hanbo Zou",
+      "Shengzhou Chen"
+    ],
+    "journal": "Energy &amp; Fuels",
+    "date": "2026-12-18",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acs.energyfuels.6c04878",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acs.energyfuels.6c04878",
+    "source": "OpenAlex + Crossref",
+    "sourceId": "https://doi.org/10.1021/acs.energyfuels.6c04878",
+    "type": "article",
+    "topics": [
+      "na-cathode"
+    ],
+    "systems": [
+      "钠离子电池"
+    ],
+    "components": [
+      "正极"
+    ],
+    "objects": [
+      "其他聚阴离子正极"
+    ],
+    "strategies": [
+      "元素掺杂",
+      "结构稳定性",
+      "表面包覆"
+    ],
+    "performance": [
+      "长循环"
+    ],
+    "titleZh": "Mo掺杂与氮掺杂碳包覆协同提升NASICON型Na3Ti1−xMoxMn(PO4)3/C钠离子电池正极的倍率性能和结构稳定性",
+    "summary": "针对NASICON型Na3TiMn(PO4)3正极电子电导率偏低、Mn3+姜—泰勒效应及Na+/Mn2+混排问题，研究采用Mo6+取代钛位点，并以聚苯胺为氮源形成氮掺杂碳包覆层。Mo掺杂可稳定锰氧化还原反应并缩小带隙，碳包覆进一步改善倍率性能，协同提升材料的结构稳定性与储钠性能；改性样品在1C下循环500次后容量保持率为85.24%。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为NASICON磷酸盐钠离子电池正极，属于其他聚阴离子正极；Mo取代钛位点对应元素掺杂，氮掺杂碳层对应表面包覆，研究重点包括结构稳定性，且500次循环结果支持长循环标签。",
+    "classic": false
+  },
+  {
+    "id": "W7252911856",
+    "doi": "10.1016/j.jcis.2026.142224",
+    "title": "Core-shell engineering enables long-life FeMn-based Prussian blue cathodes for sodium-ion batteries",
+    "authors": [
+      "Xin Tan",
+      "Zhe Liu",
+      "Hongjie Tan",
+      "Zhenting Wu",
+      "Shuangyan Meng",
+      "Guohan Liu",
+      "Shanglong Peng"
+    ],
+    "journal": "Journal of Colloid and Interface Science",
+    "date": "2026-12-18",
+    "cites": 0,
+    "url": "https://doi.org/10.1016/j.jcis.2026.142224",
+    "pdf": "",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7252911856",
+    "type": "article",
+    "topics": [
+      "na-cathode"
+    ],
+    "systems": [
+      "钠离子电池"
+    ],
+    "components": [
+      "正极"
+    ],
+    "objects": [
+      "普鲁士蓝／白"
+    ],
+    "strategies": [],
+    "performance": [],
+    "titleZh": "",
+    "summary": "来源仅提供题录，未提供摘要。请阅读原文后补充中文简读，并核对自动标签。",
+    "summaryBasis": "自动题录初筛 · 缺摘要",
+    "reviewStatus": "待审核",
+    "classificationReason": "仅根据题名关键词及检索主题初筛，来源未提供摘要。",
+    "classic": false
+  },
+  {
+    "id": "europepmc-MED-43043635",
+    "doi": "10.1039/d6cc06562g",
+    "title": "Carbon interlayers in anode-free solid-state batteries: linking surface chemistry to lithium retention and recovery.",
+    "authors": [
+      "Pham TSH",
+      "Ryu J",
+      "Kim D",
+      "Park JW",
+      "Kim T"
+    ],
+    "journal": "Chemical communications (Cambridge, England)",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.1039/d6cc06562g",
+    "pdf": "",
+    "source": "Europe PMC",
+    "sourceId": "https://europepmc.org/article/MED/43043635",
+    "type": "review",
+    "topics": [
+      "li-metal-anode"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "界面",
+      "负极"
+    ],
+    "objects": [
+      "无负极体系",
+      "无负极全电池",
+      "正极－电解液界面",
+      "负极－电解液界面",
+      "锂金属"
+    ],
+    "strategies": [
+      "合金化调控",
+      "沉积／剥离行为",
+      "缺陷调控"
+    ],
+    "performance": [],
+    "titleZh": "无负极固态电池中的碳中间层：关联表面化学与锂的留存和回收",
+    "summary": "本文综述无负极固态电池中碳中间层对锂沉积、储存和剥离的影响，提出具有闭合检验条件的“锂账本”，追踪碳、合金、界面相和金属中的锂分配及放电返还，并尝试闭合已发表银—碳体系。文章评估缺陷、杂原子、金属种子、包覆、黏附及介孔碳和石墨烯结构，区分固态证据、液态电解液结果与未验证假设，主张依据匹配循环下的返锂量并权衡库存、质量和体积评价中间层，而非仅看形核过电位，并提出区分可逆储存、界面消耗和不可达金属的测量方案。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为原位形成锂金属负极的无负极固态电池，故归入锂金属电池、无负极体系及无负极全电池；重点讨论碳中间层、负极界面及锂沉积剥离，并评估银等合金化金属、缺陷和杂原子的作用。摘要未报告具体性能提升，故不选性能标签。",
+    "classic": false
+  },
+  {
+    "id": "W7252719677",
+    "doi": "10.3390/nano16241675",
+    "title": "Regulating Li Deposition and Interphase Chemistry via Pristine C60 Additive for Lithium Metal Batteries",
+    "authors": [
+      "Yu-Hang Ma",
+      "Jian-Biao Fan",
+      "Zi-Feng Zhang",
+      "Peng Du",
+      "Han‐Rui Tian",
+      "Shun‐Liu Deng",
+      "Su‐Yuan Xie"
+    ],
+    "journal": "Nanomaterials",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.3390/nano16241675",
+    "pdf": "https://www.mdpi.com/2079-4991/16/24/1675/pdf",
+    "source": "OpenAlex + Crossref",
+    "sourceId": "https://doi.org/10.3390/nano16241675",
+    "type": "article",
+    "topics": [
+      "li-interface"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "全电池",
+      "电解液",
+      "界面"
+    ],
+    "objects": [
+      "其他层状氧化物",
+      "负极－电解液界面",
+      "锂金属",
+      "锂金属全电池",
+      "锂金属界面",
+      "高镍层状氧化物"
+    ],
+    "strategies": [
+      "枝晶抑制",
+      "沉积／剥离行为",
+      "添加剂"
+    ],
+    "performance": [
+      "长循环",
+      "高压"
+    ],
+    "titleZh": "未修饰C60添加剂调控锂沉积与界面化学用于锂金属电池",
+    "summary": "研究将未经化学修饰的C60用作碳酸酯电解液添加剂。其胶体聚集体吸附于锂/电解液界面，减弱突起处局部电场放大，延缓枝晶生长；XPS显示外层沉积物中LiF相对贡献增加，作者将其归因于界面平衡移动。0.1 wt.% C60使对称电池运行超过800 h，NCM811全电池在5C下循环500次后容量为104.6 mAh g−1，展示了碳纳米材料调控锂沉积与SEI的潜力。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究以C60电解液添加剂调控锂金属沉积及SEI，涉及负极－电解液界面和枝晶抑制；NCM811属于高镍层状氧化物，并进行了高压锂金属全电池验证。对称电池超过800 h及全电池500次循环支持长循环标签。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.1002/aenm.71996",
+    "doi": "10.1002/aenm.71996",
+    "title": "Non‐planar Ionic Additives for Regulating Anode Interfacial Chemistry toward Stable Lithium Metal Batteries",
+    "authors": [
+      "Dong Yan",
+      "Changjin Li",
+      "Lei Zhang",
+      "Minkang Jiang",
+      "Wei Zou",
+      "Liping Wang"
+    ],
+    "journal": "Advanced Energy Materials",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.1002/aenm.71996",
+    "pdf": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.71996",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1002/aenm.71996",
+    "type": "article",
+    "topics": [
+      "li-metal-anode"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "全电池",
+      "电解液",
+      "界面",
+      "负极"
+    ],
+    "objects": [
+      "其他层状氧化物",
+      "常规液态电解液",
+      "负极－电解液界面",
+      "锂金属",
+      "锂金属全电池",
+      "锂金属界面",
+      "高镍层状氧化物"
+    ],
+    "strategies": [
+      "三维骨架",
+      "添加剂"
+    ],
+    "performance": [
+      "长循环",
+      "高温",
+      "高负载"
+    ],
+    "titleZh": "非平面离子添加剂调控负极界面化学实现稳定锂金属电池",
+    "summary": "针对碳酸酯电解液与锂金属负极界面不稳定的问题，研究提出三维非平面离子添加剂设计策略。多尺度模拟与电化学表征表明，位阻阳离子在外亥姆霍兹层富集以调控锂离子通量，小尺寸阴离子进入内层并构建富无机物SEI。代表性FPB电解液使锂对称电池循环超过1500小时，Li||NCM811全电池在室温1C下稳定循环400圈，并在高负载、45℃下运行150圈。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究以碳酸酯电解液添加剂调控锂金属负极－电解液界面，并采用NCM811锂金属全电池验证；高负载、45℃运行及长时循环分别对应高负载、高温和长循环。",
+    "classic": false
+  },
+  {
+    "id": "W7252744213",
+    "doi": "10.1002/smll.77240",
+    "title": "Gel Polymer Electrolytes for Wide‐Temperature Lithium Batteries: Mechanisms, Challenges, and Breakthroughs",
+    "authors": [
+      "Xinyang Zhang",
+      "Zejun Yang",
+      "Qinyang Zhao",
+      "Cheng Yang",
+      "Qinghang Chen",
+      "Zhengwei Zhao",
+      "Mingzhe Chen",
+      "Kai Zhang",
+      "Limin Zhou"
+    ],
+    "journal": "Small",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.1002/smll.77240",
+    "pdf": "",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7252744213",
+    "type": "review",
+    "topics": [
+      "li-electrolyte"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "电解液"
+    ],
+    "objects": [
+      "凝胶聚合物电解质"
+    ],
+    "strategies": [
+      "添加剂",
+      "溶剂化结构",
+      "结构稳定性"
+    ],
+    "performance": [
+      "低温",
+      "安全性",
+      "宽温域",
+      "高温"
+    ],
+    "titleZh": "面向宽温域锂电池的凝胶聚合物电解质：机制、挑战与突破",
+    "summary": "本文综述锂离子电池宽温运行面临的核心矛盾：低温去溶剂化动力学迟缓，而高温寄生副反应加剧。文章将凝胶聚合物电解质视为衔接液态与全固态设计的方案，从聚合物基体架构、溶剂化环境优化和功能添加剂机制三个层级梳理构效关系，分析链段运动、溶剂化鞘重构与界面工程对离子传输和界面完整性的影响，并比较不同调控策略的适用边界与内在权衡，提出兼顾低温动力学与高温安全性的设计原则。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "题名与摘要明确以锂离子电池宽温储能为背景，综述凝胶聚合物电解质，并围绕聚合物基体、溶剂化环境、功能添加剂及低温动力学和高温安全性展开。",
+    "classic": false
+  },
+  {
+    "id": "W7252718724",
+    "doi": "10.1016/j.est.2026.126364",
+    "title": "An interface-stabilizing cyclic borate ester additive for high-voltage lithium metal batteries",
+    "authors": [
+      "Zihan Xu",
+      "Yongkang Zhang",
+      "En Gao",
+      "Shuhui Song",
+      "Qi Wu"
+    ],
+    "journal": "Journal of Energy Storage",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.1016/j.est.2026.126364",
+    "pdf": "",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7252718724",
+    "type": "article",
+    "topics": [
+      "li-interface"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "界面"
+    ],
+    "objects": [
+      "锂金属",
+      "锂金属界面"
+    ],
+    "strategies": [
+      "添加剂"
+    ],
+    "performance": [
+      "高压"
+    ],
+    "titleZh": "",
+    "summary": "来源仅提供题录，未提供摘要。请阅读原文后补充中文简读，并核对自动标签。",
+    "summaryBasis": "自动题录初筛 · 缺摘要",
+    "reviewStatus": "待审核",
+    "classificationReason": "仅根据题名关键词及检索主题初筛，来源未提供摘要。",
+    "classic": false
+  },
+  {
+    "id": "W7252725306",
+    "doi": "10.1016/j.rineng.2026.114827",
+    "title": "One protocol, three architectures: biomass anatomy controls silicon distribution and rate–stability balance in hard carbon anodes for sodium-ion batteries",
+    "authors": [
+      "Iksan Riva Nanda",
+      "Muhammad Sufian Sadiq",
+      "Nasser Alhouti",
+      "Subash Rai",
+      "Isnanda Nuriskasari",
+      "Fiona Angellinnov",
+      "Aditya Eka Nurfitrah",
+      "Alan J. Drew",
+      "Anne Zulfia Syahrial"
+    ],
+    "journal": "Results in Engineering",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.1016/j.rineng.2026.114827",
+    "pdf": "https://www.sciencedirect.com/science/article/pii/S2590123026058299/pdf",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7252725306",
+    "type": "article",
+    "topics": [
+      "na-anode"
+    ],
+    "systems": [
+      "钠离子电池"
+    ],
+    "components": [
+      "负极"
+    ],
+    "objects": [
+      "硬碳"
+    ],
+    "strategies": [
+      "元素掺杂"
+    ],
+    "performance": [
+      "快充",
+      "长循环"
+    ],
+    "titleZh": "同一浸渍方案与三种生物质解剖结构：调控硬碳负极硅分布及倍率—稳定性平衡",
+    "summary": "以相同的1 wt% TEOS浸渍方案处理油棕榈叶、壳和树干，并设置同源未掺杂碳对照。三种前驱体分别形成Si–O–C连接的高分散硅、生物源硅石上成核的亚微米硅石团簇及表面SiOx纳米球。壳源硬碳兼具较高容量、较宽倍率窗口和200圈保持率，树干源样品在中等倍率下表现最佳。掺杂提升三者开放微孔和低倍率容量，但不改变前驱体性能排序，表明生物质结构决定相对表现，掺杂决定提升幅度。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究钠离子电池硬碳负极，通过TEOS引入硅并比较不同生物质前驱体，属于元素掺杂；摘要明确报告宽倍率窗口和200圈循环保持率，因此标注快充与长循环。",
+    "classic": false
+  },
+  {
+    "id": "W7252669933",
+    "doi": "10.3390/nano16241678",
+    "title": "Head–Stem Si–SiC@SiOx Nanocomposites Prepared by Laser Carbothermal Reduction of Silica for Lithium-Ion Battery Anodes",
+    "authors": [
+      "Hakju Lee",
+      "Seunghwan Lee",
+      "Sangheon Jeon",
+      "Sungyoon Woo",
+      "Inhyeok Song",
+      "조준서",
+      "Seongbeom Kim"
+    ],
+    "journal": "Nanomaterials",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.3390/nano16241678",
+    "pdf": "https://www.mdpi.com/2079-4991/16/24/1678/pdf",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7252669933",
+    "type": "article",
+    "topics": [
+      "li-anode"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "负极"
+    ],
+    "objects": [
+      "硅基"
+    ],
+    "strategies": [
+      "结构稳定性"
+    ],
+    "performance": [
+      "长循环",
+      "高库仑效率"
+    ],
+    "titleZh": "激光碳热还原二氧化硅制备头–茎结构Si–SiC@SiOx纳米复合材料用于锂离子电池负极",
+    "summary": "研究以二氧化硅/碳混合物为原料，经激光碳热还原直接制得头–茎结构Si–SiC@SiOx纳米复合粉末，用作锂离子电池负极。材料由晶体硅头部、含SiC茎部和非晶富SiOx外层构成，无需额外碳包覆。该负极可循环至1000周，SiC茎部及富SiOx周围结构可能有助于后续容量保持；但首次库仑效率仅51.53%，初始不可逆容量与界面形成及含氧组分反应有关。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "摘要明确研究锂离子电池硅基负极，通过SiC茎部与富SiOx周围结构改善后续容量保持，并报告1000周循环，故归入结构稳定性与长循环。首次库仑效率仅51.53%，不选高库仑效率。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.1021/acsaem.6c02942",
+    "doi": "10.1021/acsaem.6c02942",
+    "title": "Allyl-Grafted Polyacrylamide/Sodium Alginate Dual-Network Hydrogel Electrolyte for High-Performance Zn–MnO2 Batteries",
+    "authors": [
+      "Hongxiang Ji",
+      "Zonglin Li",
+      "Xinyuan Zhang",
+      "Zheng Xing"
+    ],
+    "journal": "ACS Applied Energy Materials",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acsaem.6c02942",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acsaem.6c02942",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1021/acsaem.6c02942",
+    "type": "article",
+    "topics": [
+      "na-electrolyte"
+    ],
+    "systems": [
+      "钠离子电池"
+    ],
+    "components": [
+      "电解液"
+    ],
+    "objects": [
+      "凝胶聚合物电解质"
+    ],
+    "strategies": [
+      "枝晶抑制",
+      "溶剂化结构"
+    ],
+    "performance": [
+      "安全性",
+      "长循环"
+    ],
+    "titleZh": "用于高性能Zn–MnO₂电池的烯丙基接枝聚丙烯酰胺/海藻酸钠双网络水凝胶电解质",
+    "summary": "该研究以烯丙基接枝聚丙烯酰胺与海藻酸钠构建双网络水凝胶电解质，用于准固态Zn–MnO₂电池。海藻酸钠的羧基、羟基与接枝侧链提供的醚氧、羟基共同调控锌离子溶剂化、水氢键网络及去溶剂化过程。该电解质兼具较高离子电导率和力学性能，并支持对称电池与全电池长时循环，为抑制枝晶、析氢及液体泄漏提供了设计思路。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为双网络水凝胶电解质，重点通过官能团配位调控锌离子溶剂化与迁移，并面向枝晶、析氢和泄漏问题；对称电池及全电池均表现出长循环特征。体系为锌离子电池，不在可选系统标签内，故不选。",
+    "classic": false
+  },
+  {
+    "id": "europepmc-MED-43076505",
+    "doi": "10.1039/d6nr02490d",
+    "title": "Spatial confinement derived high-durability, electrospun, amorphous high-entropy alloy anodes for lithium-ion batteries.",
+    "authors": [
+      "Wang T",
+      "Wang J",
+      "Zhu X",
+      "Zhang Q",
+      "Liu W",
+      "Wang Y",
+      "Jiang K",
+      "Wang Y",
+      "Shi H"
+    ],
+    "journal": "Nanoscale",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.1039/d6nr02490d",
+    "pdf": "",
+    "source": "Europe PMC",
+    "sourceId": "https://europepmc.org/article/MED/43076505",
+    "type": "article",
+    "topics": [
+      "li-anode"
+    ],
+    "systems": [
+      "钠离子电池",
+      "锂离子电池"
+    ],
+    "components": [
+      "全电池",
+      "负极"
+    ],
+    "objects": [
+      "合金型负极",
+      "磷酸铁锂"
+    ],
+    "strategies": [
+      "三维骨架",
+      "结构稳定性"
+    ],
+    "performance": [
+      "长循环"
+    ],
+    "titleZh": "空间限域策略构筑高耐久静电纺丝非晶高熵合金锂离子电池负极",
+    "summary": "该研究以静电纺丝构建三维碳纳米纤维网络，并将非晶FeCoNiCrMo高熵合金限域其中，缓解离子嵌脱引起的体积膨胀与结构变化。所得负极在锂离子电池中表现出高比容量、倍率性能和长循环稳定性，与磷酸铁锂组成的全电池亦实现长周期运行；在钠离子电池中同样展现耐久性。碳纳米纤维的空间限域可抑制元素偏析并维持负极结构完整。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为非晶高熵合金复合碳纳米纤维负极，采用三维网络与空间限域提升结构稳定性；同时报道锂离子电池、磷酸铁锂全电池及钠离子电池的长循环表现。",
+    "classic": false
+  },
+  {
+    "id": "W7252677836",
+    "doi": "10.1016/j.inoche.2026.118113",
+    "title": "Redox evolution and cycling stability of cyanide-coordinated Iron sites in cubic Prussian blue analogue cathodes for sodium-ion batteries",
+    "authors": [
+      "Yuequn Zhang",
+      "Jinbiao Fu",
+      "Jieyu Wu",
+      "Yuting Zhang",
+      "Xinrui Li",
+      "Xingde Xiang"
+    ],
+    "journal": "Inorganic Chemistry Communications",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.1016/j.inoche.2026.118113",
+    "pdf": "",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7252677836",
+    "type": "article",
+    "topics": [
+      "na-cathode"
+    ],
+    "systems": [
+      "钠离子电池"
+    ],
+    "components": [
+      "正极"
+    ],
+    "objects": [
+      "普鲁士蓝／白"
+    ],
+    "strategies": [],
+    "performance": [],
+    "titleZh": "",
+    "summary": "来源仅提供题录，未提供摘要。请阅读原文后补充中文简读，并核对自动标签。",
+    "summaryBasis": "自动题录初筛 · 缺摘要",
+    "reviewStatus": "待审核",
+    "classificationReason": "仅根据题名关键词及检索主题初筛，来源未提供摘要。",
+    "classic": false
+  },
+  {
+    "id": "W7252717060",
+    "doi": "10.1016/j.est.2026.126414",
+    "title": "Multifunctional separator modified by bimetallic metal-organic frameworks for efficient polysulfide regulation in lithium‑sulfur batteries",
+    "authors": [
+      "Teng Wang",
+      "Tao Zhou",
+      "Zhangbin Cheng",
+      "Jiaxing Wang",
+      "Jingfeng Wang",
+      "Guo Qiang Gao"
+    ],
+    "journal": "Journal of Energy Storage",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.1016/j.est.2026.126414",
+    "pdf": "",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7252717060",
+    "type": "article",
+    "topics": [
+      "li-separator"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "隔膜"
+    ],
+    "objects": [
+      "锂金属"
+    ],
+    "strategies": [],
+    "performance": [],
+    "titleZh": "",
+    "summary": "来源仅提供题录，未提供摘要。请阅读原文后补充中文简读，并核对自动标签。",
+    "summaryBasis": "自动题录初筛 · 缺摘要",
+    "reviewStatus": "待审核",
+    "classificationReason": "仅根据题名关键词及检索主题初筛，来源未提供摘要。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.1021/acs.jpcc.6c05885",
+    "doi": "10.1021/acs.jpcc.6c05885",
+    "title": "Large-Scale Atomistic Simulations of Lithium Diffusion in a Graphite Anode with a Machine Learning Force Field",
+    "authors": [
+      "Jianli Cheng",
+      "James M. Stevenson",
+      "Garvit Agarwal",
+      "John L. Weber",
+      "Leif D. Jacobson",
+      "Karl Leswing",
+      "Mathew D. Halls"
+    ],
+    "journal": "The Journal of Physical\nChemistry C",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acs.jpcc.6c05885",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acs.jpcc.6c05885",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1021/acs.jpcc.6c05885",
+    "type": "article",
+    "topics": [
+      "li-anode"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "负极"
+    ],
+    "objects": [
+      "石墨"
+    ],
+    "strategies": [],
+    "performance": [],
+    "titleZh": "基于机器学习力场的石墨负极锂扩散大规模原子模拟",
+    "summary": "石墨负极中锂扩散缓慢限制锂离子电池倍率性能，实验对扩散系数与锂含量关系的报道亦相互矛盾。该文以实验为基准筛选泛函与色散校正，确认rVV10能较好描述LixC6的结构、热力学和电化学性质，再基于电荷递归神经网络训练机器学习力场，模拟不同锂含量、阶结构和温度下的锂扩散。结果揭示扩散具有相变依赖性，扩散系数随锂含量非单调变化，lnD对1/T呈非阿伦尼乌斯依赖；该方法可大规模模拟室温扩散并识别瓶颈。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为锂离子电池石墨负极中的锂扩散，方法是机器学习力场与大规模分子动力学模拟；倍率性能仅作为研究背景，未涉及材料改性策略或具体性能验证，故strategies与performance留空。",
+    "classic": false
+  },
+  {
+    "id": "W7253822356",
+    "doi": "10.15826/chimtech.10687",
+    "title": "Effect of iron precursor on the morphology and electrochemical performance of Fe 3 O 4 anodes in lithium-ion batteries",
+    "authors": [
+      "А.Б. Попов",
+      "Mikhail A. Kamenskii",
+      "Svetlana N. Eliseeva",
+      "Filipp S. Volkov"
+    ],
+    "journal": "Chimica Techno Acta",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.15826/chimtech.10687",
+    "pdf": "https://chimicatechnoacta.ru/article/download/10687/6953",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7253822356",
+    "type": "article",
+    "topics": [
+      "li-anode"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "负极"
+    ],
+    "objects": [
+      "尖晶石氧化物",
+      "转化型负极"
+    ],
+    "strategies": [],
+    "performance": [
+      "快充",
+      "长循环"
+    ],
+    "titleZh": "铁前驱体对锂离子电池Fe₃O₄负极形貌与电化学性能的影响",
+    "summary": "研究以氯化铁和硝酸铁为前驱体，经简单溶剂热法合成Fe₃O₄纳米球，比较其结构与电化学行为。两者均为无杂质的立方尖晶石相，氯化物路线所得材料晶粒较大、颗粒较小。硝酸盐路线虽初始容量略低，但在0.2 A·g⁻¹循环100次后保持第二圈容量的76%，并在5.0 A·g⁻¹下提供229 mAh·g⁻¹。性能改善归因于较高比表面积及无定形碳对电子、离子传输和体积膨胀缓冲的促进作用。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "摘要明确研究锂离子电池Fe₃O₄负极，材料为立方尖晶石氧化物，属于转化型负极；分类性能依据其100次循环稳定性及5.0 A·g⁻¹下的倍率表现，未涉及其他明确改性策略。",
+    "classic": false
+  },
+  {
+    "id": "europepmc-MED-43206146",
+    "doi": "10.1021/acssensors.6c03793",
+    "title": "Spatially Resolved Cascaded Long-Period Fiber Gratings for In Situ Monitoring of Horizontal Liquid Transport Spatiotemporal Heterogeneity and Electrolyte Infiltration Measurement for Lithium-Ion Batteries.",
+    "authors": [
+      "Su C",
+      "Yu Z",
+      "Ma Y",
+      "Ma Z",
+      "Li H",
+      "Yang X",
+      "Geng T"
+    ],
+    "journal": "ACS sensors",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acssensors.6c03793",
+    "pdf": "",
+    "source": "Europe PMC",
+    "sourceId": "https://europepmc.org/article/MED/43206146",
+    "type": "article",
+    "topics": [
+      "li-electrolyte"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "电解液"
+    ],
+    "objects": [],
+    "strategies": [],
+    "performance": [],
+    "titleZh": "空间分辨级联长周期光纤光栅用于锂离子电池水平液体输运时空异质性原位监测及电解液浸润测量",
+    "summary": "受蚯蚓分节感知机制启发，研究开发级联嵌入式长周期光纤光栅传感器，以分段方式监测液体前缘到达时间和传播速度，并在密封条件下表征均匀与非均匀前缘传播。该器件进一步用于锂离子电池注液后的电解液浸润过程原位监测，可据此反推电解液润湿性，为注液工艺优化提供指导，也展示了其在复杂流体动力学原位探测中的应用潜力。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "摘要明确面向锂离子电池注液后的电解液浸润监测，故归入锂离子电池和电解液；研究核心是光纤传感与工艺监测，不涉及可选的电极材料对象、材料改性策略或电化学性能标签。",
+    "classic": false
+  },
+  {
+    "id": "W7252707500",
+    "doi": "10.1016/j.est.2026.126380",
+    "title": "Coupled bulk and interfacial chemistry stabilizes Na4MnCr(PO4)3 cathode for high-performance sodium-ion batteries",
+    "authors": [
+      "Ruoyu Liu",
+      "Jinxin Wu",
+      "Liqing He",
+      "Chaoqun Shang",
+      "Botian Liu",
+      "Tengfei Cheng",
+      "Peng Sun",
+      "Jinliang Li",
+      "Qing Zhu"
+    ],
+    "journal": "Journal of Energy Storage",
+    "date": "2026-12-17",
+    "cites": 0,
+    "url": "https://doi.org/10.1016/j.est.2026.126380",
+    "pdf": "",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7252707500",
+    "type": "article",
+    "topics": [
+      "na-cathode"
+    ],
+    "systems": [
+      "钠离子电池"
+    ],
+    "components": [
+      "正极"
+    ],
+    "objects": [],
+    "strategies": [],
+    "performance": [],
+    "titleZh": "",
+    "summary": "来源仅提供题录，未提供摘要。请阅读原文后补充中文简读，并核对自动标签。",
+    "summaryBasis": "自动题录初筛 · 缺摘要",
+    "reviewStatus": "待审核",
+    "classificationReason": "仅根据题名关键词及检索主题初筛，来源未提供摘要。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.1021/acsnano.6c16871",
+    "doi": "10.1021/acsnano.6c16871",
+    "title": "Enabling Reversible Sodium Planar Deposition via Spatial Topological Binding for Anode-Free Sodium Metal Batteries.",
+    "authors": [
+      "Zhikang Qin",
+      "Zhaoyu Tang",
+      "Yeming Yin",
+      "Hong Chao",
+      "Chenxi Zhang",
+      "Xinyue Wen",
+      "Guoqing Tong",
+      "Yang Jiang"
+    ],
+    "journal": "ACS Nano",
+    "date": "2026-12-16",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acsnano.6c16871",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c16871",
+    "source": "Europe PMC + Crossref",
+    "sourceId": "https://europepmc.org/article/MED/43194647",
+    "type": "article",
+    "topics": [
+      "li-metal-anode",
+      "na-anode",
+      "na-metal-anode"
+    ],
+    "systems": [
+      "钠金属电池",
+      "锂金属电池"
+    ],
+    "components": [
+      "全电池",
+      "界面",
+      "负极"
+    ],
+    "objects": [
+      "无负极体系",
+      "无负极全电池",
+      "软包／大尺寸验证",
+      "钠金属",
+      "锂金属"
+    ],
+    "strategies": [
+      "亲钠位点",
+      "沉积／剥离行为"
+    ],
+    "performance": [
+      "长循环",
+      "高库仑效率",
+      "高能量密度"
+    ],
+    "titleZh": "空间拓扑键合实现可逆钠平面沉积助力无负极钠金属电池",
+    "summary": "该工作面向无负极钠金属电池，在曲率中空碳壳中构筑原子分散Zn–N4位点，利用几何畸变形成局部不对称配位，使钠吸附由Zn顶位转向Zn–N桥位，并保留多中心电子参与。位点选择性结合空间分布的钠结合环境促进相邻位点占据，抑制局部沉积，实现致密平面生长。该界面获得99.92%平均库仑效率并稳定运行5300 h；无负极扣式电池和0.3 Ah软包电池也表现出良好循环保持率，为可逆钠利用提供界面设计原则。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究以曲率中空碳壳中的不对称Zn–N4位点调控钠吸附与沉积／剥离，属于钠金属负极及界面设计；无负极扣式与0.3 Ah软包验证支持相应全电池标签，高库仑效率、长循环及面向高能量钠存储的定位均有摘要依据。",
+    "classic": false
+  },
+  {
+    "id": "W7252549943",
+    "doi": "10.3390/molecules31244648",
+    "title": "Engineering of Multiform-Bonded Conductive Binder-Reinforced Silicon@Vertical Graphene Anode for Lithium-Ion Batteries",
+    "authors": [
+      "Yongxiang Su",
+      "柴春昕",
+      "Jie Zhao",
+      "Lizhen Hu",
+      "Ruoyan Wei",
+      "Tangbin Liu",
+      "Guanquan Xie",
+      "Yan Liu",
+      "Jinhao Liu",
+      "Xusheng Xie",
+      "Yafei Zhao"
+    ],
+    "journal": "Molecules",
+    "date": "2026-12-16",
+    "cites": 0,
+    "url": "https://doi.org/10.3390/molecules31244648",
+    "pdf": "https://www.mdpi.com/1420-3049/31/24/4648/pdf",
+    "source": "OpenAlex + Crossref",
+    "sourceId": "https://doi.org/10.3390/molecules31244648",
+    "type": "article",
+    "topics": [
+      "li-anode"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "全电池",
+      "负极"
+    ],
+    "objects": [
+      "其他层状氧化物",
+      "石墨",
+      "石墨全电池",
+      "硅基",
+      "硅基全电池",
+      "高镍层状氧化物"
+    ],
+    "strategies": [
+      "三维骨架",
+      "粘结剂设计"
+    ],
+    "performance": [
+      "长循环",
+      "高能量密度"
+    ],
+    "titleZh": "多重键合导电粘结剂增强硅@垂直石墨烯负极用于锂离子电池",
+    "summary": "针对硅负极体积膨胀引发的结构粉化与界面失稳，研究以垂直石墨烯包覆硅颗粒，通过轴向限域缓解侧向拉应力，并以木质素磺酸钠和PEDOT:PSS构建PPLS导电粘结剂，利用氢键、静电作用及π-π堆积增强粘附、形成三维导电网络。所得负极在1.0 A g−1下循环300次后容量达1529.2 mAh g−1；与NCM811组成的全电池循环100次后容量保持率为84.0%，展现出应用潜力。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为锂离子电池硅基负极及与NCM811组装的硅基全电池；通过垂直石墨烯三维骨架和多重相互作用导电粘结剂缓解体积应变、增强导电与粘附，面向高能量密度应用，并展示了300次负极循环和100次全电池循环性能。",
+    "classic": false
+  },
+  {
+    "id": "europepmc-MED-43197034",
+    "doi": "10.1021/acsami.6c19544",
+    "title": "Electronegativity-Engineered Nanochannel Partitioning Orchestrates Ion Transport and Interphase Chemistry in Lithium Metal Batteries.",
+    "authors": [
+      "Feng K",
+      "Hao Y",
+      "Zhang T",
+      "Gao K",
+      "Zhang L",
+      "Nie H",
+      "Dou Y",
+      "Wang A",
+      "Liu S",
+      "Zhao Z",
+      "Zhang Y"
+    ],
+    "journal": "ACS Applied Materials &amp; Interfaces",
+    "date": "2026-12-16",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acsami.6c19544",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c19544",
+    "source": "Europe PMC + Crossref",
+    "sourceId": "https://europepmc.org/article/MED/43197034",
+    "type": "article",
+    "topics": [
+      "li-interface"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "全电池",
+      "界面",
+      "隔膜"
+    ],
+    "objects": [
+      "PE／PP 聚烯烃隔膜",
+      "功能复合隔膜",
+      "磷酸铁锂",
+      "负极－电解液界面",
+      "锂金属",
+      "锂金属全电池",
+      "锂金属界面"
+    ],
+    "strategies": [
+      "枝晶抑制",
+      "溶剂化结构",
+      "离子选择性",
+      "粘结剂设计"
+    ],
+    "performance": [
+      "长循环"
+    ],
+    "titleZh": "电负性工程纳米通道分区协同调控锂金属电池的离子传输与界面化学",
+    "summary": "研究通过可规模化的气−液界面自组装制备无粘结剂COF-F@PP复合隔膜，利用全氟烷基功能化分区纳米通道重构局部静电环境。选择性锂离子配位与阴离子静电排斥协同促进去溶剂化、均化离子通量，并引导形成富含LiF、Li3N和Li2S的致密无机SEI，从而提升对称电池及磷酸铁锂全电池的长循环稳定性。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究以PP基COF-F功能复合隔膜调控锂金属负极的离子传输、去溶剂化和SEI形成，并验证锂对称电池及磷酸铁锂全电池的长循环性能，因此归入相应体系、组件、对象与策略标签。",
+    "classic": false
   }
 ]
