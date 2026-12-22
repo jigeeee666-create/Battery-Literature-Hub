@@ -1,6 +1,6 @@
 {
-  "lookbackDays": 3,
-  "earliestDate": "2026-12-20",
+  "lookbackDays": 12,
+  "earliestDate": "2026-12-10",
   "maxPerQuery": 20,
   "maxNewPerRun": 30,
   "topics": [

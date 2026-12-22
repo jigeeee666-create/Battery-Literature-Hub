@@ -40,6 +40,7 @@ export default function Home() {
   const [loadError, setLoadError] = useState('')
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS)
   const [query, setQuery] = useState('')
+  const [journalFilter, setJournalFilter] = useState('')
   const [sort, setSort] = useState<Sort>('date')
   const [descending, setDescending] = useState(true)
   const [view, setView] = useState<View>('latest')
@@ -50,7 +51,7 @@ export default function Home() {
   const [pagination, setPagination] = useState({ key: '', count: 8 })
   const [notice, setNotice] = useState('')
   const [updateStatus, setUpdateStatus] = useState<UpdateStatus | null>(null)
-  const listKey = JSON.stringify([filters, query, sort, descending, view])
+  const listKey = JSON.stringify([filters, query, journalFilter, sort, descending, view])
   const visibleCount = pagination.key === listKey ? pagination.count : 8
 
   useEffect(() => {
@@ -116,6 +117,7 @@ export default function Home() {
       if (view === 'classic' && !paper.classic) return false
       if (view === 'review' && paper.reviewStatus !== '待审核') return false
       if (view === 'favorites' && !favorites.includes(paper.doi)) return false
+      if (journalFilter && paper.journal !== journalFilter) return false
       if (normalized) {
         const haystack = [paper.title, paper.titleZh, paper.authors.join(' '), paper.journal, paper.doi, paper.summary, ...paper.systems, ...paper.components, ...paper.objects, ...paper.strategies, ...paper.performance].join(' ').toLowerCase()
         if (!haystack.includes(normalized)) return false
@@ -132,7 +134,7 @@ export default function Home() {
       }
       return (descending ? -result : result) || a.date.localeCompare(b.date) * -1
     })
-  }, [papers, filters, query, sort, descending, view, favorites])
+  }, [papers, filters, query, journalFilter, sort, descending, view, favorites])
 
   const visiblePapers = filtered.slice(0, visibleCount)
   const dateGroups: { date: string; papers: Paper[] }[] = []
@@ -151,10 +153,10 @@ export default function Home() {
   const journalCounts = useMemo(() => {
     const counts = new Map<string, number>()
     papers.forEach((paper) => counts.set(paper.journal, (counts.get(paper.journal) || 0) + 1))
-    return [...counts.entries()].filter(([journal]) => journal).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 5)
+    return [...counts.entries()].filter(([journal]) => journal).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
   }, [papers])
 
-  const resetAll = () => { setFilters(EMPTY_FILTERS); setQuery(''); setView('latest') }
+  const resetAll = () => { setFilters(EMPTY_FILTERS); setQuery(''); setJournalFilter(''); setView('latest') }
   const applyHotTag = (tag: string) => {
     if (tag === 'SEI' || tag === 'CEI') { setQuery(tag); setView('latest'); return }
     if (PERFORMANCE.includes(tag)) toggleFilter('performance', tag)
@@ -173,6 +175,7 @@ export default function Home() {
     setView('review')
     setFilters(EMPTY_FILTERS)
     setQuery('')
+    setJournalFilter('')
     setNotice('题录已添加，并完成规则初筛；请继续人工审校')
   }
   const renderPaper = (paper: Paper) => (
@@ -189,7 +192,7 @@ export default function Home() {
           </button>
           <div className="header-caption">LITERATURE ATLAS <span>/</span> LI · NA</div>
           <div className="header-actions">
-            <button type="button" className="header-favorite" onClick={() => { setView('favorites'); setFilters(EMPTY_FILTERS); setQuery('') }}><Bookmark size={16} /><span>收藏</span><b>{favorites.length}</b></button>
+            <button type="button" className="header-favorite" onClick={() => { setView('favorites'); setFilters(EMPTY_FILTERS); setQuery(''); setJournalFilter('') }}><Bookmark size={16} /><span>收藏</span><b>{favorites.length}</b></button>
             <button type="button" className="primary-button" onClick={() => setAddOpen(true)}><Plus size={16} /><span>添加 DOI</span></button>
           </div>
         </div>
@@ -278,7 +281,19 @@ export default function Home() {
               </>
             )}
 
-            {!!journalCounts.length && <section className="journal-section"><div className="journal-section-title"><h2>文献期刊</h2><span>点击可快速检索</span></div><div className="journal-links">{journalCounts.map(([journal, count]) => <button type="button" key={journal} onClick={() => { setQuery(journal); setView('latest') }}><span>{journal}</span><b>{count}</b></button>)}</div></section>}
+            {!!journalCounts.length && (
+              <section className="journal-section">
+                <div className="journal-section-title"><h2>文献期刊</h2><span>选择一个期刊，精确筛选文献</span></div>
+                <label className="journal-select">
+                  <span className="sr-only">按期刊筛选</span>
+                  <select value={journalFilter} onChange={(event) => { setJournalFilter(event.target.value); setView('latest') }}>
+                    <option value="">全部期刊（{papers.length} 篇）</option>
+                    {journalCounts.map(([journal, count]) => <option key={journal} value={journal}>{journal}（{count} 篇）</option>)}
+                  </select>
+                  <ChevronDown size={16} />
+                </label>
+              </section>
+            )}
           </section>
         </div>
       </main>

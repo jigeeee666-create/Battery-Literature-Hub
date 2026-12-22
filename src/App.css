@@ -168,10 +168,10 @@ button.paper-tag-system:hover { background: oklch(0.34 0.055 185); color: var(--
 .journal-section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; }
 .journal-section-title h2 { margin: 0; font-size: 15px; }
 .journal-section-title span { color: var(--app-muted); font-size: 11px; }
-.journal-links { margin-top: 12px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-.journal-links button { min-height: 44px; padding: 9px 12px; display: flex; align-items: center; justify-content: space-between; gap: 10px; border: 1px solid var(--app-line); border-radius: 7px; background: transparent; color: var(--app-ink-soft); text-align: left; font-size: 11px; }
-.journal-links button:hover { background: var(--app-surface); border-color: var(--app-teal); }
-.journal-links b { flex: 0 0 auto; color: var(--app-teal); font-family: Georgia, serif; font-size: 15px; }
+.journal-select { position: relative; margin-top: 12px; display: block; }
+.journal-select select { width: 100%; min-height: 46px; padding: 9px 40px 9px 13px; appearance: none; border: 1px solid var(--app-line); border-radius: 8px; background: var(--app-surface); color: var(--app-ink-soft); font: inherit; font-size: 13px; cursor: pointer; }
+.journal-select select:hover, .journal-select select:focus { border-color: var(--app-teal); outline: none; }
+.journal-select > svg { position: absolute; right: 13px; top: 50%; transform: translateY(-50%); color: var(--app-teal); pointer-events: none; }
 
 .site-footer { max-width: 1440px; margin: 0 auto; padding: 28px 32px 40px; border-top: 1px solid var(--app-line); display: flex; align-items: flex-start; gap: 40px; }
 .site-footer > div { flex: 0 0 auto; display: flex; flex-direction: column; }
@@ -283,7 +283,7 @@ button.paper-tag-system:hover { background: oklch(0.34 0.055 185); color: var(--
   .summary-block p { font-size: 14px; }
   .paper-actions { gap: 15px; }
   .text-action { min-height: 44px; }
-  .journal-links { grid-template-columns: 1fr; }
+  .journal-select select { min-height: 48px; }
   .journal-section-title span { display: none; }
   .paper-dialog, .add-dialog { width: calc(100% - 16px) !important; padding: 20px 16px !important; border-radius: 12px !important; }
   .dialog-title { font-size: 17px !important; }
