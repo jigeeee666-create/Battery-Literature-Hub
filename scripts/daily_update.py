@@ -335,10 +335,17 @@ def run_update(
     max_new = max_new or int(config.get("maxNewPerRun", 30))
     sources = sources or list(SOURCE_NAMES)
     fetchers = fetchers or FETCHERS
-    start = (now.date() - dt.timedelta(days=days)).isoformat()
+    lookback_start = (now.date() - dt.timedelta(days=days)).isoformat()
+    earliest_date = str(config.get("earliestDate", "")).strip()
+    start = max(lookback_start, earliest_date) if earliest_date else lookback_start
     end = now.date().isoformat()
     papers_path = data_dir / "papers.json"
-    existing = json.loads(papers_path.read_text(encoding="utf-8")) if papers_path.exists() else []
+    all_existing = json.loads(papers_path.read_text(encoding="utf-8")) if papers_path.exists() else []
+    existing = [
+        row for row in all_existing
+        if not earliest_date or bool(row.get("date")) and row["date"] >= earliest_date
+    ]
+    removed_by_date_cutoff = len(all_existing) - len(existing)
     existing_by_doi = {normalize_doi(row.get("doi", "")): row for row in existing if normalize_doi(row.get("doi", ""))}
     candidates: dict[str, dict[str, Any]] = {}
     source_status = {
@@ -457,6 +464,8 @@ def run_update(
         "windowStart": start,
         "windowEnd": end,
         "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
+        "earliestDate": earliest_date or None,
+        "removedByDateCutoff": removed_by_date_cutoff,
         "existing": len(existing),
         "uniqueDoisBeforeTitleMerge": raw_candidate_count,
         "duplicateTitles": duplicate_titles,

@@ -180,6 +180,29 @@ class UpdateTests(unittest.TestCase):
             self.assertEqual(rows[0]["components"], ["负极"])
             self.assertEqual(rows[0]["topics"], ["li-anode"])
 
+    def test_earliest_date_prunes_old_papers_and_bounds_search(self):
+        with tempfile.TemporaryDirectory() as directory:
+            data_dir = Path(directory)
+            rows = [
+                {"doi": "10.1000/old", "title": "Old", "date": "2026-12-19"},
+                {"doi": "10.1000/boundary", "title": "Boundary", "date": "2026-12-20"},
+                {"doi": "10.1000/recent", "title": "Recent", "date": "2026-12-21"},
+            ]
+            (data_dir / "papers.json").write_text(json.dumps(rows), encoding="utf-8")
+            observed = []
+
+            def empty_fetch(_topic, start, end, _limit):
+                observed.append((start, end))
+                return []
+
+            config = {**TEST_CONFIG, "earliestDate": "2026-12-20"}
+            status = run_update(data_dir, config, sources=["OpenAlex"], now=NOW, fetchers={"OpenAlex": empty_fetch})
+            saved = json.loads((data_dir / "papers.json").read_text(encoding="utf-8"))
+            self.assertEqual(observed, [("2026-12-20", "2026-12-21")])
+            self.assertEqual([row["doi"] for row in saved], ["10.1000/recent", "10.1000/boundary"])
+            self.assertEqual(status["removedByDateCutoff"], 1)
+            self.assertEqual(status["windowStart"], "2026-12-20")
+
     def test_missing_abstact_does_not_call_ai(self):
         with tempfile.TemporaryDirectory() as directory:
             data_dir = Path(directory)
