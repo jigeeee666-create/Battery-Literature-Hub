@@ -37,6 +37,57 @@
     "classic": false
   },
   {
+    "id": "W7254280972",
+    "doi": "10.1016/j.nxener.2026.101281",
+    "title": "Microstructure-governed chemo-mechanical stability of Si/graphite anodes for high-energy lithium-ion batteries",
+    "authors": [
+      "Abeer Jabra Shnoudeh",
+      "Sara abdalkahar sleeman",
+      "Rekha M. M",
+      "Kavitha",
+      "Rahul Saxena",
+      "Saadon Abdullah Auda",
+      "Abhilasha Mishra",
+      "Monika Verma",
+      "Amirali Nikpendar"
+    ],
+    "journal": "Next Energy",
+    "date": "2026-12-24",
+    "cites": 0,
+    "url": "https://doi.org/10.1016/j.nxener.2026.101281",
+    "pdf": "",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7254280972",
+    "type": "article",
+    "topics": [
+      "li-anode"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "负极"
+    ],
+    "objects": [
+      "石墨",
+      "硅基",
+      "负极－电解液界面"
+    ],
+    "strategies": [
+      "粘结剂设计",
+      "结构稳定性"
+    ],
+    "performance": [
+      "高能量密度"
+    ],
+    "titleZh": "高能量锂离子电池硅/石墨负极微观结构主导的化学-力学稳定性",
+    "summary": "研究构建显式表征石墨、富硅相、导电/粘结剂域及孔隙的微观结构电化学-力学模型，并用基准和实验测量评估。模型揭示应力-扩散反馈与微观结构约束对嵌锂非均匀性及应力局域化的作用，提出概率化临界荷电状态作为稳定性描述符。适中硅/石墨粒径比可拓宽力学稳定窗口，而提高粘结域刚度或外部约束会促进局域化，为硅含量、颗粒架构和基体柔性的协同设计提供依据。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为锂离子电池硅/石墨复合负极，重点分析微观结构与化学-力学稳定性，并讨论粘结域刚度和基体柔性，因此选择相应标签；摘要未涉及界面调控或循环性能验证。",
+    "classic": false
+  },
+  {
     "id": "europepmc-MED-43228715",
     "doi": "10.1021/acsami.6c20245",
     "title": "BN-Mediated Regulation of Anion and Solvent Environments for Dual-Interphase Stabilization in High-Voltage Solid-State Lithium-Metal Batteries.",
@@ -462,6 +513,152 @@
     "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
     "reviewStatus": "待审核",
     "classificationReason": "研究对象为甘蔗渣衍生硬碳钠离子负极，并进行了全电池低温验证；采用原位MoS₂表面包覆及连续分级碳网络，体现出长循环与低温性能。",
+    "classic": false
+  },
+  {
+    "id": "europepmc-MED-43236484",
+    "doi": "10.1039/d6ra10008b",
+    "title": "From porous frameworks to advanced electrolytes: UiO-66-based ionic liquid MOF polymer electrolytes for lithium-ion batteries.",
+    "authors": [
+      "Ahuja K",
+      "Kaushik N",
+      "Chandra Sati S",
+      "Sahoo NG",
+      "Rana S"
+    ],
+    "journal": "RSC advances",
+    "date": "2026-12-23",
+    "cites": 0,
+    "url": "https://doi.org/10.1039/d6ra10008b",
+    "pdf": "",
+    "source": "Europe PMC",
+    "sourceId": "https://europepmc.org/article/MED/43236484",
+    "type": "review",
+    "topics": [
+      "li-electrolyte"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "电解液"
+    ],
+    "objects": [
+      "固态聚合物电解质",
+      "复合固态电解质",
+      "离子液体"
+    ],
+    "strategies": [
+      "三维骨架",
+      "缺陷调控"
+    ],
+    "performance": [
+      "安全性",
+      "高温"
+    ],
+    "titleZh": "从多孔骨架到先进电解质：用于锂离子电池的UiO-66基离子液体MOF聚合物电解质",
+    "summary": "该综述面向IL@UiO-66复合聚合物电解质的设计，梳理UiO-66由原始结构向功能化、缺陷化和双金属变体的演变，分析MOF结构、离子液体限域、聚合物结晶度及界面离子传输的作用。文章总结湿浸渍、毛细辅助负载和瓶中船等负载方法，以及溶液浇铸、静电纺丝和紫外辅助聚合等复合工艺，并介绍自愈合体系与三维打印。现有限域MOF内锂离子传输认识及多项性能间的权衡仍待解决。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "摘要明确综述锂离子电池用IL@UiO-66复合聚合物电解质，涉及离子液体、MOF多孔骨架和缺陷变体，并以安全固态电解质为研究背景；未提供高温性能依据，故不选高温。",
+    "classic": false
+  },
+  {
+    "id": "W7254208908",
+    "doi": "10.1088/2752-5724/aed2cf",
+    "title": "Flame-Retardant and Thermally Responsive Gel Polymer Electrolytes for Safer Lithium Batteries: Challenges, Strategies, and Perspectives",
+    "authors": [
+      "Jianfei Lin",
+      "Kaihui Hua",
+      "Anze Shui",
+      "Yuze Bai",
+      "Kangning Zhao",
+      "Hu Chen"
+    ],
+    "journal": "Materials Futures",
+    "date": "2026-12-23",
+    "cites": 0,
+    "url": "https://doi.org/10.1088/2752-5724/aed2cf",
+    "pdf": "https://iopscience.iop.org/article/10.1088/2752-5724/aed2cf/pdf",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7254208908",
+    "type": "article",
+    "topics": [
+      "li-electrolyte"
+    ],
+    "systems": [
+      "锂离子电池",
+      "锂金属电池"
+    ],
+    "components": [
+      "电解液",
+      "界面"
+    ],
+    "objects": [
+      "凝胶聚合物电解质"
+    ],
+    "strategies": [
+      "添加剂",
+      "耐热关闭",
+      "阻燃"
+    ],
+    "performance": [
+      "安全性",
+      "高压",
+      "高能量密度"
+    ],
+    "titleZh": "面向更安全锂电池的阻燃与热响应凝胶聚合物电解质：挑战、策略与展望",
+    "summary": "本文综述锂离子与锂金属电池中阻燃及热响应凝胶聚合物电解质的进展，介绍安全要求、可燃性评价与自由基猝灭机制，讨论添加剂、聚合物基体、原位聚合及智能热关闭策略，并分析阻燃性、离子电导率、界面稳定性与电化学性能之间的权衡，最后展望高压兼容、锂金属稳定、滥用测试、规模化及多功能集成等挑战。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "摘要明确面向锂离子和锂金属电池，以凝胶聚合物电解质为对象，综述添加剂、阻燃和热关闭策略，并讨论界面、高压兼容及高能量电池安全需求。",
+    "classic": false
+  },
+  {
+    "id": "W7254217342",
+    "doi": "10.1016/j.carbon.2026.122472",
+    "title": "Sacrificial template-assisted rapid Joule heating for lignin-derived boron-doped hard carbon anodes with enriched closed pores",
+    "authors": [
+      "Lei Chen",
+      "Yining Wang",
+      "Zhiguo Dong",
+      "Wenyu Li",
+      "Zetong Wu",
+      "Zan Zhang",
+      "Wenhao Liu",
+      "Yuying Zhao",
+      "Tianjin Li",
+      "Elmir Magsad Babayev",
+      "Junjie Zhang",
+      "Haiping Yang"
+    ],
+    "journal": "Carbon",
+    "date": "2026-12-23",
+    "cites": 0,
+    "url": "https://doi.org/10.1016/j.carbon.2026.122472",
+    "pdf": "",
+    "source": "OpenAlex",
+    "sourceId": "https://openalex.org/W7254217342",
+    "type": "article",
+    "topics": [
+      "na-anode"
+    ],
+    "systems": [
+      "钠离子电池"
+    ],
+    "components": [
+      "负极"
+    ],
+    "objects": [
+      "硬碳"
+    ],
+    "strategies": [],
+    "performance": [],
+    "titleZh": "",
+    "summary": "来源仅提供题录，未提供摘要。请阅读原文后补充中文简读，并核对自动标签。",
+    "summaryBasis": "自动题录初筛 · 缺摘要",
+    "reviewStatus": "待审核",
+    "classificationReason": "仅根据题名关键词及检索主题初筛，来源未提供摘要。",
     "classic": false
   },
   {
@@ -1375,6 +1572,53 @@
     "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
     "reviewStatus": "待审核",
     "classificationReason": "研究聚焦锂离子电池快充时负极析锂，核磁共振明确涉及锂金属、锂硅合金和嵌锂石墨，核心为沉积后锂的可逆再溶解与负极摄取行为。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.37434/tpwj2026.11.01",
+    "doi": "10.37434/tpwj2026.11.01",
+    "title": "A new approach to the formation of TIC/C composite anode materials for sodium-ion batteries using carbonized biogenic scaffolds and plasma technologies",
+    "authors": [
+      "V. Korzhyk",
+      "E.O. Paton Electric Welding Institute, NASU",
+      "S. Petrov",
+      "E.O. Paton Electric Welding Institute, NASU",
+      "I. Smirnov",
+      "National Technical University of Ukraine “Igor Sikorsky Kyiv Polytechnic Institute”",
+      "I. Sieliverstov",
+      "Kherson National Technical University, Kherson, Ukraine",
+      "M. Kotula",
+      "Center of Advanced Technologies, Adam Mickiewicz University, Poznan, Poland",
+      "K. Nowacki",
+      "Institute of Chemistry and Technical Electrochemistry, Poznan University of Technology, Poland",
+      "H. Ehrlich",
+      "Center of Advanced Technologies, Adam Mickiewicz University, Poznan, Poland"
+    ],
+    "journal": "The Paton Welding Journal",
+    "date": "2026-12-21",
+    "cites": 0,
+    "url": "https://doi.org/10.37434/tpwj2026.11.01",
+    "pdf": "",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.37434/tpwj2026.11.01",
+    "type": "article",
+    "topics": [
+      "na-anode"
+    ],
+    "systems": [
+      "钠离子电池"
+    ],
+    "components": [
+      "负极"
+    ],
+    "objects": [],
+    "strategies": [],
+    "performance": [],
+    "titleZh": "",
+    "summary": "来源仅提供题录，未提供摘要。请阅读原文后补充中文简读，并核对自动标签。",
+    "summaryBasis": "自动题录初筛 · 缺摘要",
+    "reviewStatus": "待审核",
+    "classificationReason": "仅根据题名关键词及检索主题初筛，来源未提供摘要。",
     "classic": false
   },
   {
