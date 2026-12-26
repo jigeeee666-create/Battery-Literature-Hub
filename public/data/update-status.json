@@ -1,34 +1,34 @@
 {
-  "lastRun": "2026-12-25T23:48:24.634019+00:00",
-  "windowStart": "2026-12-13",
-  "windowEnd": "2026-12-25",
+  "lastRun": "2026-12-26T23:47:26.168980+00:00",
+  "windowStart": "2026-12-14",
+  "windowEnd": "2026-12-26",
   "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
   "earliestDate": "2026-12-10",
   "removedByDateCutoff": 0,
-  "existing": 120,
-  "uniqueDoisBeforeTitleMerge": 318,
-  "duplicateTitles": 103,
-  "uniqueCandidates": 215,
-  "eligibleNew": 5,
-  "skippedLowEvidence": 208,
-  "added": 5,
-  "total": 125,
+  "existing": 125,
+  "uniqueDoisBeforeTitleMerge": 326,
+  "duplicateTitles": 107,
+  "uniqueCandidates": 219,
+  "eligibleNew": 13,
+  "skippedLowEvidence": 204,
+  "added": 13,
+  "total": 138,
   "ai": {
     "configured": true,
-    "generated": 3,
+    "generated": 11,
     "failed": []
   },
   "sources": {
     "OpenAlex": {
       "queries": 14,
       "successfulQueries": 14,
-      "retrieved": 275,
+      "retrieved": 277,
       "errors": []
     },
     "Europe PMC": {
       "queries": 14,
       "successfulQueries": 14,
-      "retrieved": 150,
+      "retrieved": 143,
       "errors": []
     },
     "Crossref": {
