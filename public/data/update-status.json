@@ -1,19 +1,19 @@
 {
-  "lastRun": "2026-12-28T15:43:19.053883+00:00",
-  "windowStart": "2026-12-10",
+  "lastRun": "2026-12-28T23:54:43.778609+00:00",
+  "windowStart": "2026-12-16",
   "windowEnd": "2026-12-28",
   "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
   "earliestDate": "2026-12-10",
   "removedByDateCutoff": 0,
-  "existing": 201,
-  "uniqueDoisBeforeTitleMerge": 1661,
-  "duplicateTitles": 193,
-  "uniqueCandidates": 1468,
-  "eligibleNew": 8,
-  "skippedLowEvidence": 1458,
+  "existing": 209,
+  "uniqueDoisBeforeTitleMerge": 1444,
+  "duplicateTitles": 157,
+  "uniqueCandidates": 1287,
+  "eligibleNew": 4,
+  "skippedLowEvidence": 1281,
   "skippedReasons": {
-    "outsideTargetScope": 1302,
-    "topicTitleMismatch": 156,
+    "outsideTargetScope": 1166,
+    "topicTitleMismatch": 115,
     "missingSystemOrComponent": 0
   },
   "skippedSamples": {
@@ -68,7 +68,6 @@
           "li-anode",
           "li-cathode",
           "li-electrolyte",
-          "li-full-cell",
           "li-interface",
           "li-metal-anode",
           "li-separator",
@@ -128,11 +127,11 @@
     "missingSystemOrComponent": []
   },
   "deferredByDailyCap": 0,
-  "added": 8,
-  "total": 209,
+  "added": 4,
+  "total": 213,
   "ai": {
     "configured": true,
-    "generated": 7,
+    "generated": 3,
     "failed": []
   },
   "sources": {
@@ -140,14 +139,14 @@
       "queries": 14,
       "successfulQueries": 14,
       "cappedQueries": 0,
-      "retrieved": 1633,
+      "retrieved": 1187,
       "errors": []
     },
     "Europe PMC": {
       "queries": 14,
       "successfulQueries": 14,
       "cappedQueries": 0,
-      "retrieved": 208,
+      "retrieved": 133,
       "errors": []
     },
     "Crossref": {
@@ -173,157 +172,5 @@
     "na-interface",
     "li-full-cell",
     "na-full-cell"
-  ],
-  "backfill": {
-    "lastRun": "2026-12-28T15:49:00.883488+00:00",
-    "selected": 36,
-    "generated": 0,
-    "missingAbstract": [
-      {
-        "doi": "10.1016/j.est.2026.126477",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.apsusc.2026.169406",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.colsurfa.2026.142674",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.est.2026.126413",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.electacta.2026.150678",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.jpowsour.2026.242334",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.rser.2026.117846",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.jpowsour.2026.242337",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.carbon.2026.122472",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.inoche.2026.118151",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.jpowsour.2026.242311",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.electacta.2026.150684",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.ccr.2026.218927",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.jpowsour.2026.242313",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.jpowsour.2026.242298",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.matlet.2026.142173",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.nanoen.2026.112719",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.ces.2026.125954",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.est.2026.126364",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.inoche.2026.118113",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.est.2026.126414",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.est.2026.126380",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.jallcom.2026.193207",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1007/s10832-026-00521-5",
-        "reason": "出版社页面: 出版社页面 HTTP 503"
-      },
-      {
-        "doi": "10.1016/j.est.2026.126348",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.mtchem.2026.104257",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1007/s10118-026-3919-8",
-        "reason": "出版社页面: 出版社页面 HTTP 503"
-      },
-      {
-        "doi": "10.1016/j.diamond.2026.114533",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.resconrec.2026.109270",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.actamat.2026.123057",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.est.2026.126021",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.ensm.2026.105731",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.jpowsour.2026.242242",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1007/s11581-026-07701-x",
-        "reason": "出版社页面: 出版社页面 HTTP 503"
-      },
-      {
-        "doi": "10.1016/j.jpowsour.2026.242186",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      },
-      {
-        "doi": "10.1016/j.est.2026.126303",
-        "reason": "出版社页面: 出版社公开页面未提供摘要"
-      }
-    ],
-    "failed": []
-  }
+  ]
 }

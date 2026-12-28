@@ -523,6 +523,184 @@
     "classic": false
   },
   {
+    "id": "crossref-10.1021/acs.langmuir.6c05723",
+    "doi": "10.1021/acs.langmuir.6c05723",
+    "title": "Phase-Engineered Iodine-Modified Li7P3S11 Glass-Ceramic Electrolyte for Liquid-Assisted Solid-Electrolyte Lithium–Sulfur Batteries",
+    "authors": [
+      "Mingyu Cui",
+      "Pengyuan Qiu",
+      "Wei Wang",
+      "Yanan Gao",
+      "Hao Jin",
+      "Jingyu Wang",
+      "Wen Zhu"
+    ],
+    "journal": "Langmuir",
+    "date": "2026-12-28",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acs.langmuir.6c05723",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acs.langmuir.6c05723",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1021/acs.langmuir.6c05723",
+    "type": "article",
+    "topics": [
+      "li-electrolyte",
+      "na-electrolyte"
+    ],
+    "systems": [
+      "锂金属电池"
+    ],
+    "components": [
+      "电解液",
+      "界面"
+    ],
+    "objects": [
+      "晶界／颗粒内部界面",
+      "硫化物固态电解质",
+      "硫正极",
+      "锂金属"
+    ],
+    "strategies": [
+      "元素掺杂"
+    ],
+    "performance": [],
+    "titleZh": "用于液态辅助固态电解质锂硫电池的相工程碘改性Li7P3S11玻璃陶瓷电解质",
+    "summary": "针对Li7P3S11结晶易生成低电导Li4P2S6杂相的问题，研究以Li2S和单质硫补充结合碘改性促进高电导相形成，制得晶粒结合良好的玻璃陶瓷电解质，室温平均离子电导率达2.42 mS cm−1。计算显示，模型中的取代碘可缩小带隙、降低锂离子迁移势垒并提高扩散能力；液态辅助固态电解质锂硫电池在0.1 C下循环100次，放电容量为437.5 mAh g−1。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "研究对象为碘改性硫化物玻璃陶瓷电解质及其晶粒界面，并用于液态辅助固态电解质锂硫电池；取代碘改性对应元素掺杂，未依据100次循环结果额外标注长循环等性能标签。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.1021/acs.langmuir.6c05963",
+    "doi": "10.1021/acs.langmuir.6c05963",
+    "title": "Hierarchical Flower-like Bi2WO6 Microspheres with Accelerated Lithium-Storage Kinetics for Long-Life Lithium-Ion Battery Anodes",
+    "authors": [
+      "Shuang Liang",
+      "Tingting Sun",
+      "Haowen Liu",
+      "Cuixia Cheng"
+    ],
+    "journal": "Langmuir",
+    "date": "2026-12-28",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acs.langmuir.6c05963",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acs.langmuir.6c05963",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1021/acs.langmuir.6c05963",
+    "type": "article",
+    "topics": [
+      "li-anode"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "负极"
+    ],
+    "objects": [
+      "转化型负极"
+    ],
+    "strategies": [
+      "沉积／剥离行为",
+      "结构稳定性"
+    ],
+    "performance": [
+      "长循环",
+      "高库仑效率"
+    ],
+    "titleZh": "分级花状Bi2WO6微球加速储锂动力学用于长寿命锂离子电池负极",
+    "summary": "研究以180℃水热法制备互联纳米片组装的花状Bi2WO6微球，通过调节水热时长考察结晶与形貌演变，揭示溶解—再结晶及自组装过程。BWO-50负极表现出较高初始容量、千圈循环后仍保持一定容量、近100%库仑效率及良好倍率性能。动力学分析显示表面控制储锂贡献随扫速提高而增大，性能改善与分级结构提供丰富可及表面、介孔空间和较短锂离子传输路径有关。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "摘要明确Bi2WO6微球用作锂离子电池储锂负极，属于转化型负极材料；分级花状结构可缓解结构应变并缩短离子传输路径，对应结构稳定性；1000圈循环和近100%库仑效率支持长循环与高库仑效率标签。未涉及电解液、隔膜或全电池，倍率性能未直接标注快充。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.31635/ccschem.026.202608767",
+    "doi": "10.31635/ccschem.026.202608767",
+    "title": "Electrochemically Driven Surface Reconstruction Enables High-Voltage Stability in O3-Type Cathodes for Sodium-Ion Batteries",
+    "authors": [
+      "Jieran Liu",
+      "Yuyu Deng",
+      "Shaohui Yuan",
+      "Guiying Xing",
+      "Ting Jin",
+      "Qinglun Wang",
+      "Lifang Jiao"
+    ],
+    "journal": "CCS Chemistry",
+    "date": "2026-12-28",
+    "cites": 0,
+    "url": "https://doi.org/10.31635/ccschem.026.202608767",
+    "pdf": "",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.31635/ccschem.026.202608767",
+    "type": "article",
+    "topics": [
+      "na-cathode"
+    ],
+    "systems": [
+      "钠离子电池"
+    ],
+    "components": [
+      "正极"
+    ],
+    "objects": [],
+    "strategies": [],
+    "performance": [
+      "高压"
+    ],
+    "titleZh": "",
+    "summary": "来源仅提供题录，未提供摘要。请阅读原文后补充中文简读，并核对自动标签。",
+    "summaryBasis": "自动题录初筛 · 缺摘要",
+    "reviewStatus": "待审核",
+    "classificationReason": "仅根据题名关键词及检索主题初筛，来源未提供摘要。",
+    "classic": false
+  },
+  {
+    "id": "crossref-10.1021/acs.cgd.6c01223",
+    "doi": "10.1021/acs.cgd.6c01223",
+    "title": "Dual-Functional Isostructural Co(II) and Zn(II) Coordination Polymers with Reversible Dehydration-Induced Structural Transformation for Photocatalysis and Lithium-Ion Battery Anodes",
+    "authors": [
+      "Nithiwat Sammawipawekul",
+      "Pemika Chaichana",
+      "Yothin Chimupala",
+      "Pattarapon Kwangusen",
+      "Thanapat Autthawong",
+      "Preechayaporn Jaikead",
+      "Kwanchanok Tungad",
+      "Thapanee Sarakonsri",
+      "Saranphong Yimklan"
+    ],
+    "journal": "Crystal Growth &amp; Design",
+    "date": "2026-12-28",
+    "cites": 0,
+    "url": "https://doi.org/10.1021/acs.cgd.6c01223",
+    "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acs.cgd.6c01223",
+    "source": "Crossref",
+    "sourceId": "https://doi.org/10.1021/acs.cgd.6c01223",
+    "type": "article",
+    "topics": [
+      "li-anode"
+    ],
+    "systems": [
+      "锂离子电池"
+    ],
+    "components": [
+      "负极"
+    ],
+    "objects": [],
+    "strategies": [],
+    "performance": [],
+    "titleZh": "具有可逆脱水诱导结构转变的同构Co(II)和Zn(II)配位聚合物：用于光催化与锂离子电池负极的双功能材料",
+    "summary": "该研究报道一维同构Co(II)和Zn(II)配位聚合物，其水合相在脱水后转变为无水相，再水合可恢复原有结构。水合材料可通过简单加热方法制备，并表现出染料降解光催化活性；脱水相则被评估为锂离子电池负极材料，显示出电化学储锂潜力。工作将刺激响应结构转变与光催化、电化学功能相结合，为多功能配位聚合物设计提供思路。",
+    "summaryBasis": "AI 归纳自题名与原摘要 · 非完整译文 · 待人工审校",
+    "reviewStatus": "待审核",
+    "classificationReason": "摘要明确将脱水后的Co(II)和Zn(II)配位聚合物评估为锂离子电池负极材料，因此选择“锂离子电池”和“负极”；未明确其储锂机制及具体性能表现，其余标签不选。",
+    "classic": false
+  },
+  {
     "id": "crossref-10.1002/smll.77432",
     "doi": "10.1002/smll.77432",
     "title": "Bulk-to-Interface Synergy of Intrinsic Cs-Amino Zeolite/PVDF Electrolytes Upcycled From Lithium Slag for Dendrite-Free Lithium Metal Batteries.",
