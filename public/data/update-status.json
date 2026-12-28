@@ -1,40 +1,157 @@
 {
-  "lastRun": "2026-12-27T23:47:54.939995+00:00",
-  "windowStart": "2026-12-15",
-  "windowEnd": "2026-12-27",
+  "lastRun": "2026-12-28T15:08:03.418408+00:00",
+  "windowStart": "2026-12-16",
+  "windowEnd": "2026-12-28",
   "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
   "earliestDate": "2026-12-10",
   "removedByDateCutoff": 0,
-  "existing": 138,
-  "uniqueDoisBeforeTitleMerge": 320,
-  "duplicateTitles": 108,
-  "uniqueCandidates": 212,
-  "eligibleNew": 7,
-  "skippedLowEvidence": 203,
-  "added": 7,
-  "total": 145,
+  "existing": 145,
+  "uniqueDoisBeforeTitleMerge": 1377,
+  "duplicateTitles": 101,
+  "uniqueCandidates": 1276,
+  "eligibleNew": 56,
+  "skippedLowEvidence": 1218,
+  "skippedReasons": {
+    "outsideTargetScope": 1102,
+    "topicTitleMismatch": 116,
+    "missingSystemOrComponent": 0
+  },
+  "skippedSamples": {
+    "outsideTargetScope": [
+      {
+        "doi": "10.1177/20539517261520211",
+        "title": "Research integrity and academic authority in the age of artificial intelligence: From discovery to curation?",
+        "topics": [
+          "li-cathode"
+        ]
+      },
+      {
+        "doi": "10.1002/cssc.71347",
+        "title": "A Bipolar Porphyrin Cathode Enabled by Ethynyl and Bithiophene Functionalization for Durable Alkali‐Ion Batteries",
+        "topics": [
+          "li-anode",
+          "li-cathode",
+          "na-cathode"
+        ]
+      },
+      {
+        "doi": "10.1021/acs.analchem.6c03860",
+        "title": "An Integrated Cu2O-Based Electrochemical Platform for Single-Use Creatinine Analysis in Blood and Urine",
+        "topics": [
+          "li-cathode"
+        ]
+      },
+      {
+        "doi": "10.1021/acsomega.6c11584",
+        "title": "Anthracene-Based Covalent Organic Framework for Photocatalytic Hydrogen Peroxide Generation",
+        "topics": [
+          "li-cathode"
+        ]
+      },
+      {
+        "doi": "10.1002/cssc.71307",
+        "title": "Additive‐Based Enhancement of Carbon Dioxide Reduction Into C 2+ Products at Cu Foam Electrodes Synthesized via Dynamic Hydrogen Bubble Templating",
+        "topics": [
+          "li-cathode",
+          "li-electrolyte",
+          "na-electrolyte"
+        ]
+      }
+    ],
+    "topicTitleMismatch": [
+      {
+        "doi": "10.1002/eng2.71238",
+        "title": "A Novel Approach to Energy Management Systems for Electric Vehicles: Integration of Lithium‐Ion Batteries and Supercapacitors",
+        "topics": [
+          "li-anode",
+          "li-cathode",
+          "li-electrolyte",
+          "li-full-cell",
+          "li-interface",
+          "li-metal-anode",
+          "li-separator",
+          "na-cathode"
+        ]
+      },
+      {
+        "doi": "10.1016/j.nxener.2026.101309",
+        "title": "Electro-thermal performance analysis of a lithium-ion battery module under partial and complete dielectric immersion cooling",
+        "topics": [
+          "li-cathode",
+          "li-full-cell"
+        ]
+      },
+      {
+        "doi": "10.26599/emd.2027.9370119",
+        "title": "Beyond lithium-ion batteries: The next-generation energy storage system for distributed grids",
+        "topics": [
+          "li-anode",
+          "li-cathode",
+          "li-electrolyte",
+          "li-full-cell",
+          "li-interface",
+          "li-separator",
+          "na-anode",
+          "na-cathode",
+          "na-electrolyte",
+          "na-full-cell",
+          "na-metal-anode",
+          "na-separator"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25621029",
+        "title": "Temperature-Dependent Degradation and Temperature-Robust State-of-Health Estimation of Sodium-Ion Batteries for Electric Vehicles: A Review",
+        "topics": [
+          "li-cathode",
+          "li-full-cell",
+          "li-interface",
+          "li-metal-anode",
+          "na-anode",
+          "na-cathode",
+          "na-full-cell",
+          "na-interface",
+          "na-metal-anode"
+        ]
+      },
+      {
+        "doi": "10.1016/j.seta.2026.105774",
+        "title": "Towards state-of-health estimation of lithium-ion batteries: a physics-informed evidential neural network for reliable uncertainty quantification",
+        "topics": [
+          "li-cathode"
+        ]
+      }
+    ],
+    "missingSystemOrComponent": []
+  },
+  "deferredByDailyCap": 0,
+  "added": 56,
+  "total": 201,
   "ai": {
     "configured": true,
-    "generated": 5,
+    "generated": 46,
     "failed": []
   },
   "sources": {
     "OpenAlex": {
       "queries": 14,
       "successfulQueries": 14,
-      "retrieved": 275,
+      "cappedQueries": 0,
+      "retrieved": 1187,
       "errors": []
     },
     "Europe PMC": {
       "queries": 14,
       "successfulQueries": 14,
-      "retrieved": 142,
+      "cappedQueries": 0,
+      "retrieved": 133,
       "errors": []
     },
     "Crossref": {
       "queries": 14,
       "successfulQueries": 14,
-      "retrieved": 280,
+      "cappedQueries": 13,
+      "retrieved": 2697,
       "errors": []
     }
   },
@@ -53,5 +170,153 @@
     "na-interface",
     "li-full-cell",
     "na-full-cell"
-  ]
+  ],
+  "backfill": {
+    "lastRun": "2026-12-28T15:26:20.980750+00:00",
+    "selected": 39,
+    "generated": 4,
+    "missingAbstract": [
+      {
+        "doi": "10.1016/j.est.2026.126477",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.apsusc.2026.169406",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.colsurfa.2026.142674",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.est.2026.126413",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.electacta.2026.150678",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2026.242334",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.rser.2026.117846",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2026.242337",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.carbon.2026.122472",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.inoche.2026.118151",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2026.242311",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.electacta.2026.150684",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.ccr.2026.218927",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2026.242313",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2026.242298",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.matlet.2026.142173",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.nanoen.2026.112719",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.ces.2026.125954",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.est.2026.126364",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.inoche.2026.118113",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.est.2026.126414",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.est.2026.126380",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.jallcom.2026.193207",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1007/s10832-026-00521-5",
+        "reason": "出版社页面: 出版社页面 HTTP 503"
+      },
+      {
+        "doi": "10.1016/j.est.2026.126348",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.mtchem.2026.104257",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1007/s10118-026-3919-8",
+        "reason": "出版社页面: 出版社页面 HTTP 503"
+      },
+      {
+        "doi": "10.1016/j.diamond.2026.114533",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.resconrec.2026.109270",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.actamat.2026.123057",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.est.2026.126021",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.ensm.2026.105731",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1007/s11581-026-07701-x",
+        "reason": "出版社页面: 出版社页面 HTTP 503"
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2026.242186",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.est.2026.126303",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      }
+    ],
+    "failed": []
+  }
 }
