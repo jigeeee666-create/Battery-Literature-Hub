@@ -6,6 +6,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
@@ -19,6 +20,9 @@ from daily_update import (  # noqa: E402
     normalize_europepmc,
     normalize_openalex,
     run_update,
+    search_crossref,
+    search_europepmc,
+    search_openalex,
     topic_title_match,
 )
 
@@ -81,6 +85,76 @@ class NormalizeTests(unittest.TestCase):
         self.assertEqual(epmc["authors"], ["A. One", "B. Two"])
 
 
+class SearchPaginationTests(unittest.TestCase):
+    def test_openalex_uses_date_order_and_numbered_pages(self):
+        calls = []
+
+        def fake_request(_url, **kwargs):
+            params = kwargs["params"]
+            calls.append(params)
+            offset = (params["page"] - 1) * 100
+            count = min(params["per_page"], 101 - offset)
+            works = [
+                {"id": f"W{index}", "doi": f"10.1000/oa.{index}", "title": f"Paper {index}"}
+                for index in range(offset, offset + count)
+            ]
+            return {"results": works}
+
+        with patch("daily_update.request_json", side_effect=fake_request), patch("daily_update.time.sleep"):
+            rows = search_openalex(CONFIG["topics"][0], "2026-12-16", "2026-12-28", 101)
+        self.assertEqual(len(rows), 101)
+        self.assertEqual(len({row["doi"] for row in rows}), 101)
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(calls[0]["sort"], "publication_date:desc")
+        self.assertEqual(calls[1]["page"], 2)
+        self.assertEqual(calls[1]["per_page"], 100)
+
+    def test_crossref_uses_date_order_and_offset_pages(self):
+        calls = []
+
+        def fake_request(_url, **kwargs):
+            params = kwargs["params"]
+            calls.append(params)
+            offset = params["offset"]
+            count = min(params["rows"], 101 - offset)
+            works = [
+                {"DOI": f"10.1000/cr.{index}", "title": [f"Paper {index}"]}
+                for index in range(offset, offset + count)
+            ]
+            return {"message": {"items": works}}
+
+        with patch("daily_update.request_json", side_effect=fake_request), patch("daily_update.time.sleep"):
+            rows = search_crossref(CONFIG["topics"][0], "2026-12-16", "2026-12-28", 101)
+        self.assertEqual(len(rows), 101)
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(calls[0]["sort"], "published")
+        self.assertEqual(calls[0]["order"], "desc")
+        self.assertEqual(calls[1]["offset"], 100)
+
+    def test_europepmc_uses_cursor_pages(self):
+        calls = []
+
+        def fake_request(_url, **kwargs):
+            params = kwargs["params"]
+            calls.append(params)
+            offset = 0 if params["cursorMark"] == "*" else 1000
+            count = min(params["pageSize"], 1001 - offset)
+            works = [
+                {"doi": f"10.1000/epmc.{index}", "title": f"Paper {index}"}
+                for index in range(offset, offset + count)
+            ]
+            return {
+                "resultList": {"result": works},
+                "nextCursorMark": "page-2" if offset == 0 else None,
+            }
+
+        with patch("daily_update.request_json", side_effect=fake_request), patch("daily_update.time.sleep"):
+            rows = search_europepmc(CONFIG["topics"][0], "2026-12-16", "2026-12-28", 1001)
+        self.assertEqual(len(rows), 1001)
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(calls[1]["cursorMark"], "page-2")
+
+
 class RuleTests(unittest.TestCase):
     def test_multi_topic_classification(self):
         tags = classify_metadata(
@@ -108,9 +182,30 @@ class RuleTests(unittest.TestCase):
         self.assertFalse(has_target_scope("Solvation structure for high-performance lithium-oxygen batteries"))
         self.assertFalse(has_target_scope("Bridging electrolyte design principles for lithium-mediated electrochemical ammonia synthesis"))
         self.assertTrue(has_target_scope("Layered oxide cathodes for sodium-ion batteries"))
+        self.assertTrue(has_target_scope("Stable Li metal anodes for batteries"))
+        self.assertTrue(has_target_scope("Dendrite-free Na metal anodes for batteries"))
         topic = TEST_CONFIG["topics"][0]
         self.assertTrue(topic_title_match("Lithiophilic current collector for lithium metal anodes", topic))
         self.assertFalse(topic_title_match("Thermal conductivity of lithium-ion battery components", topic))
+
+    def test_formula_and_electrolyte_only_titles_are_not_missed(self):
+        li_cathode = next(topic for topic in CONFIG["topics"] if topic["id"] == "li-cathode")
+        li_anode = next(topic for topic in CONFIG["topics"] if topic["id"] == "li-anode")
+        commercial = "Multiscale Investigation of Electrode Evolution in Commercial Graphite/LiFePO 4 Batteries"
+        self.assertTrue(has_target_scope(commercial))
+        self.assertTrue(topic_title_match(commercial, li_cathode))
+        self.assertTrue(topic_title_match(commercial, li_anode))
+
+        nickel_rich = "In Situ Polymerized Gel Electrolytes for Nickel-Rich Cathodes"
+        self.assertEqual(classify_metadata(nickel_rich)["systems"], ["锂离子电池"])
+        formula = "Electrochemical Properties of LiNi0.92Co0.04Mn0.04O2 Cathodes"
+        self.assertTrue(has_target_scope(formula))
+        self.assertTrue(topic_title_match(formula, li_cathode))
+
+        electrolyte = "Insights into a Sodium Oxychloride Solid-State Electrolyte"
+        self.assertTrue(has_target_scope(electrolyte))
+        self.assertEqual(classify_metadata(electrolyte)["systems"], ["钠离子电池"])
+        self.assertFalse(has_target_scope("Lithium Chloride Water-in-Salt Electrolytes for Rhenium Electrodeposition"))
 
 
 class UpdateTests(unittest.TestCase):
@@ -239,6 +334,10 @@ class UpdateTests(unittest.TestCase):
             status = run_update(data_dir, TEST_CONFIG, sources=["OpenAlex"], now=NOW, fetchers=fetchers)
             self.assertEqual(status["added"], 0)
             self.assertEqual(status["skippedLowEvidence"], 1)
+            self.assertEqual(status["skippedReasons"]["outsideTargetScope"], 1)
+            self.assertEqual(status["skippedSamples"]["outsideTargetScope"][0]["doi"], "10.1000/unrelated")
+            self.assertEqual(status["deferredByDailyCap"], 0)
+            self.assertEqual(status["sources"]["OpenAlex"]["cappedQueries"], 0)
             self.assertEqual(json.loads((data_dir / "papers.json").read_text(encoding="utf-8")), [])
 
     def test_all_sources_failed_keeps_data_untouched(self):

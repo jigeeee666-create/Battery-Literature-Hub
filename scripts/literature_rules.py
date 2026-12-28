@@ -5,6 +5,10 @@ import re
 from typing import Iterable
 
 FACETS = ("systems", "components", "objects", "strategies", "performance")
+LI_ION_MATERIAL_TITLE = (
+    r"li[- ]rich|lithium[- ]rich|nickel[- ]rich|ni[- ]rich|lifepo\s*4|limnpo4|\blmfp\b|"
+    r"li2mno3|licoo2|\blini|\bnc[ma]\b"
+)
 
 
 def has(text: str, pattern: str) -> bool:
@@ -30,12 +34,13 @@ def classify_metadata(
     components.update(hint_components)
 
     li_ion = has(title_text, r"lithium[- ]ion|\bli[- ]ion\b|\blibs?\b")
+    li_material = has(title_text, LI_ION_MATERIAL_TITLE)
     li_metal = has(title_text, r"lithium[- ]metal|\bli[- ]metal\b|anode[- ]free|lithium[- ]sulfur|lithium[- ]sulphur|\bli[- ]s\b")
     na_ion = has(title_text, r"sodium[- ]ion|\bna[- ]ion\b|\bsibs?\b")
     na_metal = has(title_text, r"sodium[- ]metal|\bna[- ]metal\b")
     generic_li = has(title_text, r"\blithium\b")
     generic_na = has(title_text, r"\bsodium\b")
-    if li_ion or (generic_li and not li_metal):
+    if li_ion or li_material or (generic_li and not li_metal):
         systems.add("锂离子电池")
     if li_metal:
         systems.add("锂金属电池")
@@ -64,7 +69,7 @@ def classify_metadata(
         (r"ni[- ]rich|nickel[- ]rich|high[- ]nickel", "高镍层状氧化物"),
         (r"licoo2|\blco\b", "钴酸锂"),
         (r"lini0?\.5mn1?\.5o4|spinel", "尖晶石氧化物"),
-        (r"lifepo4|\blfp\b", "磷酸铁锂"),
+        (r"lifepo\s*4|\blfp\b", "磷酸铁锂"),
         (r"limnpo4|lmfp", "磷酸锰铁锂"),
         (r"prussian (?:blue|white)", "普鲁士蓝／白"),
         (r"sulfur cathode|sulphur cathode|li[- ]s\b", "硫正极"),
@@ -209,20 +214,22 @@ def has_battery_context(title: str, abstract: str = "") -> bool:
 def has_target_scope(title: str) -> bool:
     """只纳入用户指定的锂／钠体系，并排除题名已明确的其他电池体系。"""
     text = re.sub(r"[‐‑‒–—−]", "-", title.lower())
-    explicit_target = has(text, r"lithium|sodium|\bli[- ]ion\b|\bna[- ]ion\b")
-    material_target = has(text, r"hard carbon|\bnc[ma]\b|nickel[- ]rich|ni[- ]rich|lifepo4|prussian (?:blue|white)")
+    explicit_target = has(text, r"lithium|sodium|\bli[- ]ion\b|\bna[- ]ion\b|\bli[- ]metal\b|\bna[- ]metal\b|\bli[- ]s\b|anode[- ]free")
+    material_target = has(text, rf"hard carbon|prussian (?:blue|white)|{LI_ION_MATERIAL_TITLE}")
     if not explicit_target and not material_target:
         return False
     if has(text, r"zinc|magnesium|calcium|potassium|alumini?um") and not explicit_target:
         return False
     if has(text, r"lithium[- ](?:oxygen|air)|\bli[- ]o2\b") and not has(text, r"lithium[- ]ion|lithium[- ]metal|\bli[- ]ion\b"):
         return False
-    return has(text, r"batter|electrode|cathode|anode|separator|current collector|electrochemical cell")
+    if has(text, r"electrodeposition|electrocataly|oxygen evolution|hydrogen evolution|ammonia synthesis|co2 reduction|carbon dioxide reduction|water splitting") and not has(text, r"batter|cathode|anode|\belectrodes?\b"):
+        return False
+    return has(text, r"batter|\belectrodes?\b|cathode|anode|separator|current collector|electrochemical cell|electrolyte")
 
 
 COMPONENT_TITLE_PATTERNS = {
-    "正极": r"cathode|positive electrode",
-    "负极": r"anode|negative electrode|current collector",
+    "正极": rf"cathode|positive electrode|prussian (?:blue|white)|{LI_ION_MATERIAL_TITLE}",
+    "负极": r"anode|negative electrode|current collector|graphite|hard carbon|silicon[- ](?:anode|based)",
     "电解液": r"electrolyte|solvent|diluent",
     "隔膜": r"separator|membrane",
     "界面": r"interface|interphase|\bsei\b|\bcei\b",
@@ -239,7 +246,7 @@ def topic_title_match(title: str, topic: dict) -> bool:
     systems = set(topic.get("systems", []))
     if "锂金属电池" in systems and not has(text, r"lithium[- ]metal|\bli[- ]metal\b|anode[- ]free"):
         return False
-    if "锂离子电池" in systems and not has(text, r"lithium|\bli[- ]ion\b|\bnc[ma]\b|nickel[- ]rich|ni[- ]rich|lifepo4"):
+    if "锂离子电池" in systems and not has(text, rf"lithium|\bli[- ]ion\b|{LI_ION_MATERIAL_TITLE}"):
         return False
     if "钠金属电池" in systems and not has(text, r"sodium[- ]metal|\bna[- ]metal\b"):
         return False

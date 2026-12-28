@@ -193,40 +193,80 @@ def search_openalex(topic: dict[str, Any], start: str, end: str, limit: int) -> 
     headers = {}
     if os.environ.get("OPENALEX_API_KEY"):
         headers["Authorization"] = f"Bearer {os.environ['OPENALEX_API_KEY']}"
-    data = request_json("https://api.openalex.org/works", headers=headers, params={
-        "search": topic["query"],
-        "filter": f"from_publication_date:{start},to_publication_date:{end},type:article|review",
-        "per_page": min(limit, 100),
-        "select": "id,doi,title,display_name,publication_date,authorships,primary_location,best_oa_location,cited_by_count,abstract_inverted_index,type",
-    })
-    return [row for work in data.get("results", []) if (row := normalize_openalex(work))]
+    rows: list[dict[str, Any]] = []
+    fetched = 0
+    page = 1
+    page_size = min(100, limit)
+    while fetched < limit:
+        data = request_json("https://api.openalex.org/works", headers=headers, params={
+            "search": topic["query"],
+            "filter": f"from_publication_date:{start},to_publication_date:{end},type:article|review",
+            "sort": "publication_date:desc",
+            "per_page": page_size,
+            "page": page,
+            "select": "id,doi,title,display_name,publication_date,authorships,primary_location,best_oa_location,cited_by_count,abstract_inverted_index,type",
+        })
+        works = data.get("results", [])
+        rows.extend(row for work in works if (row := normalize_openalex(work)))
+        fetched += len(works)
+        if len(works) < page_size:
+            break
+        page += 1
+        time.sleep(0.12)
+    return rows[:limit]
 
 
 def search_crossref(topic: dict[str, Any], start: str, end: str, limit: int) -> list[dict[str, Any]]:
-    params: dict[str, Any] = {
-        "query.bibliographic": topic["query"],
-        "filter": f"from-pub-date:{start},until-pub-date:{end},type:journal-article",
-        "rows": min(limit, 100),
-        "select": "DOI,title,abstract,author,container-title,published,issued,is-referenced-by-count,URL,link,type",
-    }
-    if os.environ.get("CROSSREF_MAILTO"):
-        params["mailto"] = os.environ["CROSSREF_MAILTO"]
-    data = request_json("https://api.crossref.org/works", params=params)
-    return [row for work in data.get("message", {}).get("items", []) if (row := normalize_crossref(work))]
+    rows: list[dict[str, Any]] = []
+    fetched = 0
+    while fetched < limit:
+        page_size = min(100, limit - fetched)
+        params: dict[str, Any] = {
+            "query.bibliographic": topic["query"],
+            "filter": f"from-pub-date:{start},until-pub-date:{end},type:journal-article",
+            "sort": "published",
+            "order": "desc",
+            "rows": page_size,
+            "offset": fetched,
+            "select": "DOI,title,abstract,author,container-title,published,issued,is-referenced-by-count,URL,link,type",
+        }
+        if os.environ.get("CROSSREF_MAILTO"):
+            params["mailto"] = os.environ["CROSSREF_MAILTO"]
+        data = request_json("https://api.crossref.org/works", params=params)
+        works = data.get("message", {}).get("items", [])
+        rows.extend(row for work in works if (row := normalize_crossref(work)))
+        fetched += len(works)
+        if len(works) < page_size:
+            break
+        time.sleep(0.12)
+    return rows[:limit]
 
 
 def search_europepmc(topic: dict[str, Any], start: str, end: str, limit: int) -> list[dict[str, Any]]:
-    data = request_json("https://www.ebi.ac.uk/europepmc/webservices/rest/search", params={
-        "query": f"({topic['epmc']}) AND FIRST_PDATE:[{start} TO {end}]",
-        "format": "json",
-        "resultType": "core",
-        "pageSize": min(limit, 1000),
-        "cursorMark": "*",
-        "sort": "P_PDATE_D desc",
-    })
-    if data.get("errCode") or "resultList" not in data:
-        raise RuntimeError(str(data.get("errMsg") or "Europe PMC 返回了无效结果"))
-    return [row for work in data.get("resultList", {}).get("result", []) if (row := normalize_europepmc(work))]
+    rows: list[dict[str, Any]] = []
+    cursor = "*"
+    fetched = 0
+    while fetched < limit:
+        page_size = min(1000, limit - fetched)
+        data = request_json("https://www.ebi.ac.uk/europepmc/webservices/rest/search", params={
+            "query": f"({topic['epmc']}) AND FIRST_PDATE:[{start} TO {end}]",
+            "format": "json",
+            "resultType": "core",
+            "pageSize": page_size,
+            "cursorMark": cursor,
+            "sort": "P_PDATE_D desc",
+        })
+        if data.get("errCode") or "resultList" not in data:
+            raise RuntimeError(str(data.get("errMsg") or "Europe PMC 返回了无效结果"))
+        works = data.get("resultList", {}).get("result", [])
+        rows.extend(row for work in works if (row := normalize_europepmc(work)))
+        fetched += len(works)
+        next_cursor = data.get("nextCursorMark")
+        if len(works) < page_size or not next_cursor or next_cursor == cursor:
+            break
+        cursor = next_cursor
+        time.sleep(0.12)
+    return rows[:limit]
 
 
 FETCHERS: dict[str, Callable[[dict[str, Any], str, str, int], list[dict[str, Any]]]] = {
@@ -349,7 +389,7 @@ def run_update(
     existing_by_doi = {normalize_doi(row.get("doi", "")): row for row in existing if normalize_doi(row.get("doi", ""))}
     candidates: dict[str, dict[str, Any]] = {}
     source_status = {
-        source: {"queries": 0, "successfulQueries": 0, "retrieved": 0, "errors": []}
+        source: {"queries": 0, "successfulQueries": 0, "cappedQueries": 0, "retrieved": 0, "errors": []}
         for source in sources
     }
 
@@ -361,6 +401,8 @@ def run_update(
                 rows = fetchers[source](topic, start, end, max_per_query)
                 status["successfulQueries"] += 1
                 status["retrieved"] += len(rows)
+                if len(rows) >= max_per_query:
+                    status["cappedQueries"] += 1
                 for row in rows:
                     row["hintSystems"] = topic.get("systems", [])
                     row["hintComponents"] = topic.get("components", [])
@@ -400,7 +442,18 @@ def run_update(
 
     prepared: list[tuple[dict[str, Any], int]] = []
     skipped = 0
+    skipped_reasons = {"outsideTargetScope": 0, "topicTitleMismatch": 0, "missingSystemOrComponent": 0}
+    skipped_samples: dict[str, list[dict[str, Any]]] = {key: [] for key in skipped_reasons}
     topic_by_id = {topic["id"]: topic for topic in config["topics"]}
+
+    def record_skip(reason: str, candidate: dict[str, Any]) -> None:
+        nonlocal skipped
+        skipped += 1
+        skipped_reasons[reason] += 1
+        if len(skipped_samples[reason]) < 5:
+            skipped_samples[reason].append({
+                "doi": candidate["doi"], "title": candidate["title"], "topics": candidate.get("topics", []),
+            })
     for candidate in candidates.values():
         if candidate["doi"] in existing_by_doi:
             continue
@@ -409,15 +462,18 @@ def run_update(
             for topic_id in candidate.get("topics", []) if topic_id in topic_by_id
             and topic_title_match(candidate["title"], topic_by_id[topic_id])
         ]
-        if not has_target_scope(candidate["title"]) or not matched_topics:
-            skipped += 1
+        if not has_target_scope(candidate["title"]):
+            record_skip("outsideTargetScope", candidate)
+            continue
+        if not matched_topics:
+            record_skip("topicTitleMismatch", candidate)
             continue
         hint_systems = sorted({value for topic in matched_topics for value in topic.get("systems", [])})
         hint_components = sorted({value for topic in matched_topics for value in topic.get("components", [])})
         candidate["topics"] = [topic["id"] for topic in matched_topics]
         tags = classify_metadata(candidate["title"], candidate["abstract"], hint_systems, hint_components)
         if not tags["systems"] or not tags["components"]:
-            skipped += 1
+            record_skip("missingSystemOrComponent", candidate)
             continue
         candidate.update(tags)
         prepared.append((candidate, relevance_score(tags)))
@@ -472,6 +528,9 @@ def run_update(
         "uniqueCandidates": len(candidates),
         "eligibleNew": len(prepared),
         "skippedLowEvidence": skipped,
+        "skippedReasons": skipped_reasons,
+        "skippedSamples": skipped_samples,
+        "deferredByDailyCap": max(0, len(prepared) - len(selected)),
         "added": len(new_papers),
         "total": len(all_papers),
         "ai": ai_status,
