@@ -1,19 +1,19 @@
 {
-  "lastRun": "2026-12-28T15:08:03.418408+00:00",
-  "windowStart": "2026-12-16",
+  "lastRun": "2026-12-28T15:43:19.053883+00:00",
+  "windowStart": "2026-12-10",
   "windowEnd": "2026-12-28",
   "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
   "earliestDate": "2026-12-10",
   "removedByDateCutoff": 0,
-  "existing": 145,
-  "uniqueDoisBeforeTitleMerge": 1377,
-  "duplicateTitles": 101,
-  "uniqueCandidates": 1276,
-  "eligibleNew": 56,
-  "skippedLowEvidence": 1218,
+  "existing": 201,
+  "uniqueDoisBeforeTitleMerge": 1661,
+  "duplicateTitles": 193,
+  "uniqueCandidates": 1468,
+  "eligibleNew": 8,
+  "skippedLowEvidence": 1458,
   "skippedReasons": {
-    "outsideTargetScope": 1102,
-    "topicTitleMismatch": 116,
+    "outsideTargetScope": 1302,
+    "topicTitleMismatch": 156,
     "missingSystemOrComponent": 0
   },
   "skippedSamples": {
@@ -31,6 +31,7 @@
         "topics": [
           "li-anode",
           "li-cathode",
+          "na-anode",
           "na-cathode"
         ]
       },
@@ -54,6 +55,7 @@
         "topics": [
           "li-cathode",
           "li-electrolyte",
+          "na-anode",
           "na-electrolyte"
         ]
       }
@@ -70,6 +72,7 @@
           "li-interface",
           "li-metal-anode",
           "li-separator",
+          "na-anode",
           "na-cathode"
         ]
       },
@@ -125,11 +128,11 @@
     "missingSystemOrComponent": []
   },
   "deferredByDailyCap": 0,
-  "added": 56,
-  "total": 201,
+  "added": 8,
+  "total": 209,
   "ai": {
     "configured": true,
-    "generated": 46,
+    "generated": 7,
     "failed": []
   },
   "sources": {
@@ -137,21 +140,21 @@
       "queries": 14,
       "successfulQueries": 14,
       "cappedQueries": 0,
-      "retrieved": 1187,
+      "retrieved": 1633,
       "errors": []
     },
     "Europe PMC": {
       "queries": 14,
       "successfulQueries": 14,
       "cappedQueries": 0,
-      "retrieved": 133,
+      "retrieved": 208,
       "errors": []
     },
     "Crossref": {
       "queries": 14,
       "successfulQueries": 14,
-      "cappedQueries": 13,
-      "retrieved": 2697,
+      "cappedQueries": 14,
+      "retrieved": 2800,
       "errors": []
     }
   },
@@ -172,9 +175,9 @@
     "na-full-cell"
   ],
   "backfill": {
-    "lastRun": "2026-12-28T15:26:20.980750+00:00",
-    "selected": 39,
-    "generated": 4,
+    "lastRun": "2026-12-28T15:49:00.883488+00:00",
+    "selected": 36,
+    "generated": 0,
     "missingAbstract": [
       {
         "doi": "10.1016/j.est.2026.126477",
@@ -302,6 +305,10 @@
       },
       {
         "doi": "10.1016/j.ensm.2026.105731",
+        "reason": "出版社页面: 出版社公开页面未提供摘要"
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2026.242242",
         "reason": "出版社页面: 出版社公开页面未提供摘要"
       },
       {
