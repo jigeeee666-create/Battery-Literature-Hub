@@ -61,7 +61,7 @@ jobs:
           contains(github.event.head_commit.message, '[update-literature]')
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
-            python scripts/daily_update.py
+            python scripts/daily_update.py --days 18
           else
             python scripts/daily_update.py --max-new "${{ inputs.max_new || 100 }}" --max-per-query "${{ inputs.max_per_query || 200 }}"
           fi
