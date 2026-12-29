@@ -1,33 +1,50 @@
 {
-  "lastRun": "2026-12-28T23:54:43.778609+00:00",
-  "windowStart": "2026-12-16",
-  "windowEnd": "2026-12-28",
+  "lastRun": "2026-12-29T23:51:12.820446+00:00",
+  "windowStart": "2026-12-17",
+  "windowEnd": "2026-12-29",
   "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
   "earliestDate": "2026-12-10",
   "removedByDateCutoff": 0,
-  "existing": 209,
-  "uniqueDoisBeforeTitleMerge": 1444,
-  "duplicateTitles": 157,
-  "uniqueCandidates": 1287,
-  "eligibleNew": 4,
-  "skippedLowEvidence": 1281,
+  "existing": 213,
+  "uniqueDoisBeforeTitleMerge": 1467,
+  "duplicateTitles": 140,
+  "uniqueCandidates": 1327,
+  "eligibleNew": 20,
+  "skippedLowEvidence": 1305,
   "skippedReasons": {
-    "outsideTargetScope": 1166,
+    "outsideTargetScope": 1190,
     "topicTitleMismatch": 115,
     "missingSystemOrComponent": 0
   },
   "skippedSamples": {
     "outsideTargetScope": [
       {
-        "doi": "10.1177/20539517261520211",
-        "title": "Research integrity and academic authority in the age of artificial intelligence: From discovery to curation?",
+        "doi": "10.1016/j.est.2026.126513",
+        "title": "A critical review on the recycling of supercapacitors - process advancements, challenges, and sustainability assessment",
+        "topics": [
+          "li-cathode",
+          "li-metal-anode",
+          "na-cathode"
+        ]
+      },
+      {
+        "doi": "10.9798/kosham.2026.26.6.191",
+        "title": "Comparison of Heat Release and Thermal Runaway Propagation in 18650 and 21700 Cylindrical Lithium-Ion Cells",
         "topics": [
           "li-cathode"
         ]
       },
       {
-        "doi": "10.1002/cssc.71347",
-        "title": "A Bipolar Porphyrin Cathode Enabled by Ethynyl and Bithiophene Functionalization for Durable Alkali‐Ion Batteries",
+        "doi": "10.1021/jacs.6c17847",
+        "title": "Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes.",
+        "topics": [
+          "li-cathode",
+          "li-electrolyte"
+        ]
+      },
+      {
+        "doi": "10.24425/amm.2026.7755",
+        "title": "Carbonized Wood dust: An eco-friendly alternative for carbon-based solid lubricants on Polyamide 12",
         "topics": [
           "li-anode",
           "li-cathode",
@@ -36,31 +53,43 @@
         ]
       },
       {
-        "doi": "10.1021/acs.analchem.6c03860",
-        "title": "An Integrated Cu2O-Based Electrochemical Platform for Single-Use Creatinine Analysis in Blood and Urine",
-        "topics": [
-          "li-cathode"
-        ]
-      },
-      {
-        "doi": "10.1021/acsomega.6c11584",
-        "title": "Anthracene-Based Covalent Organic Framework for Photocatalytic Hydrogen Peroxide Generation",
-        "topics": [
-          "li-cathode"
-        ]
-      },
-      {
-        "doi": "10.1002/cssc.71307",
-        "title": "Additive‐Based Enhancement of Carbon Dioxide Reduction Into C 2+ Products at Cu Foam Electrodes Synthesized via Dynamic Hydrogen Bubble Templating",
+        "doi": "10.1002/batt.70579",
+        "title": "Disentangling Mechanical and Atmospheric Contributions to Ionic Conductivity Loss During Dry Processing of LPSCL Solid Electrolyte Films",
         "topics": [
           "li-cathode",
           "li-electrolyte",
-          "na-anode",
+          "li-separator",
           "na-electrolyte"
         ]
       }
     ],
     "topicTitleMismatch": [
+      {
+        "doi": "10.9798/kosham.2026.26.6.255",
+        "title": "Numerical Analysis on the Effects of Lithium-Metal Battery Fires on Building Structures",
+        "topics": [
+          "li-cathode"
+        ]
+      },
+      {
+        "doi": "10.1002/est2.70615",
+        "title": "Recent Advances in Functional Mechanisms of Hollow Carbon Materials for Lithium‐Sulfur Batteries",
+        "topics": [
+          "li-anode",
+          "li-cathode",
+          "li-electrolyte",
+          "li-interface",
+          "li-separator",
+          "na-anode"
+        ]
+      },
+      {
+        "doi": "10.1016/j.cej.2026.185722",
+        "title": "Multi-scale ion pathway engineering via MOF-confined weakly interacting anion and ordered liquid crystal elastomer for solid-state lithium metal batteries",
+        "topics": [
+          "li-cathode"
+        ]
+      },
       {
         "doi": "10.1002/eng2.71238",
         "title": "A Novel Approach to Energy Management Systems for Electric Vehicles: Integration of Lithium‐Ion Batteries and Supercapacitors",
@@ -71,67 +100,33 @@
           "li-interface",
           "li-metal-anode",
           "li-separator",
-          "na-anode",
           "na-cathode"
         ]
       },
       {
-        "doi": "10.1016/j.nxener.2026.101309",
-        "title": "Electro-thermal performance analysis of a lithium-ion battery module under partial and complete dielectric immersion cooling",
-        "topics": [
-          "li-cathode",
-          "li-full-cell"
-        ]
-      },
-      {
-        "doi": "10.26599/emd.2027.9370119",
-        "title": "Beyond lithium-ion batteries: The next-generation energy storage system for distributed grids",
+        "doi": "10.3390/batteries0004739108",
+        "title": "Interpretable Fast Kolmogorov–Arnold Networks for Lithium-Ion Battery Capacity Estimation from Impedance Data",
         "topics": [
           "li-anode",
           "li-cathode",
           "li-electrolyte",
-          "li-full-cell",
           "li-interface",
           "li-separator",
-          "na-anode",
           "na-cathode",
           "na-electrolyte",
-          "na-full-cell",
-          "na-metal-anode",
-          "na-separator"
-        ]
-      },
-      {
-        "doi": "10.5281/zenodo.25621029",
-        "title": "Temperature-Dependent Degradation and Temperature-Robust State-of-Health Estimation of Sodium-Ion Batteries for Electric Vehicles: A Review",
-        "topics": [
-          "li-cathode",
-          "li-full-cell",
-          "li-interface",
-          "li-metal-anode",
-          "na-anode",
-          "na-cathode",
-          "na-full-cell",
           "na-interface",
-          "na-metal-anode"
-        ]
-      },
-      {
-        "doi": "10.1016/j.seta.2026.105774",
-        "title": "Towards state-of-health estimation of lithium-ion batteries: a physics-informed evidential neural network for reliable uncertainty quantification",
-        "topics": [
-          "li-cathode"
+          "na-separator"
         ]
       }
     ],
     "missingSystemOrComponent": []
   },
   "deferredByDailyCap": 0,
-  "added": 4,
-  "total": 213,
+  "added": 20,
+  "total": 233,
   "ai": {
     "configured": true,
-    "generated": 3,
+    "generated": 18,
     "failed": []
   },
   "sources": {
@@ -139,14 +134,14 @@
       "queries": 14,
       "successfulQueries": 14,
       "cappedQueries": 0,
-      "retrieved": 1187,
+      "retrieved": 1157,
       "errors": []
     },
     "Europe PMC": {
       "queries": 14,
       "successfulQueries": 14,
       "cappedQueries": 0,
-      "retrieved": 133,
+      "retrieved": 125,
       "errors": []
     },
     "Crossref": {
