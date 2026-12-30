@@ -1,26 +1,48 @@
 {
-  "lastRun": "2026-12-29T23:51:12.820446+00:00",
-  "windowStart": "2026-12-17",
-  "windowEnd": "2026-12-29",
+  "lastRun": "2026-12-30T23:50:58.361407+00:00",
+  "windowStart": "2026-12-18",
+  "windowEnd": "2026-12-30",
   "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
   "earliestDate": "2026-12-10",
   "removedByDateCutoff": 0,
-  "existing": 213,
-  "uniqueDoisBeforeTitleMerge": 1467,
-  "duplicateTitles": 140,
-  "uniqueCandidates": 1327,
-  "eligibleNew": 20,
-  "skippedLowEvidence": 1305,
+  "existing": 233,
+  "uniqueDoisBeforeTitleMerge": 1539,
+  "duplicateTitles": 122,
+  "uniqueCandidates": 1417,
+  "eligibleNew": 21,
+  "skippedLowEvidence": 1395,
   "skippedReasons": {
-    "outsideTargetScope": 1190,
-    "topicTitleMismatch": 115,
+    "outsideTargetScope": 1279,
+    "topicTitleMismatch": 116,
     "missingSystemOrComponent": 0
   },
   "skippedSamples": {
     "outsideTargetScope": [
       {
-        "doi": "10.1016/j.est.2026.126513",
-        "title": "A critical review on the recycling of supercapacitors - process advancements, challenges, and sustainability assessment",
+        "doi": "10.1057/s41599-026-07744-5",
+        "title": "Carbon footprint and embodied carbon transfer in industrial cities: an analysis of Chongqing based on the SRIO and GM (1,1) models",
+        "topics": [
+          "li-cathode",
+          "na-anode"
+        ]
+      },
+      {
+        "doi": "10.1057/s41599-026-09495-9",
+        "title": "Who needs aid? The fear, the faux and the fact of aid and development discourse",
+        "topics": [
+          "li-cathode"
+        ]
+      },
+      {
+        "doi": "10.12731/3033-5965-2026-16-4-463",
+        "title": "Electric vehicle energy consumption on a route with a descent considering the effect of traction battery state on regenerative braking",
+        "topics": [
+          "li-cathode"
+        ]
+      },
+      {
+        "doi": "10.26599/emd.2026.9370110",
+        "title": "WITHDRAWAL: Engineering self-supported metal selenide architectures for high-energy supercapacitors",
         "topics": [
           "li-cathode",
           "li-metal-anode",
@@ -28,84 +50,17 @@
         ]
       },
       {
-        "doi": "10.9798/kosham.2026.26.6.191",
-        "title": "Comparison of Heat Release and Thermal Runaway Propagation in 18650 and 21700 Cylindrical Lithium-Ion Cells",
+        "doi": "10.3390/cleantechnol0004729050",
+        "title": "Integrating Advanced Hazardous Waste Treatment into Low-Carbon Power Systems: A Review of Plasma Gasification and Renewable Energy Synergy",
         "topics": [
           "li-cathode"
-        ]
-      },
-      {
-        "doi": "10.1021/jacs.6c17847",
-        "title": "Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes.",
-        "topics": [
-          "li-cathode",
-          "li-electrolyte"
-        ]
-      },
-      {
-        "doi": "10.24425/amm.2026.7755",
-        "title": "Carbonized Wood dust: An eco-friendly alternative for carbon-based solid lubricants on Polyamide 12",
-        "topics": [
-          "li-anode",
-          "li-cathode",
-          "na-anode",
-          "na-cathode"
-        ]
-      },
-      {
-        "doi": "10.1002/batt.70579",
-        "title": "Disentangling Mechanical and Atmospheric Contributions to Ionic Conductivity Loss During Dry Processing of LPSCL Solid Electrolyte Films",
-        "topics": [
-          "li-cathode",
-          "li-electrolyte",
-          "li-separator",
-          "na-electrolyte"
         ]
       }
     ],
     "topicTitleMismatch": [
       {
-        "doi": "10.9798/kosham.2026.26.6.255",
-        "title": "Numerical Analysis on the Effects of Lithium-Metal Battery Fires on Building Structures",
-        "topics": [
-          "li-cathode"
-        ]
-      },
-      {
-        "doi": "10.1002/est2.70615",
-        "title": "Recent Advances in Functional Mechanisms of Hollow Carbon Materials for Lithium‐Sulfur Batteries",
-        "topics": [
-          "li-anode",
-          "li-cathode",
-          "li-electrolyte",
-          "li-interface",
-          "li-separator",
-          "na-anode"
-        ]
-      },
-      {
-        "doi": "10.1016/j.cej.2026.185722",
-        "title": "Multi-scale ion pathway engineering via MOF-confined weakly interacting anion and ordered liquid crystal elastomer for solid-state lithium metal batteries",
-        "topics": [
-          "li-cathode"
-        ]
-      },
-      {
-        "doi": "10.1002/eng2.71238",
-        "title": "A Novel Approach to Energy Management Systems for Electric Vehicles: Integration of Lithium‐Ion Batteries and Supercapacitors",
-        "topics": [
-          "li-anode",
-          "li-cathode",
-          "li-electrolyte",
-          "li-interface",
-          "li-metal-anode",
-          "li-separator",
-          "na-cathode"
-        ]
-      },
-      {
-        "doi": "10.3390/batteries0004739108",
-        "title": "Interpretable Fast Kolmogorov–Arnold Networks for Lithium-Ion Battery Capacity Estimation from Impedance Data",
+        "doi": "10.69693/jesa.v4i1.226",
+        "title": "Utilization of Spent Lithium-Ion Battery Casings as Electrodes for Alkaline Electrolytic Iron Production: A Screening Study and Taguchi-Based Optimization of Current Efficiency",
         "topics": [
           "li-anode",
           "li-cathode",
@@ -117,16 +72,57 @@
           "na-interface",
           "na-separator"
         ]
+      },
+      {
+        "doi": "10.1016/j.est.2026.126640",
+        "title": "High-entropy alloy modified separator for high-performance lithium-sulfur batteries",
+        "topics": [
+          "li-cathode"
+        ]
+      },
+      {
+        "doi": "10.23947/2687-1653-2026-26-4-2708",
+        "title": "Comparative Evaluation of Methods for Determining the Technical Condition of a Lithium-Ion Battery in Electric Energy Storage Systems",
+        "topics": [
+          "li-anode",
+          "li-cathode",
+          "li-electrolyte",
+          "li-interface",
+          "li-separator",
+          "na-cathode",
+          "na-electrolyte",
+          "na-interface",
+          "na-separator"
+        ]
+      },
+      {
+        "doi": "10.9798/kosham.2026.26.6.255",
+        "title": "Numerical Analysis on the Effects of Lithium-Metal Battery Fires on Building Structures",
+        "topics": [
+          "li-cathode"
+        ]
+      },
+      {
+        "doi": "10.1093/ce/zkag090",
+        "title": "Catalytic Strategies for Lithium–Sulfur Batteries: Materials, Mechanisms, and Practical Perspectives",
+        "topics": [
+          "li-anode",
+          "li-cathode",
+          "li-electrolyte",
+          "li-interface",
+          "li-metal-anode",
+          "li-separator"
+        ]
       }
     ],
     "missingSystemOrComponent": []
   },
   "deferredByDailyCap": 0,
-  "added": 20,
-  "total": 233,
+  "added": 21,
+  "total": 254,
   "ai": {
     "configured": true,
-    "generated": 18,
+    "generated": 11,
     "failed": []
   },
   "sources": {
@@ -134,14 +130,14 @@
       "queries": 14,
       "successfulQueries": 14,
       "cappedQueries": 0,
-      "retrieved": 1157,
+      "retrieved": 1105,
       "errors": []
     },
     "Europe PMC": {
       "queries": 14,
       "successfulQueries": 14,
       "cappedQueries": 0,
-      "retrieved": 125,
+      "retrieved": 112,
       "errors": []
     },
     "Crossref": {
