@@ -1,57 +1,60 @@
 {
-  "lastRun": "2026-12-30T23:50:58.361407+00:00",
-  "windowStart": "2026-12-18",
-  "windowEnd": "2026-12-30",
+  "lastRun": "2026-12-31T23:50:16.719614+00:00",
+  "windowStart": "2026-12-19",
+  "windowEnd": "2026-12-31",
   "schedule": "每天 07:17（香港时间，GitHub 调度可能略有延迟）",
   "earliestDate": "2026-12-10",
   "removedByDateCutoff": 0,
-  "existing": 233,
-  "uniqueDoisBeforeTitleMerge": 1539,
-  "duplicateTitles": 122,
-  "uniqueCandidates": 1417,
-  "eligibleNew": 21,
-  "skippedLowEvidence": 1395,
+  "existing": 254,
+  "uniqueDoisBeforeTitleMerge": 1470,
+  "duplicateTitles": 128,
+  "uniqueCandidates": 1342,
+  "eligibleNew": 31,
+  "skippedLowEvidence": 1310,
   "skippedReasons": {
-    "outsideTargetScope": 1279,
-    "topicTitleMismatch": 116,
+    "outsideTargetScope": 1197,
+    "topicTitleMismatch": 113,
     "missingSystemOrComponent": 0
   },
   "skippedSamples": {
     "outsideTargetScope": [
       {
-        "doi": "10.1057/s41599-026-07744-5",
-        "title": "Carbon footprint and embodied carbon transfer in industrial cities: an analysis of Chongqing based on the SRIO and GM (1,1) models",
+        "doi": "10.22214/ijraset.2026.86248",
+        "title": "Nanoparticles Used in Microbial Fuel Cells: Sustainable Bio-electricity Applications",
         "topics": [
+          "li-anode",
           "li-cathode",
-          "na-anode"
+          "li-electrolyte",
+          "li-separator"
         ]
       },
       {
-        "doi": "10.1057/s41599-026-09495-9",
-        "title": "Who needs aid? The fear, the faux and the fact of aid and development discourse",
+        "doi": "10.1140/epjqt/s40507-026-00602-y",
+        "title": "Optimal elemental configuration search in crystal using quantum approximate optimization algorithm",
         "topics": [
           "li-cathode"
         ]
       },
       {
-        "doi": "10.12731/3033-5965-2026-16-4-463",
-        "title": "Electric vehicle energy consumption on a route with a descent considering the effect of traction battery state on regenerative braking",
-        "topics": [
-          "li-cathode"
-        ]
-      },
-      {
-        "doi": "10.26599/emd.2026.9370110",
-        "title": "WITHDRAWAL: Engineering self-supported metal selenide architectures for high-energy supercapacitors",
+        "doi": "10.1038/s41524-026-02302-8",
+        "title": "Tracking the lithiation state of LixSi from machine-learned XPS binding energies",
         "topics": [
           "li-cathode",
-          "li-metal-anode",
+          "na-anode",
           "na-cathode"
         ]
       },
       {
-        "doi": "10.3390/cleantechnol0004729050",
-        "title": "Integrating Advanced Hazardous Waste Treatment into Low-Carbon Power Systems: A Review of Plasma Gasification and Renewable Energy Synergy",
+        "doi": "10.1038/s41467-026-79746-5",
+        "title": "Quasi-degenerate cation occupation enables oxygen-vacancy defect healing in nonlinear optical crystals",
+        "topics": [
+          "li-cathode",
+          "na-cathode"
+        ]
+      },
+      {
+        "doi": "10.1057/s41599-026-07744-5",
+        "title": "Carbon footprint and embodied carbon transfer in industrial cities: an analysis of Chongqing based on the SRIO and GM (1,1) models",
         "topics": [
           "li-cathode"
         ]
@@ -59,70 +62,77 @@
     ],
     "topicTitleMismatch": [
       {
-        "doi": "10.69693/jesa.v4i1.226",
-        "title": "Utilization of Spent Lithium-Ion Battery Casings as Electrodes for Alkaline Electrolytic Iron Production: A Screening Study and Taguchi-Based Optimization of Current Efficiency",
+        "doi": "10.1038/s41467-026-79386-9",
+        "title": "Highly conductive halide Na-ion conductor enabled by cost-effective aliovalent carbonate polyanion substitution for all-solid-state sodium batteries",
+        "topics": [
+          "li-anode",
+          "li-cathode",
+          "na-cathode",
+          "na-electrolyte",
+          "na-interface",
+          "na-metal-anode",
+          "na-separator"
+        ]
+      },
+      {
+        "doi": "10.1038/s42004-026-02220-2",
+        "title": "Al-doped C3N4 composite cathodes suppress polysulfide shuttle and enable long-lifetime Li-S batteries with physics-informed NeuralODE lifetime forecasting",
+        "topics": [
+          "li-cathode",
+          "li-electrolyte",
+          "li-separator"
+        ]
+      },
+      {
+        "doi": "10.1038/s43246-026-01371-y",
+        "title": "Aerosol monitoring of ultrafine particles and airborne carbon nanotube release during mechanical recycling processes of nanomaterial-containing lithium-ion batteries",
         "topics": [
           "li-anode",
           "li-cathode",
           "li-electrolyte",
           "li-interface",
-          "li-separator",
-          "na-cathode",
-          "na-electrolyte",
-          "na-interface",
-          "na-separator"
+          "li-separator"
         ]
       },
       {
-        "doi": "10.1016/j.est.2026.126640",
-        "title": "High-entropy alloy modified separator for high-performance lithium-sulfur batteries",
+        "doi": "10.1016/j.xcrp.2026.103715",
+        "title": "A techno-economic and environmental comparison of scalable pre-lithiation methods for lithium-ion batteries",
         "topics": [
-          "li-cathode"
+          "li-anode",
+          "li-cathode",
+          "li-metal-anode",
+          "na-cathode"
         ]
       },
       {
-        "doi": "10.23947/2687-1653-2026-26-4-2708",
-        "title": "Comparative Evaluation of Methods for Determining the Technical Condition of a Lithium-Ion Battery in Electric Energy Storage Systems",
+        "doi": "10.21831/jamat.v3i2.4082",
+        "title": "Solid-state and lithium-ion battery technologies for electric vehicles: a systematic literature review of materials, safety, cost, performance, and life-cycle evidence",
         "topics": [
           "li-anode",
           "li-cathode",
           "li-electrolyte",
-          "li-interface",
-          "li-separator",
-          "na-cathode",
-          "na-electrolyte",
-          "na-interface",
-          "na-separator"
-        ]
-      },
-      {
-        "doi": "10.9798/kosham.2026.26.6.255",
-        "title": "Numerical Analysis on the Effects of Lithium-Metal Battery Fires on Building Structures",
-        "topics": [
-          "li-cathode"
-        ]
-      },
-      {
-        "doi": "10.1093/ce/zkag090",
-        "title": "Catalytic Strategies for Lithium–Sulfur Batteries: Materials, Mechanisms, and Practical Perspectives",
-        "topics": [
-          "li-anode",
-          "li-cathode",
-          "li-electrolyte",
+          "li-full-cell",
           "li-interface",
           "li-metal-anode",
-          "li-separator"
+          "li-separator",
+          "na-anode",
+          "na-cathode",
+          "na-electrolyte",
+          "na-full-cell",
+          "na-interface",
+          "na-metal-anode",
+          "na-separator"
         ]
       }
     ],
     "missingSystemOrComponent": []
   },
   "deferredByDailyCap": 0,
-  "added": 21,
-  "total": 254,
+  "added": 31,
+  "total": 285,
   "ai": {
     "configured": true,
-    "generated": 11,
+    "generated": 24,
     "failed": []
   },
   "sources": {
@@ -130,14 +140,14 @@
       "queries": 14,
       "successfulQueries": 14,
       "cappedQueries": 0,
-      "retrieved": 1105,
+      "retrieved": 1237,
       "errors": []
     },
     "Europe PMC": {
       "queries": 14,
       "successfulQueries": 14,
       "cappedQueries": 0,
-      "retrieved": 112,
+      "retrieved": 110,
       "errors": []
     },
     "Crossref": {
